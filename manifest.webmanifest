@@ -1,0 +1,31 @@
+{
+  "id": "./",
+  "name": "Yazdi-YCCA-APCA-Lab",
+  "short_name": "YCCA-APCA",
+  "description": "Reproducible browser-only cognitive architecture laboratory by Alireza Pourhossein Yazdi with custom JSON dataset training, experience memory, controlled ablations, and independent inference.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#080b10",
+  "background_color": "#080b10",
+  "icons": [
+    {
+      "src": "./pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

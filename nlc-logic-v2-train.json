@@ -1,0 +1,8409 @@
+{
+ "schema_version": "1.0",
+ "name": "YCCA logic expanded v2 (train)",
+ "language": "bilingual",
+ "task": "semantic_learning",
+ "split": "train",
+ "examples": [
+  {
+   "id": "tr-is_a-01-en",
+   "input": "A sparrow is a bird.",
+   "target": "Every sparrow is a kind of bird.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "sparrow",
+    "bird"
+   ],
+   "relations": [
+    {
+     "source": "sparrow",
+     "relation": "is_a",
+     "target": "bird",
+     "label": true
+    }
+   ],
+   "pairText": "گنجشک یک پرنده است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-01-fa",
+   "input": "گنجشک یک پرنده است.",
+   "target": "هر گنجشک نوعی پرنده است.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "گنجشک",
+    "پرنده"
+   ],
+   "relations": [
+    {
+     "source": "گنجشک",
+     "relation": "is_a",
+     "target": "پرنده",
+     "label": true
+    }
+   ],
+   "pairText": "A sparrow is a bird.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-02-en",
+   "input": "An eagle is a bird.",
+   "target": "Every eagle is a kind of bird.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "eagle",
+    "bird"
+   ],
+   "relations": [
+    {
+     "source": "eagle",
+     "relation": "is_a",
+     "target": "bird",
+     "label": true
+    }
+   ],
+   "pairText": "عقاب یک پرنده است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-02-fa",
+   "input": "عقاب یک پرنده است.",
+   "target": "هر عقاب نوعی پرنده است.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "عقاب",
+    "پرنده"
+   ],
+   "relations": [
+    {
+     "source": "عقاب",
+     "relation": "is_a",
+     "target": "پرنده",
+     "label": true
+    }
+   ],
+   "pairText": "An eagle is a bird.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-03-en",
+   "input": "A shark is a fish.",
+   "target": "Every shark is a kind of fish.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "shark",
+    "fish"
+   ],
+   "relations": [
+    {
+     "source": "shark",
+     "relation": "is_a",
+     "target": "fish",
+     "label": true
+    }
+   ],
+   "pairText": "کوسه یک ماهی است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-03-fa",
+   "input": "کوسه یک ماهی است.",
+   "target": "هر کوسه نوعی ماهی است.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "کوسه",
+    "ماهی"
+   ],
+   "relations": [
+    {
+     "source": "کوسه",
+     "relation": "is_a",
+     "target": "ماهی",
+     "label": true
+    }
+   ],
+   "pairText": "A shark is a fish.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-05-en",
+   "input": "A bee is an insect.",
+   "target": "Every bee is a kind of insect.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "bee",
+    "insect"
+   ],
+   "relations": [
+    {
+     "source": "bee",
+     "relation": "is_a",
+     "target": "insect",
+     "label": true
+    }
+   ],
+   "pairText": "زنبور یک حشره است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-05-fa",
+   "input": "زنبور یک حشره است.",
+   "target": "هر زنبور نوعی حشره است.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "زنبور",
+    "حشره"
+   ],
+   "relations": [
+    {
+     "source": "زنبور",
+     "relation": "is_a",
+     "target": "حشره",
+     "label": true
+    }
+   ],
+   "pairText": "A bee is an insect.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-06-en",
+   "input": "A whale is a mammal.",
+   "target": "Every whale is a kind of mammal.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "whale",
+    "mammal"
+   ],
+   "relations": [
+    {
+     "source": "whale",
+     "relation": "is_a",
+     "target": "mammal",
+     "label": true
+    }
+   ],
+   "pairText": "نهنگ یک پستاندار است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-06-fa",
+   "input": "نهنگ یک پستاندار است.",
+   "target": "هر نهنگ نوعی پستاندار است.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "نهنگ",
+    "پستاندار"
+   ],
+   "relations": [
+    {
+     "source": "نهنگ",
+     "relation": "is_a",
+     "target": "پستاندار",
+     "label": true
+    }
+   ],
+   "pairText": "A whale is a mammal.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-07-en",
+   "input": "A horse is a mammal.",
+   "target": "Every horse is a kind of mammal.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "horse",
+    "mammal"
+   ],
+   "relations": [
+    {
+     "source": "horse",
+     "relation": "is_a",
+     "target": "mammal",
+     "label": true
+    }
+   ],
+   "pairText": "اسب یک پستاندار است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-07-fa",
+   "input": "اسب یک پستاندار است.",
+   "target": "هر اسب نوعی پستاندار است.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "اسب",
+    "پستاندار"
+   ],
+   "relations": [
+    {
+     "source": "اسب",
+     "relation": "is_a",
+     "target": "پستاندار",
+     "label": true
+    }
+   ],
+   "pairText": "A horse is a mammal.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-08-en",
+   "input": "A frog is an amphibian.",
+   "target": "Every frog is a kind of amphibian.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "frog",
+    "amphibian"
+   ],
+   "relations": [
+    {
+     "source": "frog",
+     "relation": "is_a",
+     "target": "amphibian",
+     "label": true
+    }
+   ],
+   "pairText": "قورباغه یک دوزیست است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-08-fa",
+   "input": "قورباغه یک دوزیست است.",
+   "target": "هر قورباغه نوعی دوزیست است.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "قورباغه",
+    "دوزیست"
+   ],
+   "relations": [
+    {
+     "source": "قورباغه",
+     "relation": "is_a",
+     "target": "دوزیست",
+     "label": true
+    }
+   ],
+   "pairText": "A frog is an amphibian.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-10-en",
+   "input": "An apple is a fruit.",
+   "target": "Every apple is a kind of fruit.",
+   "language": "en",
+   "category": "food_material",
+   "concepts": [
+    "apple",
+    "fruit"
+   ],
+   "relations": [
+    {
+     "source": "apple",
+     "relation": "is_a",
+     "target": "fruit",
+     "label": true
+    }
+   ],
+   "pairText": "سیب یک میوه است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-10-fa",
+   "input": "سیب یک میوه است.",
+   "target": "هر سیب نوعی میوه است.",
+   "language": "fa",
+   "category": "food_material",
+   "concepts": [
+    "سیب",
+    "میوه"
+   ],
+   "relations": [
+    {
+     "source": "سیب",
+     "relation": "is_a",
+     "target": "میوه",
+     "label": true
+    }
+   ],
+   "pairText": "An apple is a fruit.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-11-en",
+   "input": "A banana is a fruit.",
+   "target": "Every banana is a kind of fruit.",
+   "language": "en",
+   "category": "food_material",
+   "concepts": [
+    "banana",
+    "fruit"
+   ],
+   "relations": [
+    {
+     "source": "banana",
+     "relation": "is_a",
+     "target": "fruit",
+     "label": true
+    }
+   ],
+   "pairText": "موز یک میوه است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-11-fa",
+   "input": "موز یک میوه است.",
+   "target": "هر موز نوعی میوه است.",
+   "language": "fa",
+   "category": "food_material",
+   "concepts": [
+    "موز",
+    "میوه"
+   ],
+   "relations": [
+    {
+     "source": "موز",
+     "relation": "is_a",
+     "target": "میوه",
+     "label": true
+    }
+   ],
+   "pairText": "A banana is a fruit.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-12-en",
+   "input": "A lemon is a fruit.",
+   "target": "Every lemon is a kind of fruit.",
+   "language": "en",
+   "category": "food_material",
+   "concepts": [
+    "lemon",
+    "fruit"
+   ],
+   "relations": [
+    {
+     "source": "lemon",
+     "relation": "is_a",
+     "target": "fruit",
+     "label": true
+    }
+   ],
+   "pairText": "لیمو یک میوه است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-12-fa",
+   "input": "لیمو یک میوه است.",
+   "target": "هر لیمو نوعی میوه است.",
+   "language": "fa",
+   "category": "food_material",
+   "concepts": [
+    "لیمو",
+    "میوه"
+   ],
+   "relations": [
+    {
+     "source": "لیمو",
+     "relation": "is_a",
+     "target": "میوه",
+     "label": true
+    }
+   ],
+   "pairText": "A lemon is a fruit.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-13-en",
+   "input": "A carrot is a vegetable.",
+   "target": "Every carrot is a kind of vegetable.",
+   "language": "en",
+   "category": "food_material",
+   "concepts": [
+    "carrot",
+    "vegetable"
+   ],
+   "relations": [
+    {
+     "source": "carrot",
+     "relation": "is_a",
+     "target": "vegetable",
+     "label": true
+    }
+   ],
+   "pairText": "هویج یک سبزی است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-13-fa",
+   "input": "هویج یک سبزی است.",
+   "target": "هر هویج نوعی سبزی است.",
+   "language": "fa",
+   "category": "food_material",
+   "concepts": [
+    "هویج",
+    "سبزی"
+   ],
+   "relations": [
+    {
+     "source": "هویج",
+     "relation": "is_a",
+     "target": "سبزی",
+     "label": true
+    }
+   ],
+   "pairText": "A carrot is a vegetable.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-15-en",
+   "input": "A rose is a flower.",
+   "target": "Every rose is a kind of flower.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "rose",
+    "flower"
+   ],
+   "relations": [
+    {
+     "source": "rose",
+     "relation": "is_a",
+     "target": "flower",
+     "label": true
+    }
+   ],
+   "pairText": "گل رز یک گل است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-15-fa",
+   "input": "گل رز یک گل است.",
+   "target": "هر گل رز نوعی گل است.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "گل رز",
+    "گل"
+   ],
+   "relations": [
+    {
+     "source": "گل رز",
+     "relation": "is_a",
+     "target": "گل",
+     "label": true
+    }
+   ],
+   "pairText": "A rose is a flower.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-16-en",
+   "input": "A tulip is a flower.",
+   "target": "Every tulip is a kind of flower.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "tulip",
+    "flower"
+   ],
+   "relations": [
+    {
+     "source": "tulip",
+     "relation": "is_a",
+     "target": "flower",
+     "label": true
+    }
+   ],
+   "pairText": "لاله یک گل است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-16-fa",
+   "input": "لاله یک گل است.",
+   "target": "هر لاله نوعی گل است.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "لاله",
+    "گل"
+   ],
+   "relations": [
+    {
+     "source": "لاله",
+     "relation": "is_a",
+     "target": "گل",
+     "label": true
+    }
+   ],
+   "pairText": "A tulip is a flower.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-17-en",
+   "input": "An oak is a tree.",
+   "target": "Every oak is a kind of tree.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "oak",
+    "tree"
+   ],
+   "relations": [
+    {
+     "source": "oak",
+     "relation": "is_a",
+     "target": "tree",
+     "label": true
+    }
+   ],
+   "pairText": "بلوط یک درخت است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-17-fa",
+   "input": "بلوط یک درخت است.",
+   "target": "هر بلوط نوعی درخت است.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "بلوط",
+    "درخت"
+   ],
+   "relations": [
+    {
+     "source": "بلوط",
+     "relation": "is_a",
+     "target": "درخت",
+     "label": true
+    }
+   ],
+   "pairText": "An oak is a tree.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-18-en",
+   "input": "A car is a vehicle.",
+   "target": "Every car is a kind of vehicle.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "car",
+    "vehicle"
+   ],
+   "relations": [
+    {
+     "source": "car",
+     "relation": "is_a",
+     "target": "vehicle",
+     "label": true
+    }
+   ],
+   "pairText": "ماشین یک وسیله نقلیه است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-18-fa",
+   "input": "ماشین یک وسیله نقلیه است.",
+   "target": "هر ماشین نوعی وسیله نقلیه است.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "ماشین",
+    "وسیله نقلیه"
+   ],
+   "relations": [
+    {
+     "source": "ماشین",
+     "relation": "is_a",
+     "target": "وسیله نقلیه",
+     "label": true
+    }
+   ],
+   "pairText": "A car is a vehicle.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-20-en",
+   "input": "A truck is a vehicle.",
+   "target": "Every truck is a kind of vehicle.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "truck",
+    "vehicle"
+   ],
+   "relations": [
+    {
+     "source": "truck",
+     "relation": "is_a",
+     "target": "vehicle",
+     "label": true
+    }
+   ],
+   "pairText": "کامیون یک وسیله نقلیه است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-20-fa",
+   "input": "کامیون یک وسیله نقلیه است.",
+   "target": "هر کامیون نوعی وسیله نقلیه است.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "کامیون",
+    "وسیله نقلیه"
+   ],
+   "relations": [
+    {
+     "source": "کامیون",
+     "relation": "is_a",
+     "target": "وسیله نقلیه",
+     "label": true
+    }
+   ],
+   "pairText": "A truck is a vehicle.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-21-en",
+   "input": "A laptop is a computer.",
+   "target": "Every laptop is a kind of computer.",
+   "language": "en",
+   "category": "computing_ai",
+   "concepts": [
+    "laptop",
+    "computer"
+   ],
+   "relations": [
+    {
+     "source": "laptop",
+     "relation": "is_a",
+     "target": "computer",
+     "label": true
+    }
+   ],
+   "pairText": "لپ‌تاپ یک رایانه است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-21-fa",
+   "input": "لپ‌تاپ یک رایانه است.",
+   "target": "هر لپ‌تاپ نوعی رایانه است.",
+   "language": "fa",
+   "category": "computing_ai",
+   "concepts": [
+    "لپ‌تاپ",
+    "رایانه"
+   ],
+   "relations": [
+    {
+     "source": "لپ‌تاپ",
+     "relation": "is_a",
+     "target": "رایانه",
+     "label": true
+    }
+   ],
+   "pairText": "A laptop is a computer.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-22-en",
+   "input": "A hammer is a tool.",
+   "target": "Every hammer is a kind of tool.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "hammer",
+    "tool"
+   ],
+   "relations": [
+    {
+     "source": "hammer",
+     "relation": "is_a",
+     "target": "tool",
+     "label": true
+    }
+   ],
+   "pairText": "چکش یک ابزار است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-22-fa",
+   "input": "چکش یک ابزار است.",
+   "target": "هر چکش نوعی ابزار است.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "چکش",
+    "ابزار"
+   ],
+   "relations": [
+    {
+     "source": "چکش",
+     "relation": "is_a",
+     "target": "ابزار",
+     "label": true
+    }
+   ],
+   "pairText": "A hammer is a tool.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-23-en",
+   "input": "A violin is an instrument.",
+   "target": "Every violin is a kind of instrument.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "violin",
+    "instrument"
+   ],
+   "relations": [
+    {
+     "source": "violin",
+     "relation": "is_a",
+     "target": "instrument",
+     "label": true
+    }
+   ],
+   "pairText": "ویولن یک ساز است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-is_a-23-fa",
+   "input": "ویولن یک ساز است.",
+   "target": "هر ویولن نوعی ساز است.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "ویولن",
+    "ساز"
+   ],
+   "relations": [
+    {
+     "source": "ویولن",
+     "relation": "is_a",
+     "target": "ساز",
+     "label": true
+    }
+   ],
+   "pairText": "A violin is an instrument.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-part_of-01-en",
+   "input": "A petal is part of a flower.",
+   "target": "A flower has a petal.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "petal",
+    "flower"
+   ],
+   "relations": [
+    {
+     "source": "petal",
+     "relation": "part_of",
+     "target": "flower",
+     "label": true
+    }
+   ],
+   "pairText": "گلبرگ جزئی از گل است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-part_of-01-fa",
+   "input": "گلبرگ جزئی از گل است.",
+   "target": "گل یک گلبرگ دارد.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "گلبرگ",
+    "گل"
+   ],
+   "relations": [
+    {
+     "source": "گلبرگ",
+     "relation": "part_of",
+     "target": "گل",
+     "label": true
+    }
+   ],
+   "pairText": "A petal is part of a flower.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-part_of-02-en",
+   "input": "A leaf is part of a tree.",
+   "target": "A tree has a leaf.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "leaf",
+    "tree"
+   ],
+   "relations": [
+    {
+     "source": "leaf",
+     "relation": "part_of",
+     "target": "tree",
+     "label": true
+    }
+   ],
+   "pairText": "برگ جزئی از درخت است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-part_of-02-fa",
+   "input": "برگ جزئی از درخت است.",
+   "target": "درخت یک برگ دارد.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "برگ",
+    "درخت"
+   ],
+   "relations": [
+    {
+     "source": "برگ",
+     "relation": "part_of",
+     "target": "درخت",
+     "label": true
+    }
+   ],
+   "pairText": "A leaf is part of a tree.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-part_of-03-en",
+   "input": "A page is part of a book.",
+   "target": "A book has a page.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "page",
+    "book"
+   ],
+   "relations": [
+    {
+     "source": "page",
+     "relation": "part_of",
+     "target": "book",
+     "label": true
+    }
+   ],
+   "pairText": "صفحه جزئی از کتاب است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-part_of-03-fa",
+   "input": "صفحه جزئی از کتاب است.",
+   "target": "کتاب یک صفحه دارد.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "صفحه",
+    "کتاب"
+   ],
+   "relations": [
+    {
+     "source": "صفحه",
+     "relation": "part_of",
+     "target": "کتاب",
+     "label": true
+    }
+   ],
+   "pairText": "A page is part of a book.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-part_of-06-en",
+   "input": "An engine is part of a car.",
+   "target": "A car has an engine.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "engine",
+    "car"
+   ],
+   "relations": [
+    {
+     "source": "engine",
+     "relation": "part_of",
+     "target": "car",
+     "label": true
+    }
+   ],
+   "pairText": "موتور جزئی از ماشین است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-part_of-06-fa",
+   "input": "موتور جزئی از ماشین است.",
+   "target": "ماشین یک موتور دارد.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "موتور",
+    "ماشین"
+   ],
+   "relations": [
+    {
+     "source": "موتور",
+     "relation": "part_of",
+     "target": "ماشین",
+     "label": true
+    }
+   ],
+   "pairText": "An engine is part of a car.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-part_of-07-en",
+   "input": "A branch is part of a tree.",
+   "target": "A tree has a branch.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "branch",
+    "tree"
+   ],
+   "relations": [
+    {
+     "source": "branch",
+     "relation": "part_of",
+     "target": "tree",
+     "label": true
+    }
+   ],
+   "pairText": "شاخه جزئی از درخت است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-part_of-07-fa",
+   "input": "شاخه جزئی از درخت است.",
+   "target": "درخت یک شاخه دارد.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "شاخه",
+    "درخت"
+   ],
+   "relations": [
+    {
+     "source": "شاخه",
+     "relation": "part_of",
+     "target": "درخت",
+     "label": true
+    }
+   ],
+   "pairText": "A branch is part of a tree.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-part_of-08-en",
+   "input": "A roof is part of a house.",
+   "target": "A house has a roof.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "roof",
+    "house"
+   ],
+   "relations": [
+    {
+     "source": "roof",
+     "relation": "part_of",
+     "target": "house",
+     "label": true
+    }
+   ],
+   "pairText": "سقف جزئی از خانه است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-part_of-08-fa",
+   "input": "سقف جزئی از خانه است.",
+   "target": "خانه یک سقف دارد.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "سقف",
+    "خانه"
+   ],
+   "relations": [
+    {
+     "source": "سقف",
+     "relation": "part_of",
+     "target": "خانه",
+     "label": true
+    }
+   ],
+   "pairText": "A roof is part of a house.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-part_of-10-en",
+   "input": "A tail is part of a fish.",
+   "target": "A fish has a tail.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "tail",
+    "fish"
+   ],
+   "relations": [
+    {
+     "source": "tail",
+     "relation": "part_of",
+     "target": "fish",
+     "label": true
+    }
+   ],
+   "pairText": "دم جزئی از ماهی است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-part_of-10-fa",
+   "input": "دم جزئی از ماهی است.",
+   "target": "ماهی یک دم دارد.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "دم",
+    "ماهی"
+   ],
+   "relations": [
+    {
+     "source": "دم",
+     "relation": "part_of",
+     "target": "ماهی",
+     "label": true
+    }
+   ],
+   "pairText": "A tail is part of a fish.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-part_of-11-en",
+   "input": "A door is part of a house.",
+   "target": "A house has a door.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "door",
+    "house"
+   ],
+   "relations": [
+    {
+     "source": "door",
+     "relation": "part_of",
+     "target": "house",
+     "label": true
+    }
+   ],
+   "pairText": "در جزئی از خانه است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-part_of-11-fa",
+   "input": "در جزئی از خانه است.",
+   "target": "خانه یک در دارد.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "در",
+    "خانه"
+   ],
+   "relations": [
+    {
+     "source": "در",
+     "relation": "part_of",
+     "target": "خانه",
+     "label": true
+    }
+   ],
+   "pairText": "A door is part of a house.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-part_of-12-en",
+   "input": "A chapter is part of a book.",
+   "target": "A book has a chapter.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "chapter",
+    "book"
+   ],
+   "relations": [
+    {
+     "source": "chapter",
+     "relation": "part_of",
+     "target": "book",
+     "label": true
+    }
+   ],
+   "pairText": "فصل جزئی از کتاب است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-part_of-12-fa",
+   "input": "فصل جزئی از کتاب است.",
+   "target": "کتاب یک فصل دارد.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "فصل",
+    "کتاب"
+   ],
+   "relations": [
+    {
+     "source": "فصل",
+     "relation": "part_of",
+     "target": "کتاب",
+     "label": true
+    }
+   ],
+   "pairText": "A chapter is part of a book.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-part_of-13-en",
+   "input": "A lens is part of a camera.",
+   "target": "A camera has a lens.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "lens",
+    "camera"
+   ],
+   "relations": [
+    {
+     "source": "lens",
+     "relation": "part_of",
+     "target": "camera",
+     "label": true
+    }
+   ],
+   "pairText": "عدسی جزئی از دوربین است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-part_of-13-fa",
+   "input": "عدسی جزئی از دوربین است.",
+   "target": "دوربین یک عدسی دارد.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "عدسی",
+    "دوربین"
+   ],
+   "relations": [
+    {
+     "source": "عدسی",
+     "relation": "part_of",
+     "target": "دوربین",
+     "label": true
+    }
+   ],
+   "pairText": "A lens is part of a camera.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-part_of-15-en",
+   "input": "A string is part of a guitar.",
+   "target": "A guitar has a string.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "string",
+    "guitar"
+   ],
+   "relations": [
+    {
+     "source": "string",
+     "relation": "part_of",
+     "target": "guitar",
+     "label": true
+    }
+   ],
+   "pairText": "سیم جزئی از گیتار است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-part_of-15-fa",
+   "input": "سیم جزئی از گیتار است.",
+   "target": "گیتار یک سیم دارد.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "سیم",
+    "گیتار"
+   ],
+   "relations": [
+    {
+     "source": "سیم",
+     "relation": "part_of",
+     "target": "گیتار",
+     "label": true
+    }
+   ],
+   "pairText": "A string is part of a guitar.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-part_of-16-en",
+   "input": "A beak is part of a bird.",
+   "target": "A bird has a beak.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "beak",
+    "bird"
+   ],
+   "relations": [
+    {
+     "source": "beak",
+     "relation": "part_of",
+     "target": "bird",
+     "label": true
+    }
+   ],
+   "pairText": "منقار جزئی از پرنده است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-part_of-16-fa",
+   "input": "منقار جزئی از پرنده است.",
+   "target": "پرنده یک منقار دارد.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "منقار",
+    "پرنده"
+   ],
+   "relations": [
+    {
+     "source": "منقار",
+     "relation": "part_of",
+     "target": "پرنده",
+     "label": true
+    }
+   ],
+   "pairText": "A beak is part of a bird.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-part_of-17-en",
+   "input": "A root is part of a plant.",
+   "target": "A plant has a root.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "root",
+    "plant"
+   ],
+   "relations": [
+    {
+     "source": "root",
+     "relation": "part_of",
+     "target": "plant",
+     "label": true
+    }
+   ],
+   "pairText": "ریشه جزئی از گیاه است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-part_of-17-fa",
+   "input": "ریشه جزئی از گیاه است.",
+   "target": "گیاه یک ریشه دارد.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "ریشه",
+    "گیاه"
+   ],
+   "relations": [
+    {
+     "source": "ریشه",
+     "relation": "part_of",
+     "target": "گیاه",
+     "label": true
+    }
+   ],
+   "pairText": "A root is part of a plant.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-00-en",
+   "input": "A knife is used for cutting.",
+   "target": "People use a knife for cutting.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "knife",
+    "cutting"
+   ],
+   "relations": [
+    {
+     "source": "knife",
+     "relation": "used_for",
+     "target": "cutting",
+     "label": true
+    }
+   ],
+   "pairText": "چاقو برای بریدن استفاده می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-00-fa",
+   "input": "چاقو برای بریدن استفاده می‌شود.",
+   "target": "از چاقو برای بریدن استفاده می‌کنیم.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "چاقو",
+    "بریدن"
+   ],
+   "relations": [
+    {
+     "source": "چاقو",
+     "relation": "used_for",
+     "target": "بریدن",
+     "label": true
+    }
+   ],
+   "pairText": "A knife is used for cutting.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-01-en",
+   "input": "A spoon is used for eating soup.",
+   "target": "People use a spoon for eating soup.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "spoon",
+    "eating soup"
+   ],
+   "relations": [
+    {
+     "source": "spoon",
+     "relation": "used_for",
+     "target": "eating soup",
+     "label": true
+    }
+   ],
+   "pairText": "قاشق برای خوردن سوپ استفاده می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-01-fa",
+   "input": "قاشق برای خوردن سوپ استفاده می‌شود.",
+   "target": "از قاشق برای خوردن سوپ استفاده می‌کنیم.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "قاشق",
+    "خوردن سوپ"
+   ],
+   "relations": [
+    {
+     "source": "قاشق",
+     "relation": "used_for",
+     "target": "خوردن سوپ",
+     "label": true
+    }
+   ],
+   "pairText": "A spoon is used for eating soup.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-02-en",
+   "input": "An umbrella is used for staying dry.",
+   "target": "People use an umbrella for staying dry.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "umbrella",
+    "staying dry"
+   ],
+   "relations": [
+    {
+     "source": "umbrella",
+     "relation": "used_for",
+     "target": "staying dry",
+     "label": true
+    }
+   ],
+   "pairText": "چتر برای خشک ماندن استفاده می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-02-fa",
+   "input": "چتر برای خشک ماندن استفاده می‌شود.",
+   "target": "از چتر برای خشک ماندن استفاده می‌کنیم.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "چتر",
+    "خشک ماندن"
+   ],
+   "relations": [
+    {
+     "source": "چتر",
+     "relation": "used_for",
+     "target": "خشک ماندن",
+     "label": true
+    }
+   ],
+   "pairText": "An umbrella is used for staying dry.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-05-en",
+   "input": "A telescope is used for observing stars.",
+   "target": "People use a telescope for observing stars.",
+   "language": "en",
+   "category": "science_physics",
+   "concepts": [
+    "telescope",
+    "observing stars"
+   ],
+   "relations": [
+    {
+     "source": "telescope",
+     "relation": "used_for",
+     "target": "observing stars",
+     "label": true
+    }
+   ],
+   "pairText": "تلسکوپ برای رصد ستارگان استفاده می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-05-fa",
+   "input": "تلسکوپ برای رصد ستارگان استفاده می‌شود.",
+   "target": "از تلسکوپ برای رصد ستارگان استفاده می‌کنیم.",
+   "language": "fa",
+   "category": "science_physics",
+   "concepts": [
+    "تلسکوپ",
+    "رصد ستارگان"
+   ],
+   "relations": [
+    {
+     "source": "تلسکوپ",
+     "relation": "used_for",
+     "target": "رصد ستارگان",
+     "label": true
+    }
+   ],
+   "pairText": "A telescope is used for observing stars.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-06-en",
+   "input": "A thermometer is used for measuring temperature.",
+   "target": "People use a thermometer for measuring temperature.",
+   "language": "en",
+   "category": "science_physics",
+   "concepts": [
+    "thermometer",
+    "measuring temperature"
+   ],
+   "relations": [
+    {
+     "source": "thermometer",
+     "relation": "used_for",
+     "target": "measuring temperature",
+     "label": true
+    }
+   ],
+   "pairText": "دماسنج برای اندازه‌گیری دما استفاده می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-06-fa",
+   "input": "دماسنج برای اندازه‌گیری دما استفاده می‌شود.",
+   "target": "از دماسنج برای اندازه‌گیری دما استفاده می‌کنیم.",
+   "language": "fa",
+   "category": "science_physics",
+   "concepts": [
+    "دماسنج",
+    "اندازه‌گیری دما"
+   ],
+   "relations": [
+    {
+     "source": "دماسنج",
+     "relation": "used_for",
+     "target": "اندازه‌گیری دما",
+     "label": true
+    }
+   ],
+   "pairText": "A thermometer is used for measuring temperature.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-07-en",
+   "input": "A camera is used for taking photos.",
+   "target": "People use a camera for taking photos.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "camera",
+    "taking photos"
+   ],
+   "relations": [
+    {
+     "source": "camera",
+     "relation": "used_for",
+     "target": "taking photos",
+     "label": true
+    }
+   ],
+   "pairText": "دوربین برای عکس گرفتن استفاده می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-07-fa",
+   "input": "دوربین برای عکس گرفتن استفاده می‌شود.",
+   "target": "از دوربین برای عکس گرفتن استفاده می‌کنیم.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "دوربین",
+    "عکس گرفتن"
+   ],
+   "relations": [
+    {
+     "source": "دوربین",
+     "relation": "used_for",
+     "target": "عکس گرفتن",
+     "label": true
+    }
+   ],
+   "pairText": "A camera is used for taking photos.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-08-en",
+   "input": "An oven is used for baking bread.",
+   "target": "People use an oven for baking bread.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "oven",
+    "baking bread"
+   ],
+   "relations": [
+    {
+     "source": "oven",
+     "relation": "used_for",
+     "target": "baking bread",
+     "label": true
+    }
+   ],
+   "pairText": "فر برای پختن نان استفاده می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-08-fa",
+   "input": "فر برای پختن نان استفاده می‌شود.",
+   "target": "از فر برای پختن نان استفاده می‌کنیم.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "فر",
+    "پختن نان"
+   ],
+   "relations": [
+    {
+     "source": "فر",
+     "relation": "used_for",
+     "target": "پختن نان",
+     "label": true
+    }
+   ],
+   "pairText": "An oven is used for baking bread.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-10-en",
+   "input": "Soap is used for washing.",
+   "target": "People use soap for washing.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "soap",
+    "washing"
+   ],
+   "relations": [
+    {
+     "source": "soap",
+     "relation": "used_for",
+     "target": "washing",
+     "label": true
+    }
+   ],
+   "pairText": "صابون برای شستن استفاده می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-10-fa",
+   "input": "صابون برای شستن استفاده می‌شود.",
+   "target": "از صابون برای شستن استفاده می‌کنیم.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "صابون",
+    "شستن"
+   ],
+   "relations": [
+    {
+     "source": "صابون",
+     "relation": "used_for",
+     "target": "شستن",
+     "label": true
+    }
+   ],
+   "pairText": "Soap is used for washing.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-11-en",
+   "input": "A microphone is used for recording sound.",
+   "target": "People use a microphone for recording sound.",
+   "language": "en",
+   "category": "computing_ai",
+   "concepts": [
+    "microphone",
+    "recording sound"
+   ],
+   "relations": [
+    {
+     "source": "microphone",
+     "relation": "used_for",
+     "target": "recording sound",
+     "label": true
+    }
+   ],
+   "pairText": "میکروفون برای ضبط صدا استفاده می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-11-fa",
+   "input": "میکروفون برای ضبط صدا استفاده می‌شود.",
+   "target": "از میکروفون برای ضبط صدا استفاده می‌کنیم.",
+   "language": "fa",
+   "category": "computing_ai",
+   "concepts": [
+    "میکروفون",
+    "ضبط صدا"
+   ],
+   "relations": [
+    {
+     "source": "میکروفون",
+     "relation": "used_for",
+     "target": "ضبط صدا",
+     "label": true
+    }
+   ],
+   "pairText": "A microphone is used for recording sound.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-12-en",
+   "input": "A ruler is used for measuring length.",
+   "target": "People use a ruler for measuring length.",
+   "language": "en",
+   "category": "science_physics",
+   "concepts": [
+    "ruler",
+    "measuring length"
+   ],
+   "relations": [
+    {
+     "source": "ruler",
+     "relation": "used_for",
+     "target": "measuring length",
+     "label": true
+    }
+   ],
+   "pairText": "خط‌کش برای اندازه‌گیری طول استفاده می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-12-fa",
+   "input": "خط‌کش برای اندازه‌گیری طول استفاده می‌شود.",
+   "target": "از خط‌کش برای اندازه‌گیری طول استفاده می‌کنیم.",
+   "language": "fa",
+   "category": "science_physics",
+   "concepts": [
+    "خط‌کش",
+    "اندازه‌گیری طول"
+   ],
+   "relations": [
+    {
+     "source": "خط‌کش",
+     "relation": "used_for",
+     "target": "اندازه‌گیری طول",
+     "label": true
+    }
+   ],
+   "pairText": "A ruler is used for measuring length.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-13-en",
+   "input": "A calculator is used for doing arithmetic.",
+   "target": "People use a calculator for doing arithmetic.",
+   "language": "en",
+   "category": "computing_ai",
+   "concepts": [
+    "calculator",
+    "doing arithmetic"
+   ],
+   "relations": [
+    {
+     "source": "calculator",
+     "relation": "used_for",
+     "target": "doing arithmetic",
+     "label": true
+    }
+   ],
+   "pairText": "ماشین‌حساب برای محاسبه استفاده می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-13-fa",
+   "input": "ماشین‌حساب برای محاسبه استفاده می‌شود.",
+   "target": "از ماشین‌حساب برای محاسبه استفاده می‌کنیم.",
+   "language": "fa",
+   "category": "computing_ai",
+   "concepts": [
+    "ماشین‌حساب",
+    "محاسبه"
+   ],
+   "relations": [
+    {
+     "source": "ماشین‌حساب",
+     "relation": "used_for",
+     "target": "محاسبه",
+     "label": true
+    }
+   ],
+   "pairText": "A calculator is used for doing arithmetic.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-15-en",
+   "input": "A lamp is used for lighting a room.",
+   "target": "People use a lamp for lighting a room.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "lamp",
+    "lighting a room"
+   ],
+   "relations": [
+    {
+     "source": "lamp",
+     "relation": "used_for",
+     "target": "lighting a room",
+     "label": true
+    }
+   ],
+   "pairText": "چراغ برای روشن کردن اتاق استفاده می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-15-fa",
+   "input": "چراغ برای روشن کردن اتاق استفاده می‌شود.",
+   "target": "از چراغ برای روشن کردن اتاق استفاده می‌کنیم.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "چراغ",
+    "روشن کردن اتاق"
+   ],
+   "relations": [
+    {
+     "source": "چراغ",
+     "relation": "used_for",
+     "target": "روشن کردن اتاق",
+     "label": true
+    }
+   ],
+   "pairText": "A lamp is used for lighting a room.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-16-en",
+   "input": "A needle is used for sewing.",
+   "target": "People use a needle for sewing.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "needle",
+    "sewing"
+   ],
+   "relations": [
+    {
+     "source": "needle",
+     "relation": "used_for",
+     "target": "sewing",
+     "label": true
+    }
+   ],
+   "pairText": "سوزن برای دوختن استفاده می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-16-fa",
+   "input": "سوزن برای دوختن استفاده می‌شود.",
+   "target": "از سوزن برای دوختن استفاده می‌کنیم.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "سوزن",
+    "دوختن"
+   ],
+   "relations": [
+    {
+     "source": "سوزن",
+     "relation": "used_for",
+     "target": "دوختن",
+     "label": true
+    }
+   ],
+   "pairText": "A needle is used for sewing.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-17-en",
+   "input": "A refrigerator is used for keeping food cold.",
+   "target": "People use a refrigerator for keeping food cold.",
+   "language": "en",
+   "category": "food_material",
+   "concepts": [
+    "refrigerator",
+    "keeping food cold"
+   ],
+   "relations": [
+    {
+     "source": "refrigerator",
+     "relation": "used_for",
+     "target": "keeping food cold",
+     "label": true
+    }
+   ],
+   "pairText": "یخچال برای سرد نگه داشتن غذا استفاده می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-17-fa",
+   "input": "یخچال برای سرد نگه داشتن غذا استفاده می‌شود.",
+   "target": "از یخچال برای سرد نگه داشتن غذا استفاده می‌کنیم.",
+   "language": "fa",
+   "category": "food_material",
+   "concepts": [
+    "یخچال",
+    "سرد نگه داشتن غذا"
+   ],
+   "relations": [
+    {
+     "source": "یخچال",
+     "relation": "used_for",
+     "target": "سرد نگه داشتن غذا",
+     "label": true
+    }
+   ],
+   "pairText": "A refrigerator is used for keeping food cold.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-18-en",
+   "input": "A blanket is used for staying warm.",
+   "target": "People use a blanket for staying warm.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "blanket",
+    "staying warm"
+   ],
+   "relations": [
+    {
+     "source": "blanket",
+     "relation": "used_for",
+     "target": "staying warm",
+     "label": true
+    }
+   ],
+   "pairText": "پتو برای گرم ماندن استفاده می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-used_for-18-fa",
+   "input": "پتو برای گرم ماندن استفاده می‌شود.",
+   "target": "از پتو برای گرم ماندن استفاده می‌کنیم.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "پتو",
+    "گرم ماندن"
+   ],
+   "relations": [
+    {
+     "source": "پتو",
+     "relation": "used_for",
+     "target": "گرم ماندن",
+     "label": true
+    }
+   ],
+   "pairText": "A blanket is used for staying warm.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-00-en",
+   "input": "A fish is found in the sea.",
+   "target": "You can find a fish in the sea.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "fish",
+    "sea"
+   ],
+   "relations": [
+    {
+     "source": "fish",
+     "relation": "located_at",
+     "target": "sea",
+     "label": true
+    }
+   ],
+   "pairText": "ماهی در دریا پیدا می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-00-fa",
+   "input": "ماهی در دریا پیدا می‌شود.",
+   "target": "ماهی را می‌توان در دریا پیدا کرد.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "ماهی",
+    "دریا"
+   ],
+   "relations": [
+    {
+     "source": "ماهی",
+     "relation": "located_at",
+     "target": "دریا",
+     "label": true
+    }
+   ],
+   "pairText": "A fish is found in the sea.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-01-en",
+   "input": "A camel is found in a desert.",
+   "target": "You can find a camel in a desert.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "camel",
+    "desert"
+   ],
+   "relations": [
+    {
+     "source": "camel",
+     "relation": "located_at",
+     "target": "desert",
+     "label": true
+    }
+   ],
+   "pairText": "شتر در بیابان پیدا می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-01-fa",
+   "input": "شتر در بیابان پیدا می‌شود.",
+   "target": "شتر را می‌توان در بیابان پیدا کرد.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "شتر",
+    "بیابان"
+   ],
+   "relations": [
+    {
+     "source": "شتر",
+     "relation": "located_at",
+     "target": "بیابان",
+     "label": true
+    }
+   ],
+   "pairText": "A camel is found in a desert.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-02-en",
+   "input": "A book is found in a library.",
+   "target": "You can find a book in a library.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "book",
+    "library"
+   ],
+   "relations": [
+    {
+     "source": "book",
+     "relation": "located_at",
+     "target": "library",
+     "label": true
+    }
+   ],
+   "pairText": "کتاب در کتابخانه پیدا می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-02-fa",
+   "input": "کتاب در کتابخانه پیدا می‌شود.",
+   "target": "کتاب را می‌توان در کتابخانه پیدا کرد.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "کتاب",
+    "کتابخانه"
+   ],
+   "relations": [
+    {
+     "source": "کتاب",
+     "relation": "located_at",
+     "target": "کتابخانه",
+     "label": true
+    }
+   ],
+   "pairText": "A book is found in a library.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-03-en",
+   "input": "A patient is found in a hospital.",
+   "target": "You can find a patient in a hospital.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "patient",
+    "hospital"
+   ],
+   "relations": [
+    {
+     "source": "patient",
+     "relation": "located_at",
+     "target": "hospital",
+     "label": true
+    }
+   ],
+   "pairText": "بیمار در بیمارستان پیدا می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-03-fa",
+   "input": "بیمار در بیمارستان پیدا می‌شود.",
+   "target": "بیمار را می‌توان در بیمارستان پیدا کرد.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "بیمار",
+    "بیمارستان"
+   ],
+   "relations": [
+    {
+     "source": "بیمار",
+     "relation": "located_at",
+     "target": "بیمارستان",
+     "label": true
+    }
+   ],
+   "pairText": "A patient is found in a hospital.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-05-en",
+   "input": "A bed is found in a bedroom.",
+   "target": "You can find a bed in a bedroom.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "bed",
+    "bedroom"
+   ],
+   "relations": [
+    {
+     "source": "bed",
+     "relation": "located_at",
+     "target": "bedroom",
+     "label": true
+    }
+   ],
+   "pairText": "تخت در اتاق خواب پیدا می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-05-fa",
+   "input": "تخت در اتاق خواب پیدا می‌شود.",
+   "target": "تخت را می‌توان در اتاق خواب پیدا کرد.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "تخت",
+    "اتاق خواب"
+   ],
+   "relations": [
+    {
+     "source": "تخت",
+     "relation": "located_at",
+     "target": "اتاق خواب",
+     "label": true
+    }
+   ],
+   "pairText": "A bed is found in a bedroom.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-06-en",
+   "input": "A penguin is found in Antarctica.",
+   "target": "You can find a penguin in Antarctica.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "penguin",
+    "Antarctica"
+   ],
+   "relations": [
+    {
+     "source": "penguin",
+     "relation": "located_at",
+     "target": "Antarctica",
+     "label": true
+    }
+   ],
+   "pairText": "پنگوئن در قطب جنوب پیدا می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-06-fa",
+   "input": "پنگوئن در قطب جنوب پیدا می‌شود.",
+   "target": "پنگوئن را می‌توان در قطب جنوب پیدا کرد.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "پنگوئن",
+    "قطب جنوب"
+   ],
+   "relations": [
+    {
+     "source": "پنگوئن",
+     "relation": "located_at",
+     "target": "قطب جنوب",
+     "label": true
+    }
+   ],
+   "pairText": "A penguin is found in Antarctica.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-07-en",
+   "input": "Bread is found in a bakery.",
+   "target": "You can find bread in a bakery.",
+   "language": "en",
+   "category": "food_material",
+   "concepts": [
+    "bread",
+    "bakery"
+   ],
+   "relations": [
+    {
+     "source": "bread",
+     "relation": "located_at",
+     "target": "bakery",
+     "label": true
+    }
+   ],
+   "pairText": "نان در نانوایی پیدا می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-07-fa",
+   "input": "نان در نانوایی پیدا می‌شود.",
+   "target": "نان را می‌توان در نانوایی پیدا کرد.",
+   "language": "fa",
+   "category": "food_material",
+   "concepts": [
+    "نان",
+    "نانوایی"
+   ],
+   "relations": [
+    {
+     "source": "نان",
+     "relation": "located_at",
+     "target": "نانوایی",
+     "label": true
+    }
+   ],
+   "pairText": "Bread is found in a bakery.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-08-en",
+   "input": "Medicine is found in a pharmacy.",
+   "target": "You can find medicine in a pharmacy.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "medicine",
+    "pharmacy"
+   ],
+   "relations": [
+    {
+     "source": "medicine",
+     "relation": "located_at",
+     "target": "pharmacy",
+     "label": true
+    }
+   ],
+   "pairText": "دارو در داروخانه پیدا می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-08-fa",
+   "input": "دارو در داروخانه پیدا می‌شود.",
+   "target": "دارو را می‌توان در داروخانه پیدا کرد.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "دارو",
+    "داروخانه"
+   ],
+   "relations": [
+    {
+     "source": "دارو",
+     "relation": "located_at",
+     "target": "داروخانه",
+     "label": true
+    }
+   ],
+   "pairText": "Medicine is found in a pharmacy.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-10-en",
+   "input": "A train is found in a station.",
+   "target": "You can find a train in a station.",
+   "language": "en",
+   "category": "spatial_motion",
+   "concepts": [
+    "train",
+    "station"
+   ],
+   "relations": [
+    {
+     "source": "train",
+     "relation": "located_at",
+     "target": "station",
+     "label": true
+    }
+   ],
+   "pairText": "قطار در ایستگاه پیدا می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-10-fa",
+   "input": "قطار در ایستگاه پیدا می‌شود.",
+   "target": "قطار را می‌توان در ایستگاه پیدا کرد.",
+   "language": "fa",
+   "category": "spatial_motion",
+   "concepts": [
+    "قطار",
+    "ایستگاه"
+   ],
+   "relations": [
+    {
+     "source": "قطار",
+     "relation": "located_at",
+     "target": "ایستگاه",
+     "label": true
+    }
+   ],
+   "pairText": "A train is found in a station.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-11-en",
+   "input": "Money is found in a bank.",
+   "target": "You can find money in a bank.",
+   "language": "en",
+   "category": "finance_institution",
+   "concepts": [
+    "money",
+    "bank"
+   ],
+   "relations": [
+    {
+     "source": "money",
+     "relation": "located_at",
+     "target": "bank",
+     "label": true
+    }
+   ],
+   "pairText": "پول در بانک پیدا می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-11-fa",
+   "input": "پول در بانک پیدا می‌شود.",
+   "target": "پول را می‌توان در بانک پیدا کرد.",
+   "language": "fa",
+   "category": "finance_institution",
+   "concepts": [
+    "پول",
+    "بانک"
+   ],
+   "relations": [
+    {
+     "source": "پول",
+     "relation": "located_at",
+     "target": "بانک",
+     "label": true
+    }
+   ],
+   "pairText": "Money is found in a bank.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-12-en",
+   "input": "A student is found in a classroom.",
+   "target": "You can find a student in a classroom.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "student",
+    "classroom"
+   ],
+   "relations": [
+    {
+     "source": "student",
+     "relation": "located_at",
+     "target": "classroom",
+     "label": true
+    }
+   ],
+   "pairText": "دانش‌آموز در کلاس پیدا می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-12-fa",
+   "input": "دانش‌آموز در کلاس پیدا می‌شود.",
+   "target": "دانش‌آموز را می‌توان در کلاس پیدا کرد.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "دانش‌آموز",
+    "کلاس"
+   ],
+   "relations": [
+    {
+     "source": "دانش‌آموز",
+     "relation": "located_at",
+     "target": "کلاس",
+     "label": true
+    }
+   ],
+   "pairText": "A student is found in a classroom.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-13-en",
+   "input": "A star is found in the sky.",
+   "target": "You can find a star in the sky.",
+   "language": "en",
+   "category": "science_physics",
+   "concepts": [
+    "star",
+    "sky"
+   ],
+   "relations": [
+    {
+     "source": "star",
+     "relation": "located_at",
+     "target": "sky",
+     "label": true
+    }
+   ],
+   "pairText": "ستاره در آسمان پیدا می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-13-fa",
+   "input": "ستاره در آسمان پیدا می‌شود.",
+   "target": "ستاره را می‌توان در آسمان پیدا کرد.",
+   "language": "fa",
+   "category": "science_physics",
+   "concepts": [
+    "ستاره",
+    "آسمان"
+   ],
+   "relations": [
+    {
+     "source": "ستاره",
+     "relation": "located_at",
+     "target": "آسمان",
+     "label": true
+    }
+   ],
+   "pairText": "A star is found in the sky.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-15-en",
+   "input": "A farmer is found in a farm.",
+   "target": "You can find a farmer in a farm.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "farmer",
+    "farm"
+   ],
+   "relations": [
+    {
+     "source": "farmer",
+     "relation": "located_at",
+     "target": "farm",
+     "label": true
+    }
+   ],
+   "pairText": "کشاورز در مزرعه پیدا می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-15-fa",
+   "input": "کشاورز در مزرعه پیدا می‌شود.",
+   "target": "کشاورز را می‌توان در مزرعه پیدا کرد.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "کشاورز",
+    "مزرعه"
+   ],
+   "relations": [
+    {
+     "source": "کشاورز",
+     "relation": "located_at",
+     "target": "مزرعه",
+     "label": true
+    }
+   ],
+   "pairText": "A farmer is found in a farm.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-16-en",
+   "input": "A judge is found in a court.",
+   "target": "You can find a judge in a court.",
+   "language": "en",
+   "category": "finance_institution",
+   "concepts": [
+    "judge",
+    "court"
+   ],
+   "relations": [
+    {
+     "source": "judge",
+     "relation": "located_at",
+     "target": "court",
+     "label": true
+    }
+   ],
+   "pairText": "قاضی در دادگاه پیدا می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-16-fa",
+   "input": "قاضی در دادگاه پیدا می‌شود.",
+   "target": "قاضی را می‌توان در دادگاه پیدا کرد.",
+   "language": "fa",
+   "category": "finance_institution",
+   "concepts": [
+    "قاضی",
+    "دادگاه"
+   ],
+   "relations": [
+    {
+     "source": "قاضی",
+     "relation": "located_at",
+     "target": "دادگاه",
+     "label": true
+    }
+   ],
+   "pairText": "A judge is found in a court.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-17-en",
+   "input": "A polar bear is found in the Arctic.",
+   "target": "You can find a polar bear in the Arctic.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "polar bear",
+    "Arctic"
+   ],
+   "relations": [
+    {
+     "source": "polar bear",
+     "relation": "located_at",
+     "target": "Arctic",
+     "label": true
+    }
+   ],
+   "pairText": "خرس قطبی در قطب شمال پیدا می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-17-fa",
+   "input": "خرس قطبی در قطب شمال پیدا می‌شود.",
+   "target": "خرس قطبی را می‌توان در قطب شمال پیدا کرد.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "خرس قطبی",
+    "قطب شمال"
+   ],
+   "relations": [
+    {
+     "source": "خرس قطبی",
+     "relation": "located_at",
+     "target": "قطب شمال",
+     "label": true
+    }
+   ],
+   "pairText": "A polar bear is found in the Arctic.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-18-en",
+   "input": "A swimmer is found in a pool.",
+   "target": "You can find a swimmer in a pool.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "swimmer",
+    "pool"
+   ],
+   "relations": [
+    {
+     "source": "swimmer",
+     "relation": "located_at",
+     "target": "pool",
+     "label": true
+    }
+   ],
+   "pairText": "شناگر در استخر پیدا می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-located_at-18-fa",
+   "input": "شناگر در استخر پیدا می‌شود.",
+   "target": "شناگر را می‌توان در استخر پیدا کرد.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "شناگر",
+    "استخر"
+   ],
+   "relations": [
+    {
+     "source": "شناگر",
+     "relation": "located_at",
+     "target": "استخر",
+     "label": true
+    }
+   ],
+   "pairText": "A swimmer is found in a pool.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-00-en",
+   "input": "Rain causes floods.",
+   "target": "Floods results from rain.",
+   "language": "en",
+   "category": "science_physics",
+   "concepts": [
+    "rain",
+    "floods"
+   ],
+   "relations": [
+    {
+     "source": "rain",
+     "relation": "causes",
+     "target": "floods",
+     "label": true
+    }
+   ],
+   "pairText": "باران باعث سیل می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-00-fa",
+   "input": "باران باعث سیل می‌شود.",
+   "target": "سیل از باران به وجود می‌آید.",
+   "language": "fa",
+   "category": "science_physics",
+   "concepts": [
+    "باران",
+    "سیل"
+   ],
+   "relations": [
+    {
+     "source": "باران",
+     "relation": "causes",
+     "target": "سیل",
+     "label": true
+    }
+   ],
+   "pairText": "Rain causes floods.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-01-en",
+   "input": "Heat causes sweating.",
+   "target": "Sweating results from heat.",
+   "language": "en",
+   "category": "science_physics",
+   "concepts": [
+    "heat",
+    "sweating"
+   ],
+   "relations": [
+    {
+     "source": "heat",
+     "relation": "causes",
+     "target": "sweating",
+     "label": true
+    }
+   ],
+   "pairText": "گرما باعث عرق کردن می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-01-fa",
+   "input": "گرما باعث عرق کردن می‌شود.",
+   "target": "عرق کردن از گرما به وجود می‌آید.",
+   "language": "fa",
+   "category": "science_physics",
+   "concepts": [
+    "گرما",
+    "عرق کردن"
+   ],
+   "relations": [
+    {
+     "source": "گرما",
+     "relation": "causes",
+     "target": "عرق کردن",
+     "label": true
+    }
+   ],
+   "pairText": "Heat causes sweating.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-02-en",
+   "input": "Exercise causes fatigue.",
+   "target": "Fatigue results from exercise.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "exercise",
+    "fatigue"
+   ],
+   "relations": [
+    {
+     "source": "exercise",
+     "relation": "causes",
+     "target": "fatigue",
+     "label": true
+    }
+   ],
+   "pairText": "ورزش باعث خستگی می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-02-fa",
+   "input": "ورزش باعث خستگی می‌شود.",
+   "target": "خستگی از ورزش به وجود می‌آید.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "ورزش",
+    "خستگی"
+   ],
+   "relations": [
+    {
+     "source": "ورزش",
+     "relation": "causes",
+     "target": "خستگی",
+     "label": true
+    }
+   ],
+   "pairText": "Exercise causes fatigue.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-05-en",
+   "input": "Friction causes heat.",
+   "target": "Heat results from friction.",
+   "language": "en",
+   "category": "science_physics",
+   "concepts": [
+    "friction",
+    "heat"
+   ],
+   "relations": [
+    {
+     "source": "friction",
+     "relation": "causes",
+     "target": "heat",
+     "label": true
+    }
+   ],
+   "pairText": "اصطکاک باعث گرما می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-05-fa",
+   "input": "اصطکاک باعث گرما می‌شود.",
+   "target": "گرما از اصطکاک به وجود می‌آید.",
+   "language": "fa",
+   "category": "science_physics",
+   "concepts": [
+    "اصطکاک",
+    "گرما"
+   ],
+   "relations": [
+    {
+     "source": "اصطکاک",
+     "relation": "causes",
+     "target": "گرما",
+     "label": true
+    }
+   ],
+   "pairText": "Friction causes heat.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-06-en",
+   "input": "Cold causes shivering.",
+   "target": "Shivering results from cold.",
+   "language": "en",
+   "category": "science_physics",
+   "concepts": [
+    "cold",
+    "shivering"
+   ],
+   "relations": [
+    {
+     "source": "cold",
+     "relation": "causes",
+     "target": "shivering",
+     "label": true
+    }
+   ],
+   "pairText": "سرما باعث لرزیدن می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-06-fa",
+   "input": "سرما باعث لرزیدن می‌شود.",
+   "target": "لرزیدن از سرما به وجود می‌آید.",
+   "language": "fa",
+   "category": "science_physics",
+   "concepts": [
+    "سرما",
+    "لرزیدن"
+   ],
+   "relations": [
+    {
+     "source": "سرما",
+     "relation": "causes",
+     "target": "لرزیدن",
+     "label": true
+    }
+   ],
+   "pairText": "Cold causes shivering.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-07-en",
+   "input": "Wind causes waves.",
+   "target": "Waves results from wind.",
+   "language": "en",
+   "category": "science_physics",
+   "concepts": [
+    "wind",
+    "waves"
+   ],
+   "relations": [
+    {
+     "source": "wind",
+     "relation": "causes",
+     "target": "waves",
+     "label": true
+    }
+   ],
+   "pairText": "باد باعث موج می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-07-fa",
+   "input": "باد باعث موج می‌شود.",
+   "target": "موج از باد به وجود می‌آید.",
+   "language": "fa",
+   "category": "science_physics",
+   "concepts": [
+    "باد",
+    "موج"
+   ],
+   "relations": [
+    {
+     "source": "باد",
+     "relation": "causes",
+     "target": "موج",
+     "label": true
+    }
+   ],
+   "pairText": "Wind causes waves.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-08-en",
+   "input": "Drought causes famine.",
+   "target": "Famine results from drought.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "drought",
+    "famine"
+   ],
+   "relations": [
+    {
+     "source": "drought",
+     "relation": "causes",
+     "target": "famine",
+     "label": true
+    }
+   ],
+   "pairText": "خشکسالی باعث قحطی می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-08-fa",
+   "input": "خشکسالی باعث قحطی می‌شود.",
+   "target": "قحطی از خشکسالی به وجود می‌آید.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "خشکسالی",
+    "قحطی"
+   ],
+   "relations": [
+    {
+     "source": "خشکسالی",
+     "relation": "causes",
+     "target": "قحطی",
+     "label": true
+    }
+   ],
+   "pairText": "Drought causes famine.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-10-en",
+   "input": "Deforestation causes soil erosion.",
+   "target": "Soil erosion results from deforestation.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "deforestation",
+    "soil erosion"
+   ],
+   "relations": [
+    {
+     "source": "deforestation",
+     "relation": "causes",
+     "target": "soil erosion",
+     "label": true
+    }
+   ],
+   "pairText": "جنگل‌زدایی باعث فرسایش خاک می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-10-fa",
+   "input": "جنگل‌زدایی باعث فرسایش خاک می‌شود.",
+   "target": "فرسایش خاک از جنگل‌زدایی به وجود می‌آید.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "جنگل‌زدایی",
+    "فرسایش خاک"
+   ],
+   "relations": [
+    {
+     "source": "جنگل‌زدایی",
+     "relation": "causes",
+     "target": "فرسایش خاک",
+     "label": true
+    }
+   ],
+   "pairText": "Deforestation causes soil erosion.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-11-en",
+   "input": "Vaccination causes immunity.",
+   "target": "Immunity results from vaccination.",
+   "language": "en",
+   "category": "science_physics",
+   "concepts": [
+    "vaccination",
+    "immunity"
+   ],
+   "relations": [
+    {
+     "source": "vaccination",
+     "relation": "causes",
+     "target": "immunity",
+     "label": true
+    }
+   ],
+   "pairText": "واکسیناسیون باعث ایمنی می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-11-fa",
+   "input": "واکسیناسیون باعث ایمنی می‌شود.",
+   "target": "ایمنی از واکسیناسیون به وجود می‌آید.",
+   "language": "fa",
+   "category": "science_physics",
+   "concepts": [
+    "واکسیناسیون",
+    "ایمنی"
+   ],
+   "relations": [
+    {
+     "source": "واکسیناسیون",
+     "relation": "causes",
+     "target": "ایمنی",
+     "label": true
+    }
+   ],
+   "pairText": "Vaccination causes immunity.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-12-en",
+   "input": "Gravity causes falling.",
+   "target": "Falling results from gravity.",
+   "language": "en",
+   "category": "science_physics",
+   "concepts": [
+    "gravity",
+    "falling"
+   ],
+   "relations": [
+    {
+     "source": "gravity",
+     "relation": "causes",
+     "target": "falling",
+     "label": true
+    }
+   ],
+   "pairText": "گرانش باعث سقوط می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-12-fa",
+   "input": "گرانش باعث سقوط می‌شود.",
+   "target": "سقوط از گرانش به وجود می‌آید.",
+   "language": "fa",
+   "category": "science_physics",
+   "concepts": [
+    "گرانش",
+    "سقوط"
+   ],
+   "relations": [
+    {
+     "source": "گرانش",
+     "relation": "causes",
+     "target": "سقوط",
+     "label": true
+    }
+   ],
+   "pairText": "Gravity causes falling.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-13-en",
+   "input": "Lightning causes thunder.",
+   "target": "Thunder results from lightning.",
+   "language": "en",
+   "category": "science_physics",
+   "concepts": [
+    "lightning",
+    "thunder"
+   ],
+   "relations": [
+    {
+     "source": "lightning",
+     "relation": "causes",
+     "target": "thunder",
+     "label": true
+    }
+   ],
+   "pairText": "برق آسمان باعث رعد می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-13-fa",
+   "input": "برق آسمان باعث رعد می‌شود.",
+   "target": "رعد از برق آسمان به وجود می‌آید.",
+   "language": "fa",
+   "category": "science_physics",
+   "concepts": [
+    "برق آسمان",
+    "رعد"
+   ],
+   "relations": [
+    {
+     "source": "برق آسمان",
+     "relation": "causes",
+     "target": "رعد",
+     "label": true
+    }
+   ],
+   "pairText": "Lightning causes thunder.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-15-en",
+   "input": "Evaporation causes cooling.",
+   "target": "Cooling results from evaporation.",
+   "language": "en",
+   "category": "science_physics",
+   "concepts": [
+    "evaporation",
+    "cooling"
+   ],
+   "relations": [
+    {
+     "source": "evaporation",
+     "relation": "causes",
+     "target": "cooling",
+     "label": true
+    }
+   ],
+   "pairText": "تبخیر باعث خنکی می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-15-fa",
+   "input": "تبخیر باعث خنکی می‌شود.",
+   "target": "خنکی از تبخیر به وجود می‌آید.",
+   "language": "fa",
+   "category": "science_physics",
+   "concepts": [
+    "تبخیر",
+    "خنکی"
+   ],
+   "relations": [
+    {
+     "source": "تبخیر",
+     "relation": "causes",
+     "target": "خنکی",
+     "label": true
+    }
+   ],
+   "pairText": "Evaporation causes cooling.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-16-en",
+   "input": "Anger causes mistakes.",
+   "target": "Mistakes results from anger.",
+   "language": "en",
+   "category": "emotion_cognition",
+   "concepts": [
+    "anger",
+    "mistakes"
+   ],
+   "relations": [
+    {
+     "source": "anger",
+     "relation": "causes",
+     "target": "mistakes",
+     "label": true
+    }
+   ],
+   "pairText": "عصبانیت باعث اشتباه می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-16-fa",
+   "input": "عصبانیت باعث اشتباه می‌شود.",
+   "target": "اشتباه از عصبانیت به وجود می‌آید.",
+   "language": "fa",
+   "category": "emotion_cognition",
+   "concepts": [
+    "عصبانیت",
+    "اشتباه"
+   ],
+   "relations": [
+    {
+     "source": "عصبانیت",
+     "relation": "causes",
+     "target": "اشتباه",
+     "label": true
+    }
+   ],
+   "pairText": "Anger causes mistakes.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-17-en",
+   "input": "Fog causes poor visibility.",
+   "target": "Poor visibility results from fog.",
+   "language": "en",
+   "category": "science_physics",
+   "concepts": [
+    "fog",
+    "poor visibility"
+   ],
+   "relations": [
+    {
+     "source": "fog",
+     "relation": "causes",
+     "target": "poor visibility",
+     "label": true
+    }
+   ],
+   "pairText": "مه باعث کاهش دید می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-17-fa",
+   "input": "مه باعث کاهش دید می‌شود.",
+   "target": "کاهش دید از مه به وجود می‌آید.",
+   "language": "fa",
+   "category": "science_physics",
+   "concepts": [
+    "مه",
+    "کاهش دید"
+   ],
+   "relations": [
+    {
+     "source": "مه",
+     "relation": "causes",
+     "target": "کاهش دید",
+     "label": true
+    }
+   ],
+   "pairText": "Fog causes poor visibility.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-18-en",
+   "input": "Smoke causes coughing.",
+   "target": "Coughing results from smoke.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "smoke",
+    "coughing"
+   ],
+   "relations": [
+    {
+     "source": "smoke",
+     "relation": "causes",
+     "target": "coughing",
+     "label": true
+    }
+   ],
+   "pairText": "دود باعث سرفه می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-18-fa",
+   "input": "دود باعث سرفه می‌شود.",
+   "target": "سرفه از دود به وجود می‌آید.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "دود",
+    "سرفه"
+   ],
+   "relations": [
+    {
+     "source": "دود",
+     "relation": "causes",
+     "target": "سرفه",
+     "label": true
+    }
+   ],
+   "pairText": "Smoke causes coughing.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-20-en",
+   "input": "Noise causes distraction.",
+   "target": "Distraction results from noise.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "noise",
+    "distraction"
+   ],
+   "relations": [
+    {
+     "source": "noise",
+     "relation": "causes",
+     "target": "distraction",
+     "label": true
+    }
+   ],
+   "pairText": "سروصدا باعث حواس‌پرتی می‌شود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-causes-20-fa",
+   "input": "سروصدا باعث حواس‌پرتی می‌شود.",
+   "target": "حواس‌پرتی از سروصدا به وجود می‌آید.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "سروصدا",
+    "حواس‌پرتی"
+   ],
+   "relations": [
+    {
+     "source": "سروصدا",
+     "relation": "causes",
+     "target": "حواس‌پرتی",
+     "label": true
+    }
+   ],
+   "pairText": "Noise causes distraction.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-01-en",
+   "input": "Big is the opposite of small.",
+   "target": "Big and small have opposite meanings.",
+   "language": "en",
+   "category": "general_concept",
+   "concepts": [
+    "big",
+    "small"
+   ],
+   "relations": [
+    {
+     "source": "big",
+     "relation": "antonym_of",
+     "target": "small",
+     "label": true
+    }
+   ],
+   "pairText": "بزرگ متضاد کوچک است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-01-fa",
+   "input": "بزرگ متضاد کوچک است.",
+   "target": "بزرگ و کوچک معنای مخالف دارند.",
+   "language": "fa",
+   "category": "general_concept",
+   "concepts": [
+    "بزرگ",
+    "کوچک"
+   ],
+   "relations": [
+    {
+     "source": "بزرگ",
+     "relation": "antonym_of",
+     "target": "کوچک",
+     "label": true
+    }
+   ],
+   "pairText": "Big is the opposite of small.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-03-en",
+   "input": "Up is the opposite of down.",
+   "target": "Up and down have opposite meanings.",
+   "language": "en",
+   "category": "spatial_motion",
+   "concepts": [
+    "up",
+    "down"
+   ],
+   "relations": [
+    {
+     "source": "up",
+     "relation": "antonym_of",
+     "target": "down",
+     "label": true
+    }
+   ],
+   "pairText": "بالا متضاد پایین است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-03-fa",
+   "input": "بالا متضاد پایین است.",
+   "target": "بالا و پایین معنای مخالف دارند.",
+   "language": "fa",
+   "category": "spatial_motion",
+   "concepts": [
+    "بالا",
+    "پایین"
+   ],
+   "relations": [
+    {
+     "source": "بالا",
+     "relation": "antonym_of",
+     "target": "پایین",
+     "label": true
+    }
+   ],
+   "pairText": "Up is the opposite of down.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-05-en",
+   "input": "Happy is the opposite of sad.",
+   "target": "Happy and sad have opposite meanings.",
+   "language": "en",
+   "category": "emotion_cognition",
+   "concepts": [
+    "happy",
+    "sad"
+   ],
+   "relations": [
+    {
+     "source": "happy",
+     "relation": "antonym_of",
+     "target": "sad",
+     "label": true
+    }
+   ],
+   "pairText": "شاد متضاد غمگین است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-05-fa",
+   "input": "شاد متضاد غمگین است.",
+   "target": "شاد و غمگین معنای مخالف دارند.",
+   "language": "fa",
+   "category": "emotion_cognition",
+   "concepts": [
+    "شاد",
+    "غمگین"
+   ],
+   "relations": [
+    {
+     "source": "شاد",
+     "relation": "antonym_of",
+     "target": "غمگین",
+     "label": true
+    }
+   ],
+   "pairText": "Happy is the opposite of sad.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-06-en",
+   "input": "Open is the opposite of closed.",
+   "target": "Open and closed have opposite meanings.",
+   "language": "en",
+   "category": "general_concept",
+   "concepts": [
+    "open",
+    "closed"
+   ],
+   "relations": [
+    {
+     "source": "open",
+     "relation": "antonym_of",
+     "target": "closed",
+     "label": true
+    }
+   ],
+   "pairText": "باز متضاد بسته است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-06-fa",
+   "input": "باز متضاد بسته است.",
+   "target": "باز و بسته معنای مخالف دارند.",
+   "language": "fa",
+   "category": "general_concept",
+   "concepts": [
+    "باز",
+    "بسته"
+   ],
+   "relations": [
+    {
+     "source": "باز",
+     "relation": "antonym_of",
+     "target": "بسته",
+     "label": true
+    }
+   ],
+   "pairText": "Open is the opposite of closed.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-07-en",
+   "input": "Full is the opposite of empty.",
+   "target": "Full and empty have opposite meanings.",
+   "language": "en",
+   "category": "general_concept",
+   "concepts": [
+    "full",
+    "empty"
+   ],
+   "relations": [
+    {
+     "source": "full",
+     "relation": "antonym_of",
+     "target": "empty",
+     "label": true
+    }
+   ],
+   "pairText": "پر متضاد خالی است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-07-fa",
+   "input": "پر متضاد خالی است.",
+   "target": "پر و خالی معنای مخالف دارند.",
+   "language": "fa",
+   "category": "general_concept",
+   "concepts": [
+    "پر",
+    "خالی"
+   ],
+   "relations": [
+    {
+     "source": "پر",
+     "relation": "antonym_of",
+     "target": "خالی",
+     "label": true
+    }
+   ],
+   "pairText": "Full is the opposite of empty.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-08-en",
+   "input": "Light is the opposite of dark.",
+   "target": "Light and dark have opposite meanings.",
+   "language": "en",
+   "category": "general_concept",
+   "concepts": [
+    "light",
+    "dark"
+   ],
+   "relations": [
+    {
+     "source": "light",
+     "relation": "antonym_of",
+     "target": "dark",
+     "label": true
+    }
+   ],
+   "pairText": "روشن متضاد تاریک است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-08-fa",
+   "input": "روشن متضاد تاریک است.",
+   "target": "روشن و تاریک معنای مخالف دارند.",
+   "language": "fa",
+   "category": "general_concept",
+   "concepts": [
+    "روشن",
+    "تاریک"
+   ],
+   "relations": [
+    {
+     "source": "روشن",
+     "relation": "antonym_of",
+     "target": "تاریک",
+     "label": true
+    }
+   ],
+   "pairText": "Light is the opposite of dark.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-10-en",
+   "input": "Early is the opposite of late.",
+   "target": "Early and late have opposite meanings.",
+   "language": "en",
+   "category": "time_logic",
+   "concepts": [
+    "early",
+    "late"
+   ],
+   "relations": [
+    {
+     "source": "early",
+     "relation": "antonym_of",
+     "target": "late",
+     "label": true
+    }
+   ],
+   "pairText": "زود متضاد دیر است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-10-fa",
+   "input": "زود متضاد دیر است.",
+   "target": "زود و دیر معنای مخالف دارند.",
+   "language": "fa",
+   "category": "time_logic",
+   "concepts": [
+    "زود",
+    "دیر"
+   ],
+   "relations": [
+    {
+     "source": "زود",
+     "relation": "antonym_of",
+     "target": "دیر",
+     "label": true
+    }
+   ],
+   "pairText": "Early is the opposite of late.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-11-en",
+   "input": "Rich is the opposite of poor.",
+   "target": "Rich and poor have opposite meanings.",
+   "language": "en",
+   "category": "finance_institution",
+   "concepts": [
+    "rich",
+    "poor"
+   ],
+   "relations": [
+    {
+     "source": "rich",
+     "relation": "antonym_of",
+     "target": "poor",
+     "label": true
+    }
+   ],
+   "pairText": "ثروتمند متضاد فقیر است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-11-fa",
+   "input": "ثروتمند متضاد فقیر است.",
+   "target": "ثروتمند و فقیر معنای مخالف دارند.",
+   "language": "fa",
+   "category": "finance_institution",
+   "concepts": [
+    "ثروتمند",
+    "فقیر"
+   ],
+   "relations": [
+    {
+     "source": "ثروتمند",
+     "relation": "antonym_of",
+     "target": "فقیر",
+     "label": true
+    }
+   ],
+   "pairText": "Rich is the opposite of poor.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-12-en",
+   "input": "Wet is the opposite of dry.",
+   "target": "Wet and dry have opposite meanings.",
+   "language": "en",
+   "category": "general_concept",
+   "concepts": [
+    "wet",
+    "dry"
+   ],
+   "relations": [
+    {
+     "source": "wet",
+     "relation": "antonym_of",
+     "target": "dry",
+     "label": true
+    }
+   ],
+   "pairText": "خیس متضاد خشک است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-12-fa",
+   "input": "خیس متضاد خشک است.",
+   "target": "خیس و خشک معنای مخالف دارند.",
+   "language": "fa",
+   "category": "general_concept",
+   "concepts": [
+    "خیس",
+    "خشک"
+   ],
+   "relations": [
+    {
+     "source": "خیس",
+     "relation": "antonym_of",
+     "target": "خشک",
+     "label": true
+    }
+   ],
+   "pairText": "Wet is the opposite of dry.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-13-en",
+   "input": "Hard is the opposite of soft.",
+   "target": "Hard and soft have opposite meanings.",
+   "language": "en",
+   "category": "general_concept",
+   "concepts": [
+    "hard",
+    "soft"
+   ],
+   "relations": [
+    {
+     "source": "hard",
+     "relation": "antonym_of",
+     "target": "soft",
+     "label": true
+    }
+   ],
+   "pairText": "سخت متضاد نرم است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-13-fa",
+   "input": "سخت متضاد نرم است.",
+   "target": "سخت و نرم معنای مخالف دارند.",
+   "language": "fa",
+   "category": "general_concept",
+   "concepts": [
+    "سخت",
+    "نرم"
+   ],
+   "relations": [
+    {
+     "source": "سخت",
+     "relation": "antonym_of",
+     "target": "نرم",
+     "label": true
+    }
+   ],
+   "pairText": "Hard is the opposite of soft.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-15-en",
+   "input": "Win is the opposite of lose.",
+   "target": "Win and lose have opposite meanings.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "win",
+    "lose"
+   ],
+   "relations": [
+    {
+     "source": "win",
+     "relation": "antonym_of",
+     "target": "lose",
+     "label": true
+    }
+   ],
+   "pairText": "بردن متضاد باختن است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-15-fa",
+   "input": "بردن متضاد باختن است.",
+   "target": "بردن و باختن معنای مخالف دارند.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "بردن",
+    "باختن"
+   ],
+   "relations": [
+    {
+     "source": "بردن",
+     "relation": "antonym_of",
+     "target": "باختن",
+     "label": true
+    }
+   ],
+   "pairText": "Win is the opposite of lose.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-16-en",
+   "input": "Buy is the opposite of sell.",
+   "target": "Buy and sell have opposite meanings.",
+   "language": "en",
+   "category": "finance_institution",
+   "concepts": [
+    "buy",
+    "sell"
+   ],
+   "relations": [
+    {
+     "source": "buy",
+     "relation": "antonym_of",
+     "target": "sell",
+     "label": true
+    }
+   ],
+   "pairText": "خریدن متضاد فروختن است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-16-fa",
+   "input": "خریدن متضاد فروختن است.",
+   "target": "خریدن و فروختن معنای مخالف دارند.",
+   "language": "fa",
+   "category": "finance_institution",
+   "concepts": [
+    "خریدن",
+    "فروختن"
+   ],
+   "relations": [
+    {
+     "source": "خریدن",
+     "relation": "antonym_of",
+     "target": "فروختن",
+     "label": true
+    }
+   ],
+   "pairText": "Buy is the opposite of sell.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-17-en",
+   "input": "Begin is the opposite of end.",
+   "target": "Begin and end have opposite meanings.",
+   "language": "en",
+   "category": "time_logic",
+   "concepts": [
+    "begin",
+    "end"
+   ],
+   "relations": [
+    {
+     "source": "begin",
+     "relation": "antonym_of",
+     "target": "end",
+     "label": true
+    }
+   ],
+   "pairText": "شروع متضاد پایان است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-17-fa",
+   "input": "شروع متضاد پایان است.",
+   "target": "شروع و پایان معنای مخالف دارند.",
+   "language": "fa",
+   "category": "time_logic",
+   "concepts": [
+    "شروع",
+    "پایان"
+   ],
+   "relations": [
+    {
+     "source": "شروع",
+     "relation": "antonym_of",
+     "target": "پایان",
+     "label": true
+    }
+   ],
+   "pairText": "Begin is the opposite of end.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-18-en",
+   "input": "Clean is the opposite of dirty.",
+   "target": "Clean and dirty have opposite meanings.",
+   "language": "en",
+   "category": "general_concept",
+   "concepts": [
+    "clean",
+    "dirty"
+   ],
+   "relations": [
+    {
+     "source": "clean",
+     "relation": "antonym_of",
+     "target": "dirty",
+     "label": true
+    }
+   ],
+   "pairText": "تمیز متضاد کثیف است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-antonym_of-18-fa",
+   "input": "تمیز متضاد کثیف است.",
+   "target": "تمیز و کثیف معنای مخالف دارند.",
+   "language": "fa",
+   "category": "general_concept",
+   "concepts": [
+    "تمیز",
+    "کثیف"
+   ],
+   "relations": [
+    {
+     "source": "تمیز",
+     "relation": "antonym_of",
+     "target": "کثیف",
+     "label": true
+    }
+   ],
+   "pairText": "Clean is the opposite of dirty.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-synonym_of-00-en",
+   "input": "Quick means the same as fast.",
+   "target": "Quick and fast are synonyms.",
+   "language": "en",
+   "category": "general_concept",
+   "concepts": [
+    "quick",
+    "fast"
+   ],
+   "relations": [
+    {
+     "source": "quick",
+     "relation": "synonym_of",
+     "target": "fast",
+     "label": true
+    }
+   ],
+   "pairText": "تند هم‌معنی سریع است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-synonym_of-00-fa",
+   "input": "تند هم‌معنی سریع است.",
+   "target": "تند و سریع مترادف‌اند.",
+   "language": "fa",
+   "category": "general_concept",
+   "concepts": [
+    "تند",
+    "سریع"
+   ],
+   "relations": [
+    {
+     "source": "تند",
+     "relation": "synonym_of",
+     "target": "سریع",
+     "label": true
+    }
+   ],
+   "pairText": "Quick means the same as fast.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-synonym_of-01-en",
+   "input": "Begin means the same as start.",
+   "target": "Begin and start are synonyms.",
+   "language": "en",
+   "category": "time_logic",
+   "concepts": [
+    "begin",
+    "start"
+   ],
+   "relations": [
+    {
+     "source": "begin",
+     "relation": "synonym_of",
+     "target": "start",
+     "label": true
+    }
+   ],
+   "pairText": "آغاز هم‌معنی شروع است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-synonym_of-01-fa",
+   "input": "آغاز هم‌معنی شروع است.",
+   "target": "آغاز و شروع مترادف‌اند.",
+   "language": "fa",
+   "category": "time_logic",
+   "concepts": [
+    "آغاز",
+    "شروع"
+   ],
+   "relations": [
+    {
+     "source": "آغاز",
+     "relation": "synonym_of",
+     "target": "شروع",
+     "label": true
+    }
+   ],
+   "pairText": "Begin means the same as start.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-synonym_of-02-en",
+   "input": "Happy means the same as glad.",
+   "target": "Happy and glad are synonyms.",
+   "language": "en",
+   "category": "emotion_cognition",
+   "concepts": [
+    "happy",
+    "glad"
+   ],
+   "relations": [
+    {
+     "source": "happy",
+     "relation": "synonym_of",
+     "target": "glad",
+     "label": true
+    }
+   ],
+   "pairText": "شاد هم‌معنی خوشحال است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-synonym_of-02-fa",
+   "input": "شاد هم‌معنی خوشحال است.",
+   "target": "شاد و خوشحال مترادف‌اند.",
+   "language": "fa",
+   "category": "emotion_cognition",
+   "concepts": [
+    "شاد",
+    "خوشحال"
+   ],
+   "relations": [
+    {
+     "source": "شاد",
+     "relation": "synonym_of",
+     "target": "خوشحال",
+     "label": true
+    }
+   ],
+   "pairText": "Happy means the same as glad.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-synonym_of-03-en",
+   "input": "Car means the same as automobile.",
+   "target": "Car and automobile are synonyms.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "car",
+    "automobile"
+   ],
+   "relations": [
+    {
+     "source": "car",
+     "relation": "synonym_of",
+     "target": "automobile",
+     "label": true
+    }
+   ],
+   "pairText": "ماشین هم‌معنی خودرو است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-synonym_of-03-fa",
+   "input": "ماشین هم‌معنی خودرو است.",
+   "target": "ماشین و خودرو مترادف‌اند.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "ماشین",
+    "خودرو"
+   ],
+   "relations": [
+    {
+     "source": "ماشین",
+     "relation": "synonym_of",
+     "target": "خودرو",
+     "label": true
+    }
+   ],
+   "pairText": "Car means the same as automobile.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-synonym_of-05-en",
+   "input": "Doctor means the same as physician.",
+   "target": "Doctor and physician are synonyms.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "doctor",
+    "physician"
+   ],
+   "relations": [
+    {
+     "source": "doctor",
+     "relation": "synonym_of",
+     "target": "physician",
+     "label": true
+    }
+   ],
+   "pairText": "دکتر هم‌معنی پزشک است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-synonym_of-05-fa",
+   "input": "دکتر هم‌معنی پزشک است.",
+   "target": "دکتر و پزشک مترادف‌اند.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "دکتر",
+    "پزشک"
+   ],
+   "relations": [
+    {
+     "source": "دکتر",
+     "relation": "synonym_of",
+     "target": "پزشک",
+     "label": true
+    }
+   ],
+   "pairText": "Doctor means the same as physician.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-synonym_of-06-en",
+   "input": "Kid means the same as child.",
+   "target": "Kid and child are synonyms.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "kid",
+    "child"
+   ],
+   "relations": [
+    {
+     "source": "kid",
+     "relation": "synonym_of",
+     "target": "child",
+     "label": true
+    }
+   ],
+   "pairText": "بچه هم‌معنی کودک است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-synonym_of-06-fa",
+   "input": "بچه هم‌معنی کودک است.",
+   "target": "بچه و کودک مترادف‌اند.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "بچه",
+    "کودک"
+   ],
+   "relations": [
+    {
+     "source": "بچه",
+     "relation": "synonym_of",
+     "target": "کودک",
+     "label": true
+    }
+   ],
+   "pairText": "Kid means the same as child.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-synonym_of-07-en",
+   "input": "Ill means the same as sick.",
+   "target": "Ill and sick are synonyms.",
+   "language": "en",
+   "category": "general_concept",
+   "concepts": [
+    "ill",
+    "sick"
+   ],
+   "relations": [
+    {
+     "source": "ill",
+     "relation": "synonym_of",
+     "target": "sick",
+     "label": true
+    }
+   ],
+   "pairText": "مریض هم‌معنی بیمار است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-synonym_of-07-fa",
+   "input": "مریض هم‌معنی بیمار است.",
+   "target": "مریض و بیمار مترادف‌اند.",
+   "language": "fa",
+   "category": "general_concept",
+   "concepts": [
+    "مریض",
+    "بیمار"
+   ],
+   "relations": [
+    {
+     "source": "مریض",
+     "relation": "synonym_of",
+     "target": "بیمار",
+     "label": true
+    }
+   ],
+   "pairText": "Ill means the same as sick.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-synonym_of-08-en",
+   "input": "Error means the same as mistake.",
+   "target": "Error and mistake are synonyms.",
+   "language": "en",
+   "category": "general_concept",
+   "concepts": [
+    "error",
+    "mistake"
+   ],
+   "relations": [
+    {
+     "source": "error",
+     "relation": "synonym_of",
+     "target": "mistake",
+     "label": true
+    }
+   ],
+   "pairText": "خطا هم‌معنی اشتباه است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-synonym_of-08-fa",
+   "input": "خطا هم‌معنی اشتباه است.",
+   "target": "خطا و اشتباه مترادف‌اند.",
+   "language": "fa",
+   "category": "general_concept",
+   "concepts": [
+    "خطا",
+    "اشتباه"
+   ],
+   "relations": [
+    {
+     "source": "خطا",
+     "relation": "synonym_of",
+     "target": "اشتباه",
+     "label": true
+    }
+   ],
+   "pairText": "Error means the same as mistake.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-synonym_of-10-en",
+   "input": "Angry means the same as mad.",
+   "target": "Angry and mad are synonyms.",
+   "language": "en",
+   "category": "emotion_cognition",
+   "concepts": [
+    "angry",
+    "mad"
+   ],
+   "relations": [
+    {
+     "source": "angry",
+     "relation": "synonym_of",
+     "target": "mad",
+     "label": true
+    }
+   ],
+   "pairText": "عصبانی هم‌معنی خشمگین است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-synonym_of-10-fa",
+   "input": "عصبانی هم‌معنی خشمگین است.",
+   "target": "عصبانی و خشمگین مترادف‌اند.",
+   "language": "fa",
+   "category": "emotion_cognition",
+   "concepts": [
+    "عصبانی",
+    "خشمگین"
+   ],
+   "relations": [
+    {
+     "source": "عصبانی",
+     "relation": "synonym_of",
+     "target": "خشمگین",
+     "label": true
+    }
+   ],
+   "pairText": "Angry means the same as mad.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-synonym_of-11-en",
+   "input": "Difficult means the same as hard.",
+   "target": "Difficult and hard are synonyms.",
+   "language": "en",
+   "category": "general_concept",
+   "concepts": [
+    "difficult",
+    "hard"
+   ],
+   "relations": [
+    {
+     "source": "difficult",
+     "relation": "synonym_of",
+     "target": "hard",
+     "label": true
+    }
+   ],
+   "pairText": "دشوار هم‌معنی سخت است.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-synonym_of-11-fa",
+   "input": "دشوار هم‌معنی سخت است.",
+   "target": "دشوار و سخت مترادف‌اند.",
+   "language": "fa",
+   "category": "general_concept",
+   "concepts": [
+    "دشوار",
+    "سخت"
+   ],
+   "relations": [
+    {
+     "source": "دشوار",
+     "relation": "synonym_of",
+     "target": "سخت",
+     "label": true
+    }
+   ],
+   "pairText": "Difficult means the same as hard.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-00-en",
+   "input": "A bird can fly.",
+   "target": "A bird is able to fly.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "bird",
+    "fly"
+   ],
+   "relations": [
+    {
+     "source": "bird",
+     "relation": "capable_of",
+     "target": "fly",
+     "label": true
+    }
+   ],
+   "pairText": "پرنده می‌تواند پرواز کند.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-00-fa",
+   "input": "پرنده می‌تواند پرواز کند.",
+   "target": "پرنده توانایی پرواز دارد.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "پرنده",
+    "پرواز"
+   ],
+   "relations": [
+    {
+     "source": "پرنده",
+     "relation": "capable_of",
+     "target": "پرواز",
+     "label": true
+    }
+   ],
+   "pairText": "A bird can fly.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-01-en",
+   "input": "A fish can swim.",
+   "target": "A fish is able to swim.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "fish",
+    "swim"
+   ],
+   "relations": [
+    {
+     "source": "fish",
+     "relation": "capable_of",
+     "target": "swim",
+     "label": true
+    }
+   ],
+   "pairText": "ماهی می‌تواند شنا کند.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-01-fa",
+   "input": "ماهی می‌تواند شنا کند.",
+   "target": "ماهی توانایی شنا دارد.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "ماهی",
+    "شنا"
+   ],
+   "relations": [
+    {
+     "source": "ماهی",
+     "relation": "capable_of",
+     "target": "شنا",
+     "label": true
+    }
+   ],
+   "pairText": "A fish can swim.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-02-en",
+   "input": "A dog can bark.",
+   "target": "A dog is able to bark.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "dog",
+    "bark"
+   ],
+   "relations": [
+    {
+     "source": "dog",
+     "relation": "capable_of",
+     "target": "bark",
+     "label": true
+    }
+   ],
+   "pairText": "سگ می‌تواند پارس کند.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-02-fa",
+   "input": "سگ می‌تواند پارس کند.",
+   "target": "سگ توانایی پارس دارد.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "سگ",
+    "پارس"
+   ],
+   "relations": [
+    {
+     "source": "سگ",
+     "relation": "capable_of",
+     "target": "پارس",
+     "label": true
+    }
+   ],
+   "pairText": "A dog can bark.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-03-en",
+   "input": "A cheetah can run very fast.",
+   "target": "A cheetah is able to run very fast.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "cheetah",
+    "run"
+   ],
+   "relations": [
+    {
+     "source": "cheetah",
+     "relation": "capable_of",
+     "target": "run",
+     "label": true
+    }
+   ],
+   "pairText": "یوزپلنگ می‌تواند خیلی سریع بدود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-03-fa",
+   "input": "یوزپلنگ می‌تواند خیلی سریع بدود.",
+   "target": "یوزپلنگ توانایی دویدن دارد.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "یوزپلنگ",
+    "دویدن"
+   ],
+   "relations": [
+    {
+     "source": "یوزپلنگ",
+     "relation": "capable_of",
+     "target": "دویدن",
+     "label": true
+    }
+   ],
+   "pairText": "A cheetah can run very fast.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-05-en",
+   "input": "A bee can make honey.",
+   "target": "A bee is able to make honey.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "bee",
+    "make"
+   ],
+   "relations": [
+    {
+     "source": "bee",
+     "relation": "capable_of",
+     "target": "make",
+     "label": true
+    }
+   ],
+   "pairText": "زنبور می‌تواند عسل تولید کند.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-05-fa",
+   "input": "زنبور می‌تواند عسل تولید کند.",
+   "target": "زنبور توانایی تولید عسل دارد.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "زنبور",
+    "تولید عسل"
+   ],
+   "relations": [
+    {
+     "source": "زنبور",
+     "relation": "capable_of",
+     "target": "تولید عسل",
+     "label": true
+    }
+   ],
+   "pairText": "A bee can make honey.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-06-en",
+   "input": "A spider can spin webs.",
+   "target": "A spider is able to spin webs.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "spider",
+    "spin"
+   ],
+   "relations": [
+    {
+     "source": "spider",
+     "relation": "capable_of",
+     "target": "spin",
+     "label": true
+    }
+   ],
+   "pairText": "عنکبوت می‌تواند تار ببافد.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-06-fa",
+   "input": "عنکبوت می‌تواند تار ببافد.",
+   "target": "عنکبوت توانایی تار تنیدن دارد.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "عنکبوت",
+    "تار تنیدن"
+   ],
+   "relations": [
+    {
+     "source": "عنکبوت",
+     "relation": "capable_of",
+     "target": "تار تنیدن",
+     "label": true
+    }
+   ],
+   "pairText": "A spider can spin webs.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-07-en",
+   "input": "A cow can give milk.",
+   "target": "A cow is able to give milk.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "cow",
+    "give"
+   ],
+   "relations": [
+    {
+     "source": "cow",
+     "relation": "capable_of",
+     "target": "give",
+     "label": true
+    }
+   ],
+   "pairText": "گاو می‌تواند شیر بدهد.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-07-fa",
+   "input": "گاو می‌تواند شیر بدهد.",
+   "target": "گاو توانایی شیر دادن دارد.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "گاو",
+    "شیر دادن"
+   ],
+   "relations": [
+    {
+     "source": "گاو",
+     "relation": "capable_of",
+     "target": "شیر دادن",
+     "label": true
+    }
+   ],
+   "pairText": "A cow can give milk.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-08-en",
+   "input": "An eagle can see far away.",
+   "target": "An eagle is able to see far away.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "eagle",
+    "see"
+   ],
+   "relations": [
+    {
+     "source": "eagle",
+     "relation": "capable_of",
+     "target": "see",
+     "label": true
+    }
+   ],
+   "pairText": "عقاب می‌تواند دور را ببیند.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-08-fa",
+   "input": "عقاب می‌تواند دور را ببیند.",
+   "target": "عقاب توانایی دیدن از دور دارد.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "عقاب",
+    "دیدن از دور"
+   ],
+   "relations": [
+    {
+     "source": "عقاب",
+     "relation": "capable_of",
+     "target": "دیدن از دور",
+     "label": true
+    }
+   ],
+   "pairText": "An eagle can see far away.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-10-en",
+   "input": "A camel can survive in deserts.",
+   "target": "A camel is able to survive in deserts.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "camel",
+    "survive"
+   ],
+   "relations": [
+    {
+     "source": "camel",
+     "relation": "capable_of",
+     "target": "survive",
+     "label": true
+    }
+   ],
+   "pairText": "شتر می‌تواند در بیابان زنده بماند.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-10-fa",
+   "input": "شتر می‌تواند در بیابان زنده بماند.",
+   "target": "شتر توانایی زنده ماندن در بیابان دارد.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "شتر",
+    "زنده ماندن در بیابان"
+   ],
+   "relations": [
+    {
+     "source": "شتر",
+     "relation": "capable_of",
+     "target": "زنده ماندن در بیابان",
+     "label": true
+    }
+   ],
+   "pairText": "A camel can survive in deserts.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-11-en",
+   "input": "A computer can store data.",
+   "target": "A computer is able to store data.",
+   "language": "en",
+   "category": "computing_ai",
+   "concepts": [
+    "computer",
+    "store"
+   ],
+   "relations": [
+    {
+     "source": "computer",
+     "relation": "capable_of",
+     "target": "store",
+     "label": true
+    }
+   ],
+   "pairText": "رایانه می‌تواند داده ذخیره کند.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-11-fa",
+   "input": "رایانه می‌تواند داده ذخیره کند.",
+   "target": "رایانه توانایی ذخیره داده دارد.",
+   "language": "fa",
+   "category": "computing_ai",
+   "concepts": [
+    "رایانه",
+    "ذخیره داده"
+   ],
+   "relations": [
+    {
+     "source": "رایانه",
+     "relation": "capable_of",
+     "target": "ذخیره داده",
+     "label": true
+    }
+   ],
+   "pairText": "A computer can store data.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-12-en",
+   "input": "A baby can cry.",
+   "target": "A baby is able to cry.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "baby",
+    "cry"
+   ],
+   "relations": [
+    {
+     "source": "baby",
+     "relation": "capable_of",
+     "target": "cry",
+     "label": true
+    }
+   ],
+   "pairText": "نوزاد می‌تواند گریه کند.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-12-fa",
+   "input": "نوزاد می‌تواند گریه کند.",
+   "target": "نوزاد توانایی گریه دارد.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "نوزاد",
+    "گریه"
+   ],
+   "relations": [
+    {
+     "source": "نوزاد",
+     "relation": "capable_of",
+     "target": "گریه",
+     "label": true
+    }
+   ],
+   "pairText": "A baby can cry.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-13-en",
+   "input": "A singer can sing.",
+   "target": "A singer is able to sing.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "singer",
+    "sing"
+   ],
+   "relations": [
+    {
+     "source": "singer",
+     "relation": "capable_of",
+     "target": "sing",
+     "label": true
+    }
+   ],
+   "pairText": "خواننده می‌تواند آواز بخواند.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-13-fa",
+   "input": "خواننده می‌تواند آواز بخواند.",
+   "target": "خواننده توانایی آواز خواندن دارد.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "خواننده",
+    "آواز خواندن"
+   ],
+   "relations": [
+    {
+     "source": "خواننده",
+     "relation": "capable_of",
+     "target": "آواز خواندن",
+     "label": true
+    }
+   ],
+   "pairText": "A singer can sing.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-15-en",
+   "input": "A hen can lay eggs.",
+   "target": "A hen is able to lay eggs.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "hen",
+    "lay"
+   ],
+   "relations": [
+    {
+     "source": "hen",
+     "relation": "capable_of",
+     "target": "lay",
+     "label": true
+    }
+   ],
+   "pairText": "مرغ می‌تواند تخم بگذارد.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-15-fa",
+   "input": "مرغ می‌تواند تخم بگذارد.",
+   "target": "مرغ توانایی تخم‌گذاری دارد.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "مرغ",
+    "تخم‌گذاری"
+   ],
+   "relations": [
+    {
+     "source": "مرغ",
+     "relation": "capable_of",
+     "target": "تخم‌گذاری",
+     "label": true
+    }
+   ],
+   "pairText": "A hen can lay eggs.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-16-en",
+   "input": "A horse can gallop.",
+   "target": "A horse is able to gallop.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "horse",
+    "gallop"
+   ],
+   "relations": [
+    {
+     "source": "horse",
+     "relation": "capable_of",
+     "target": "gallop",
+     "label": true
+    }
+   ],
+   "pairText": "اسب می‌تواند چهارنعل برود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-capable_of-16-fa",
+   "input": "اسب می‌تواند چهارنعل برود.",
+   "target": "اسب توانایی چهارنعل دارد.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "اسب",
+    "چهارنعل"
+   ],
+   "relations": [
+    {
+     "source": "اسب",
+     "relation": "capable_of",
+     "target": "چهارنعل",
+     "label": true
+    }
+   ],
+   "pairText": "A horse can gallop.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-00-en",
+   "input": "The English word sun means the Persian word khorshid.",
+   "target": "Sun is the translation of khorshid.",
+   "language": "en",
+   "category": "translation_pair",
+   "concepts": [
+    "sun",
+    "خورشید"
+   ],
+   "relations": [
+    {
+     "source": "sun",
+     "relation": "translation_of",
+     "target": "خورشید",
+     "label": true
+    }
+   ],
+   "pairText": "کلمه انگلیسی sun یعنی خورشید.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-00-fa",
+   "input": "کلمه انگلیسی sun یعنی خورشید.",
+   "target": "sun ترجمه خورشید است.",
+   "language": "fa",
+   "category": "translation_pair",
+   "concepts": [
+    "sun",
+    "خورشید"
+   ],
+   "relations": [
+    {
+     "source": "sun",
+     "relation": "translation_of",
+     "target": "خورشید",
+     "label": true
+    }
+   ],
+   "pairText": "The English word sun means the Persian word khorshid.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-01-en",
+   "input": "The English word moon means the Persian word mah.",
+   "target": "Moon is the translation of mah.",
+   "language": "en",
+   "category": "translation_pair",
+   "concepts": [
+    "moon",
+    "ماه"
+   ],
+   "relations": [
+    {
+     "source": "moon",
+     "relation": "translation_of",
+     "target": "ماه",
+     "label": true
+    }
+   ],
+   "pairText": "کلمه انگلیسی moon یعنی ماه.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-01-fa",
+   "input": "کلمه انگلیسی moon یعنی ماه.",
+   "target": "moon ترجمه ماه است.",
+   "language": "fa",
+   "category": "translation_pair",
+   "concepts": [
+    "moon",
+    "ماه"
+   ],
+   "relations": [
+    {
+     "source": "moon",
+     "relation": "translation_of",
+     "target": "ماه",
+     "label": true
+    }
+   ],
+   "pairText": "The English word moon means the Persian word mah.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-02-en",
+   "input": "The English word tree means the Persian word derakht.",
+   "target": "Tree is the translation of derakht.",
+   "language": "en",
+   "category": "translation_pair",
+   "concepts": [
+    "tree",
+    "درخت"
+   ],
+   "relations": [
+    {
+     "source": "tree",
+     "relation": "translation_of",
+     "target": "درخت",
+     "label": true
+    }
+   ],
+   "pairText": "کلمه انگلیسی tree یعنی درخت.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-02-fa",
+   "input": "کلمه انگلیسی tree یعنی درخت.",
+   "target": "tree ترجمه درخت است.",
+   "language": "fa",
+   "category": "translation_pair",
+   "concepts": [
+    "tree",
+    "درخت"
+   ],
+   "relations": [
+    {
+     "source": "tree",
+     "relation": "translation_of",
+     "target": "درخت",
+     "label": true
+    }
+   ],
+   "pairText": "The English word tree means the Persian word derakht.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-03-en",
+   "input": "The English word house means the Persian word khaneh.",
+   "target": "House is the translation of khaneh.",
+   "language": "en",
+   "category": "translation_pair",
+   "concepts": [
+    "house",
+    "خانه"
+   ],
+   "relations": [
+    {
+     "source": "house",
+     "relation": "translation_of",
+     "target": "خانه",
+     "label": true
+    }
+   ],
+   "pairText": "کلمه انگلیسی house یعنی خانه.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-03-fa",
+   "input": "کلمه انگلیسی house یعنی خانه.",
+   "target": "house ترجمه خانه است.",
+   "language": "fa",
+   "category": "translation_pair",
+   "concepts": [
+    "house",
+    "خانه"
+   ],
+   "relations": [
+    {
+     "source": "house",
+     "relation": "translation_of",
+     "target": "خانه",
+     "label": true
+    }
+   ],
+   "pairText": "The English word house means the Persian word khaneh.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-05-en",
+   "input": "The English word cat means the Persian word gorbeh.",
+   "target": "Cat is the translation of gorbeh.",
+   "language": "en",
+   "category": "translation_pair",
+   "concepts": [
+    "cat",
+    "گربه"
+   ],
+   "relations": [
+    {
+     "source": "cat",
+     "relation": "translation_of",
+     "target": "گربه",
+     "label": true
+    }
+   ],
+   "pairText": "کلمه انگلیسی cat یعنی گربه.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-05-fa",
+   "input": "کلمه انگلیسی cat یعنی گربه.",
+   "target": "cat ترجمه گربه است.",
+   "language": "fa",
+   "category": "translation_pair",
+   "concepts": [
+    "cat",
+    "گربه"
+   ],
+   "relations": [
+    {
+     "source": "cat",
+     "relation": "translation_of",
+     "target": "گربه",
+     "label": true
+    }
+   ],
+   "pairText": "The English word cat means the Persian word gorbeh.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-06-en",
+   "input": "The English word friend means the Persian word dust.",
+   "target": "Friend is the translation of dust.",
+   "language": "en",
+   "category": "translation_pair",
+   "concepts": [
+    "friend",
+    "دوست"
+   ],
+   "relations": [
+    {
+     "source": "friend",
+     "relation": "translation_of",
+     "target": "دوست",
+     "label": true
+    }
+   ],
+   "pairText": "کلمه انگلیسی friend یعنی دوست.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-06-fa",
+   "input": "کلمه انگلیسی friend یعنی دوست.",
+   "target": "friend ترجمه دوست است.",
+   "language": "fa",
+   "category": "translation_pair",
+   "concepts": [
+    "friend",
+    "دوست"
+   ],
+   "relations": [
+    {
+     "source": "friend",
+     "relation": "translation_of",
+     "target": "دوست",
+     "label": true
+    }
+   ],
+   "pairText": "The English word friend means the Persian word dust.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-07-en",
+   "input": "The English word school means the Persian word madreseh.",
+   "target": "School is the translation of madreseh.",
+   "language": "en",
+   "category": "translation_pair",
+   "concepts": [
+    "school",
+    "مدرسه"
+   ],
+   "relations": [
+    {
+     "source": "school",
+     "relation": "translation_of",
+     "target": "مدرسه",
+     "label": true
+    }
+   ],
+   "pairText": "کلمه انگلیسی school یعنی مدرسه.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-07-fa",
+   "input": "کلمه انگلیسی school یعنی مدرسه.",
+   "target": "school ترجمه مدرسه است.",
+   "language": "fa",
+   "category": "translation_pair",
+   "concepts": [
+    "school",
+    "مدرسه"
+   ],
+   "relations": [
+    {
+     "source": "school",
+     "relation": "translation_of",
+     "target": "مدرسه",
+     "label": true
+    }
+   ],
+   "pairText": "The English word school means the Persian word madreseh.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-08-en",
+   "input": "The English word city means the Persian word shahr.",
+   "target": "City is the translation of shahr.",
+   "language": "en",
+   "category": "translation_pair",
+   "concepts": [
+    "city",
+    "شهر"
+   ],
+   "relations": [
+    {
+     "source": "city",
+     "relation": "translation_of",
+     "target": "شهر",
+     "label": true
+    }
+   ],
+   "pairText": "کلمه انگلیسی city یعنی شهر.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-08-fa",
+   "input": "کلمه انگلیسی city یعنی شهر.",
+   "target": "city ترجمه شهر است.",
+   "language": "fa",
+   "category": "translation_pair",
+   "concepts": [
+    "city",
+    "شهر"
+   ],
+   "relations": [
+    {
+     "source": "city",
+     "relation": "translation_of",
+     "target": "شهر",
+     "label": true
+    }
+   ],
+   "pairText": "The English word city means the Persian word shahr.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-10-en",
+   "input": "The English word sea means the Persian word darya.",
+   "target": "Sea is the translation of darya.",
+   "language": "en",
+   "category": "translation_pair",
+   "concepts": [
+    "sea",
+    "دریا"
+   ],
+   "relations": [
+    {
+     "source": "sea",
+     "relation": "translation_of",
+     "target": "دریا",
+     "label": true
+    }
+   ],
+   "pairText": "کلمه انگلیسی sea یعنی دریا.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-10-fa",
+   "input": "کلمه انگلیسی sea یعنی دریا.",
+   "target": "sea ترجمه دریا است.",
+   "language": "fa",
+   "category": "translation_pair",
+   "concepts": [
+    "sea",
+    "دریا"
+   ],
+   "relations": [
+    {
+     "source": "sea",
+     "relation": "translation_of",
+     "target": "دریا",
+     "label": true
+    }
+   ],
+   "pairText": "The English word sea means the Persian word darya.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-11-en",
+   "input": "The English word fire means the Persian word atash.",
+   "target": "Fire is the translation of atash.",
+   "language": "en",
+   "category": "translation_pair",
+   "concepts": [
+    "fire",
+    "آتش"
+   ],
+   "relations": [
+    {
+     "source": "fire",
+     "relation": "translation_of",
+     "target": "آتش",
+     "label": true
+    }
+   ],
+   "pairText": "کلمه انگلیسی fire یعنی آتش.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-11-fa",
+   "input": "کلمه انگلیسی fire یعنی آتش.",
+   "target": "fire ترجمه آتش است.",
+   "language": "fa",
+   "category": "translation_pair",
+   "concepts": [
+    "fire",
+    "آتش"
+   ],
+   "relations": [
+    {
+     "source": "fire",
+     "relation": "translation_of",
+     "target": "آتش",
+     "label": true
+    }
+   ],
+   "pairText": "The English word fire means the Persian word atash.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-12-en",
+   "input": "The English word flower means the Persian word gol.",
+   "target": "Flower is the translation of gol.",
+   "language": "en",
+   "category": "translation_pair",
+   "concepts": [
+    "flower",
+    "گل"
+   ],
+   "relations": [
+    {
+     "source": "flower",
+     "relation": "translation_of",
+     "target": "گل",
+     "label": true
+    }
+   ],
+   "pairText": "کلمه انگلیسی flower یعنی گل.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-12-fa",
+   "input": "کلمه انگلیسی flower یعنی گل.",
+   "target": "flower ترجمه گل است.",
+   "language": "fa",
+   "category": "translation_pair",
+   "concepts": [
+    "flower",
+    "گل"
+   ],
+   "relations": [
+    {
+     "source": "flower",
+     "relation": "translation_of",
+     "target": "گل",
+     "label": true
+    }
+   ],
+   "pairText": "The English word flower means the Persian word gol.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-13-en",
+   "input": "The English word night means the Persian word shab.",
+   "target": "Night is the translation of shab.",
+   "language": "en",
+   "category": "translation_pair",
+   "concepts": [
+    "night",
+    "شب"
+   ],
+   "relations": [
+    {
+     "source": "night",
+     "relation": "translation_of",
+     "target": "شب",
+     "label": true
+    }
+   ],
+   "pairText": "کلمه انگلیسی night یعنی شب.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-13-fa",
+   "input": "کلمه انگلیسی night یعنی شب.",
+   "target": "night ترجمه شب است.",
+   "language": "fa",
+   "category": "translation_pair",
+   "concepts": [
+    "night",
+    "شب"
+   ],
+   "relations": [
+    {
+     "source": "night",
+     "relation": "translation_of",
+     "target": "شب",
+     "label": true
+    }
+   ],
+   "pairText": "The English word night means the Persian word shab.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-15-en",
+   "input": "The English word door means the Persian word dar.",
+   "target": "Door is the translation of dar.",
+   "language": "en",
+   "category": "translation_pair",
+   "concepts": [
+    "door",
+    "در"
+   ],
+   "relations": [
+    {
+     "source": "door",
+     "relation": "translation_of",
+     "target": "در",
+     "label": true
+    }
+   ],
+   "pairText": "کلمه انگلیسی door یعنی در.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-15-fa",
+   "input": "کلمه انگلیسی door یعنی در.",
+   "target": "door ترجمه در است.",
+   "language": "fa",
+   "category": "translation_pair",
+   "concepts": [
+    "door",
+    "در"
+   ],
+   "relations": [
+    {
+     "source": "door",
+     "relation": "translation_of",
+     "target": "در",
+     "label": true
+    }
+   ],
+   "pairText": "The English word door means the Persian word dar.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-16-en",
+   "input": "The English word window means the Persian word panjereh.",
+   "target": "Window is the translation of panjereh.",
+   "language": "en",
+   "category": "translation_pair",
+   "concepts": [
+    "window",
+    "پنجره"
+   ],
+   "relations": [
+    {
+     "source": "window",
+     "relation": "translation_of",
+     "target": "پنجره",
+     "label": true
+    }
+   ],
+   "pairText": "کلمه انگلیسی window یعنی پنجره.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-16-fa",
+   "input": "کلمه انگلیسی window یعنی پنجره.",
+   "target": "window ترجمه پنجره است.",
+   "language": "fa",
+   "category": "translation_pair",
+   "concepts": [
+    "window",
+    "پنجره"
+   ],
+   "relations": [
+    {
+     "source": "window",
+     "relation": "translation_of",
+     "target": "پنجره",
+     "label": true
+    }
+   ],
+   "pairText": "The English word window means the Persian word panjereh.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-17-en",
+   "input": "The English word table means the Persian word miz.",
+   "target": "Table is the translation of miz.",
+   "language": "en",
+   "category": "translation_pair",
+   "concepts": [
+    "table",
+    "میز"
+   ],
+   "relations": [
+    {
+     "source": "table",
+     "relation": "translation_of",
+     "target": "میز",
+     "label": true
+    }
+   ],
+   "pairText": "کلمه انگلیسی table یعنی میز.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-17-fa",
+   "input": "کلمه انگلیسی table یعنی میز.",
+   "target": "table ترجمه میز است.",
+   "language": "fa",
+   "category": "translation_pair",
+   "concepts": [
+    "table",
+    "میز"
+   ],
+   "relations": [
+    {
+     "source": "table",
+     "relation": "translation_of",
+     "target": "میز",
+     "label": true
+    }
+   ],
+   "pairText": "The English word table means the Persian word miz.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-18-en",
+   "input": "The English word chair means the Persian word sandali.",
+   "target": "Chair is the translation of sandali.",
+   "language": "en",
+   "category": "translation_pair",
+   "concepts": [
+    "chair",
+    "صندلی"
+   ],
+   "relations": [
+    {
+     "source": "chair",
+     "relation": "translation_of",
+     "target": "صندلی",
+     "label": true
+    }
+   ],
+   "pairText": "کلمه انگلیسی chair یعنی صندلی.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-18-fa",
+   "input": "کلمه انگلیسی chair یعنی صندلی.",
+   "target": "chair ترجمه صندلی است.",
+   "language": "fa",
+   "category": "translation_pair",
+   "concepts": [
+    "chair",
+    "صندلی"
+   ],
+   "relations": [
+    {
+     "source": "chair",
+     "relation": "translation_of",
+     "target": "صندلی",
+     "label": true
+    }
+   ],
+   "pairText": "The English word chair means the Persian word sandali.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-20-en",
+   "input": "The English word rain means the Persian word baran.",
+   "target": "Rain is the translation of baran.",
+   "language": "en",
+   "category": "translation_pair",
+   "concepts": [
+    "rain",
+    "باران"
+   ],
+   "relations": [
+    {
+     "source": "rain",
+     "relation": "translation_of",
+     "target": "باران",
+     "label": true
+    }
+   ],
+   "pairText": "کلمه انگلیسی rain یعنی باران.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-20-fa",
+   "input": "کلمه انگلیسی rain یعنی باران.",
+   "target": "rain ترجمه باران است.",
+   "language": "fa",
+   "category": "translation_pair",
+   "concepts": [
+    "rain",
+    "باران"
+   ],
+   "relations": [
+    {
+     "source": "rain",
+     "relation": "translation_of",
+     "target": "باران",
+     "label": true
+    }
+   ],
+   "pairText": "The English word rain means the Persian word baran.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-21-en",
+   "input": "The English word snow means the Persian word barf.",
+   "target": "Snow is the translation of barf.",
+   "language": "en",
+   "category": "translation_pair",
+   "concepts": [
+    "snow",
+    "برف"
+   ],
+   "relations": [
+    {
+     "source": "snow",
+     "relation": "translation_of",
+     "target": "برف",
+     "label": true
+    }
+   ],
+   "pairText": "کلمه انگلیسی snow یعنی برف.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-21-fa",
+   "input": "کلمه انگلیسی snow یعنی برف.",
+   "target": "snow ترجمه برف است.",
+   "language": "fa",
+   "category": "translation_pair",
+   "concepts": [
+    "snow",
+    "برف"
+   ],
+   "relations": [
+    {
+     "source": "snow",
+     "relation": "translation_of",
+     "target": "برف",
+     "label": true
+    }
+   ],
+   "pairText": "The English word snow means the Persian word barf.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-22-en",
+   "input": "The English word wind means the Persian word bad.",
+   "target": "Wind is the translation of bad.",
+   "language": "en",
+   "category": "translation_pair",
+   "concepts": [
+    "wind",
+    "باد"
+   ],
+   "relations": [
+    {
+     "source": "wind",
+     "relation": "translation_of",
+     "target": "باد",
+     "label": true
+    }
+   ],
+   "pairText": "کلمه انگلیسی wind یعنی باد.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-22-fa",
+   "input": "کلمه انگلیسی wind یعنی باد.",
+   "target": "wind ترجمه باد است.",
+   "language": "fa",
+   "category": "translation_pair",
+   "concepts": [
+    "wind",
+    "باد"
+   ],
+   "relations": [
+    {
+     "source": "wind",
+     "relation": "translation_of",
+     "target": "باد",
+     "label": true
+    }
+   ],
+   "pairText": "The English word wind means the Persian word bad.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-23-en",
+   "input": "The English word river means the Persian word rud.",
+   "target": "River is the translation of rud.",
+   "language": "en",
+   "category": "translation_pair",
+   "concepts": [
+    "river",
+    "رود"
+   ],
+   "relations": [
+    {
+     "source": "river",
+     "relation": "translation_of",
+     "target": "رود",
+     "label": true
+    }
+   ],
+   "pairText": "کلمه انگلیسی river یعنی رود.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-translation_of-23-fa",
+   "input": "کلمه انگلیسی river یعنی رود.",
+   "target": "river ترجمه رود است.",
+   "language": "fa",
+   "category": "translation_pair",
+   "concepts": [
+    "river",
+    "رود"
+   ],
+   "relations": [
+    {
+     "source": "river",
+     "relation": "translation_of",
+     "target": "رود",
+     "label": true
+    }
+   ],
+   "pairText": "The English word river means the Persian word rud.",
+   "pairSimilarity": 1
+  },
+  {
+   "id": "tr-neg-is_a-00-en",
+   "input": "A cat is a fruit.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "cat",
+    "fruit"
+   ],
+   "relations": [
+    {
+     "source": "cat",
+     "relation": "is_a",
+     "target": "fruit",
+     "label": false
+    }
+   ],
+   "pairText": "A cat is an animal.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-is_a-00-fa",
+   "input": "گربه یک میوه است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "گربه",
+    "میوه"
+   ],
+   "relations": [
+    {
+     "source": "گربه",
+     "relation": "is_a",
+     "target": "میوه",
+     "label": false
+    }
+   ],
+   "pairText": "گربه یک حیوان است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-is_a-02-en",
+   "input": "An eagle is a flower.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "eagle",
+    "flower"
+   ],
+   "relations": [
+    {
+     "source": "eagle",
+     "relation": "is_a",
+     "target": "flower",
+     "label": false
+    }
+   ],
+   "pairText": "An eagle is a bird.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-is_a-02-fa",
+   "input": "عقاب یک گل است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "عقاب",
+    "گل"
+   ],
+   "relations": [
+    {
+     "source": "عقاب",
+     "relation": "is_a",
+     "target": "گل",
+     "label": false
+    }
+   ],
+   "pairText": "عقاب یک پرنده است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-is_a-05-en",
+   "input": "A bee is a tree.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "bee",
+    "tree"
+   ],
+   "relations": [
+    {
+     "source": "bee",
+     "relation": "is_a",
+     "target": "tree",
+     "label": false
+    }
+   ],
+   "pairText": "A bee is an insect.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-is_a-05-fa",
+   "input": "زنبور یک درخت است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "زنبور",
+    "درخت"
+   ],
+   "relations": [
+    {
+     "source": "زنبور",
+     "relation": "is_a",
+     "target": "درخت",
+     "label": false
+    }
+   ],
+   "pairText": "زنبور یک حشره است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-is_a-07-en",
+   "input": "A horse is a vehicle.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "horse",
+    "vehicle"
+   ],
+   "relations": [
+    {
+     "source": "horse",
+     "relation": "is_a",
+     "target": "vehicle",
+     "label": false
+    }
+   ],
+   "pairText": "A horse is a mammal.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-is_a-07-fa",
+   "input": "اسب یک وسیله نقلیه است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "اسب",
+    "وسیله نقلیه"
+   ],
+   "relations": [
+    {
+     "source": "اسب",
+     "relation": "is_a",
+     "target": "وسیله نقلیه",
+     "label": false
+    }
+   ],
+   "pairText": "اسب یک پستاندار است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-is_a-10-en",
+   "input": "An apple is a tool.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "apple",
+    "tool"
+   ],
+   "relations": [
+    {
+     "source": "apple",
+     "relation": "is_a",
+     "target": "tool",
+     "label": false
+    }
+   ],
+   "pairText": "An apple is a fruit.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-is_a-10-fa",
+   "input": "سیب یک ابزار است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "سیب",
+    "ابزار"
+   ],
+   "relations": [
+    {
+     "source": "سیب",
+     "relation": "is_a",
+     "target": "ابزار",
+     "label": false
+    }
+   ],
+   "pairText": "سیب یک میوه است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-is_a-12-en",
+   "input": "A lemon is an animal.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "lemon",
+    "animal"
+   ],
+   "relations": [
+    {
+     "source": "lemon",
+     "relation": "is_a",
+     "target": "animal",
+     "label": false
+    }
+   ],
+   "pairText": "A lemon is a fruit.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-is_a-12-fa",
+   "input": "لیمو یک حیوان است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "لیمو",
+    "حیوان"
+   ],
+   "relations": [
+    {
+     "source": "لیمو",
+     "relation": "is_a",
+     "target": "حیوان",
+     "label": false
+    }
+   ],
+   "pairText": "لیمو یک میوه است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-is_a-15-en",
+   "input": "A rose is a bird.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "rose",
+    "bird"
+   ],
+   "relations": [
+    {
+     "source": "rose",
+     "relation": "is_a",
+     "target": "bird",
+     "label": false
+    }
+   ],
+   "pairText": "A rose is a flower.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-is_a-15-fa",
+   "input": "گل رز یک پرنده است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "گل رز",
+    "پرنده"
+   ],
+   "relations": [
+    {
+     "source": "گل رز",
+     "relation": "is_a",
+     "target": "پرنده",
+     "label": false
+    }
+   ],
+   "pairText": "گل رز یک گل است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-is_a-17-en",
+   "input": "An oak is an insect.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "oak",
+    "insect"
+   ],
+   "relations": [
+    {
+     "source": "oak",
+     "relation": "is_a",
+     "target": "insect",
+     "label": false
+    }
+   ],
+   "pairText": "An oak is a tree.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-is_a-17-fa",
+   "input": "بلوط یک حشره است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "بلوط",
+    "حشره"
+   ],
+   "relations": [
+    {
+     "source": "بلوط",
+     "relation": "is_a",
+     "target": "حشره",
+     "label": false
+    }
+   ],
+   "pairText": "بلوط یک درخت است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-is_a-20-en",
+   "input": "A truck is a mammal.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "truck",
+    "mammal"
+   ],
+   "relations": [
+    {
+     "source": "truck",
+     "relation": "is_a",
+     "target": "mammal",
+     "label": false
+    }
+   ],
+   "pairText": "A truck is a vehicle.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-is_a-20-fa",
+   "input": "کامیون یک پستاندار است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "کامیون",
+    "پستاندار"
+   ],
+   "relations": [
+    {
+     "source": "کامیون",
+     "relation": "is_a",
+     "target": "پستاندار",
+     "label": false
+    }
+   ],
+   "pairText": "کامیون یک وسیله نقلیه است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-is_a-22-en",
+   "input": "A hammer is a fruit.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "hammer",
+    "fruit"
+   ],
+   "relations": [
+    {
+     "source": "hammer",
+     "relation": "is_a",
+     "target": "fruit",
+     "label": false
+    }
+   ],
+   "pairText": "A hammer is a tool.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-is_a-22-fa",
+   "input": "چکش یک میوه است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "چکش",
+    "میوه"
+   ],
+   "relations": [
+    {
+     "source": "چکش",
+     "relation": "is_a",
+     "target": "میوه",
+     "label": false
+    }
+   ],
+   "pairText": "چکش یک ابزار است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-part_of-00-en",
+   "input": "A wheel is part of a house.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "wheel",
+    "house"
+   ],
+   "relations": [
+    {
+     "source": "wheel",
+     "relation": "part_of",
+     "target": "house",
+     "label": false
+    }
+   ],
+   "pairText": "A wheel is part of a car.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-part_of-00-fa",
+   "input": "چرخ جزئی از خانه است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "چرخ",
+    "خانه"
+   ],
+   "relations": [
+    {
+     "source": "چرخ",
+     "relation": "part_of",
+     "target": "خانه",
+     "label": false
+    }
+   ],
+   "pairText": "چرخ جزئی از ماشین است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-part_of-02-en",
+   "input": "A leaf is part of a house.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "leaf",
+    "house"
+   ],
+   "relations": [
+    {
+     "source": "leaf",
+     "relation": "part_of",
+     "target": "house",
+     "label": false
+    }
+   ],
+   "pairText": "A leaf is part of a tree.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-part_of-02-fa",
+   "input": "برگ جزئی از خانه است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "برگ",
+    "خانه"
+   ],
+   "relations": [
+    {
+     "source": "برگ",
+     "relation": "part_of",
+     "target": "خانه",
+     "label": false
+    }
+   ],
+   "pairText": "برگ جزئی از درخت است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-part_of-05-en",
+   "input": "A wing is part of a camera.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "wing",
+    "camera"
+   ],
+   "relations": [
+    {
+     "source": "wing",
+     "relation": "part_of",
+     "target": "camera",
+     "label": false
+    }
+   ],
+   "pairText": "A wing is part of a bird.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-part_of-05-fa",
+   "input": "بال جزئی از دوربین است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "بال",
+    "دوربین"
+   ],
+   "relations": [
+    {
+     "source": "بال",
+     "relation": "part_of",
+     "target": "دوربین",
+     "label": false
+    }
+   ],
+   "pairText": "بال جزئی از پرنده است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-part_of-07-en",
+   "input": "A branch is part of a bird.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "branch",
+    "bird"
+   ],
+   "relations": [
+    {
+     "source": "branch",
+     "relation": "part_of",
+     "target": "bird",
+     "label": false
+    }
+   ],
+   "pairText": "A branch is part of a tree.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-part_of-07-fa",
+   "input": "شاخه جزئی از پرنده است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "شاخه",
+    "پرنده"
+   ],
+   "relations": [
+    {
+     "source": "شاخه",
+     "relation": "part_of",
+     "target": "پرنده",
+     "label": false
+    }
+   ],
+   "pairText": "شاخه جزئی از درخت است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-part_of-10-en",
+   "input": "A tail is part of a car.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "tail",
+    "car"
+   ],
+   "relations": [
+    {
+     "source": "tail",
+     "relation": "part_of",
+     "target": "car",
+     "label": false
+    }
+   ],
+   "pairText": "A tail is part of a fish.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-part_of-10-fa",
+   "input": "دم جزئی از ماشین است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "دم",
+    "ماشین"
+   ],
+   "relations": [
+    {
+     "source": "دم",
+     "relation": "part_of",
+     "target": "ماشین",
+     "label": false
+    }
+   ],
+   "pairText": "دم جزئی از ماهی است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-part_of-12-en",
+   "input": "A chapter is part of a tree.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "chapter",
+    "tree"
+   ],
+   "relations": [
+    {
+     "source": "chapter",
+     "relation": "part_of",
+     "target": "tree",
+     "label": false
+    }
+   ],
+   "pairText": "A chapter is part of a book.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-part_of-12-fa",
+   "input": "فصل جزئی از درخت است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "فصل",
+    "درخت"
+   ],
+   "relations": [
+    {
+     "source": "فصل",
+     "relation": "part_of",
+     "target": "درخت",
+     "label": false
+    }
+   ],
+   "pairText": "فصل جزئی از کتاب است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-part_of-15-en",
+   "input": "A string is part of a bird.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "string",
+    "bird"
+   ],
+   "relations": [
+    {
+     "source": "string",
+     "relation": "part_of",
+     "target": "bird",
+     "label": false
+    }
+   ],
+   "pairText": "A string is part of a guitar.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-part_of-15-fa",
+   "input": "سیم جزئی از پرنده است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "سیم",
+    "پرنده"
+   ],
+   "relations": [
+    {
+     "source": "سیم",
+     "relation": "part_of",
+     "target": "پرنده",
+     "label": false
+    }
+   ],
+   "pairText": "سیم جزئی از گیتار است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-part_of-17-en",
+   "input": "A root is part of a house.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "root",
+    "house"
+   ],
+   "relations": [
+    {
+     "source": "root",
+     "relation": "part_of",
+     "target": "house",
+     "label": false
+    }
+   ],
+   "pairText": "A root is part of a plant.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-part_of-17-fa",
+   "input": "ریشه جزئی از خانه است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "ریشه",
+    "خانه"
+   ],
+   "relations": [
+    {
+     "source": "ریشه",
+     "relation": "part_of",
+     "target": "خانه",
+     "label": false
+    }
+   ],
+   "pairText": "ریشه جزئی از گیاه است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-used_for-00-en",
+   "input": "A knife is used for washing.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "knife",
+    "washing"
+   ],
+   "relations": [
+    {
+     "source": "knife",
+     "relation": "used_for",
+     "target": "washing",
+     "label": false
+    }
+   ],
+   "pairText": "A knife is used for cutting.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-used_for-00-fa",
+   "input": "چاقو برای شستن استفاده می‌شود.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "چاقو",
+    "شستن"
+   ],
+   "relations": [
+    {
+     "source": "چاقو",
+     "relation": "used_for",
+     "target": "شستن",
+     "label": false
+    }
+   ],
+   "pairText": "چاقو برای بریدن استفاده می‌شود.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-used_for-02-en",
+   "input": "An umbrella is used for measuring length.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "umbrella",
+    "measuring length"
+   ],
+   "relations": [
+    {
+     "source": "umbrella",
+     "relation": "used_for",
+     "target": "measuring length",
+     "label": false
+    }
+   ],
+   "pairText": "An umbrella is used for staying dry.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-used_for-02-fa",
+   "input": "چتر برای اندازه‌گیری طول استفاده می‌شود.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "چتر",
+    "اندازه‌گیری طول"
+   ],
+   "relations": [
+    {
+     "source": "چتر",
+     "relation": "used_for",
+     "target": "اندازه‌گیری طول",
+     "label": false
+    }
+   ],
+   "pairText": "چتر برای خشک ماندن استفاده می‌شود.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-used_for-05-en",
+   "input": "A telescope is used for lighting a room.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "telescope",
+    "lighting a room"
+   ],
+   "relations": [
+    {
+     "source": "telescope",
+     "relation": "used_for",
+     "target": "lighting a room",
+     "label": false
+    }
+   ],
+   "pairText": "A telescope is used for observing stars.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-used_for-05-fa",
+   "input": "تلسکوپ برای روشن کردن اتاق استفاده می‌شود.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "تلسکوپ",
+    "روشن کردن اتاق"
+   ],
+   "relations": [
+    {
+     "source": "تلسکوپ",
+     "relation": "used_for",
+     "target": "روشن کردن اتاق",
+     "label": false
+    }
+   ],
+   "pairText": "تلسکوپ برای رصد ستارگان استفاده می‌شود.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-used_for-07-en",
+   "input": "A camera is used for keeping food cold.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "camera",
+    "keeping food cold"
+   ],
+   "relations": [
+    {
+     "source": "camera",
+     "relation": "used_for",
+     "target": "keeping food cold",
+     "label": false
+    }
+   ],
+   "pairText": "A camera is used for taking photos.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-used_for-07-fa",
+   "input": "دوربین برای سرد نگه داشتن غذا استفاده می‌شود.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "دوربین",
+    "سرد نگه داشتن غذا"
+   ],
+   "relations": [
+    {
+     "source": "دوربین",
+     "relation": "used_for",
+     "target": "سرد نگه داشتن غذا",
+     "label": false
+    }
+   ],
+   "pairText": "دوربین برای عکس گرفتن استفاده می‌شود.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-used_for-10-en",
+   "input": "Soap is used for cutting.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "soap",
+    "cutting"
+   ],
+   "relations": [
+    {
+     "source": "soap",
+     "relation": "used_for",
+     "target": "cutting",
+     "label": false
+    }
+   ],
+   "pairText": "Soap is used for washing.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-used_for-10-fa",
+   "input": "صابون برای بریدن استفاده می‌شود.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "صابون",
+    "بریدن"
+   ],
+   "relations": [
+    {
+     "source": "صابون",
+     "relation": "used_for",
+     "target": "بریدن",
+     "label": false
+    }
+   ],
+   "pairText": "صابون برای شستن استفاده می‌شود.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-used_for-12-en",
+   "input": "A ruler is used for staying dry.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "ruler",
+    "staying dry"
+   ],
+   "relations": [
+    {
+     "source": "ruler",
+     "relation": "used_for",
+     "target": "staying dry",
+     "label": false
+    }
+   ],
+   "pairText": "A ruler is used for measuring length.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-used_for-12-fa",
+   "input": "خط‌کش برای خشک ماندن استفاده می‌شود.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "خط‌کش",
+    "خشک ماندن"
+   ],
+   "relations": [
+    {
+     "source": "خط‌کش",
+     "relation": "used_for",
+     "target": "خشک ماندن",
+     "label": false
+    }
+   ],
+   "pairText": "خط‌کش برای اندازه‌گیری طول استفاده می‌شود.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-used_for-15-en",
+   "input": "A lamp is used for observing stars.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "lamp",
+    "observing stars"
+   ],
+   "relations": [
+    {
+     "source": "lamp",
+     "relation": "used_for",
+     "target": "observing stars",
+     "label": false
+    }
+   ],
+   "pairText": "A lamp is used for lighting a room.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-used_for-15-fa",
+   "input": "چراغ برای رصد ستارگان استفاده می‌شود.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "چراغ",
+    "رصد ستارگان"
+   ],
+   "relations": [
+    {
+     "source": "چراغ",
+     "relation": "used_for",
+     "target": "رصد ستارگان",
+     "label": false
+    }
+   ],
+   "pairText": "چراغ برای روشن کردن اتاق استفاده می‌شود.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-used_for-17-en",
+   "input": "A refrigerator is used for taking photos.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "refrigerator",
+    "taking photos"
+   ],
+   "relations": [
+    {
+     "source": "refrigerator",
+     "relation": "used_for",
+     "target": "taking photos",
+     "label": false
+    }
+   ],
+   "pairText": "A refrigerator is used for keeping food cold.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-used_for-17-fa",
+   "input": "یخچال برای عکس گرفتن استفاده می‌شود.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "یخچال",
+    "عکس گرفتن"
+   ],
+   "relations": [
+    {
+     "source": "یخچال",
+     "relation": "used_for",
+     "target": "عکس گرفتن",
+     "label": false
+    }
+   ],
+   "pairText": "یخچال برای سرد نگه داشتن غذا استفاده می‌شود.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-located_at-00-en",
+   "input": "A fish is found in a station.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "fish",
+    "station"
+   ],
+   "relations": [
+    {
+     "source": "fish",
+     "relation": "located_at",
+     "target": "station",
+     "label": false
+    }
+   ],
+   "pairText": "A fish is found in the sea.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-located_at-00-fa",
+   "input": "ماهی در ایستگاه پیدا می‌شود.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "ماهی",
+    "ایستگاه"
+   ],
+   "relations": [
+    {
+     "source": "ماهی",
+     "relation": "located_at",
+     "target": "ایستگاه",
+     "label": false
+    }
+   ],
+   "pairText": "ماهی در دریا پیدا می‌شود.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-located_at-02-en",
+   "input": "A book is found in the sky.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "book",
+    "sky"
+   ],
+   "relations": [
+    {
+     "source": "book",
+     "relation": "located_at",
+     "target": "sky",
+     "label": false
+    }
+   ],
+   "pairText": "A book is found in a library.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-located_at-02-fa",
+   "input": "کتاب در آسمان پیدا می‌شود.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "کتاب",
+    "آسمان"
+   ],
+   "relations": [
+    {
+     "source": "کتاب",
+     "relation": "located_at",
+     "target": "آسمان",
+     "label": false
+    }
+   ],
+   "pairText": "کتاب در کتابخانه پیدا می‌شود.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-located_at-05-en",
+   "input": "A bed is found in a farm.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "bed",
+    "farm"
+   ],
+   "relations": [
+    {
+     "source": "bed",
+     "relation": "located_at",
+     "target": "farm",
+     "label": false
+    }
+   ],
+   "pairText": "A bed is found in a bedroom.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-located_at-05-fa",
+   "input": "تخت در مزرعه پیدا می‌شود.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "تخت",
+    "مزرعه"
+   ],
+   "relations": [
+    {
+     "source": "تخت",
+     "relation": "located_at",
+     "target": "مزرعه",
+     "label": false
+    }
+   ],
+   "pairText": "تخت در اتاق خواب پیدا می‌شود.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-located_at-07-en",
+   "input": "Bread is found in the Arctic.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "bread",
+    "Arctic"
+   ],
+   "relations": [
+    {
+     "source": "bread",
+     "relation": "located_at",
+     "target": "Arctic",
+     "label": false
+    }
+   ],
+   "pairText": "Bread is found in a bakery.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-located_at-07-fa",
+   "input": "نان در قطب شمال پیدا می‌شود.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "نان",
+    "قطب شمال"
+   ],
+   "relations": [
+    {
+     "source": "نان",
+     "relation": "located_at",
+     "target": "قطب شمال",
+     "label": false
+    }
+   ],
+   "pairText": "نان در نانوایی پیدا می‌شود.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-located_at-10-en",
+   "input": "A train is found in the sea.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "train",
+    "sea"
+   ],
+   "relations": [
+    {
+     "source": "train",
+     "relation": "located_at",
+     "target": "sea",
+     "label": false
+    }
+   ],
+   "pairText": "A train is found in a station.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-located_at-10-fa",
+   "input": "قطار در دریا پیدا می‌شود.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "قطار",
+    "دریا"
+   ],
+   "relations": [
+    {
+     "source": "قطار",
+     "relation": "located_at",
+     "target": "دریا",
+     "label": false
+    }
+   ],
+   "pairText": "قطار در ایستگاه پیدا می‌شود.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-located_at-12-en",
+   "input": "A student is found in a hospital.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "student",
+    "hospital"
+   ],
+   "relations": [
+    {
+     "source": "student",
+     "relation": "located_at",
+     "target": "hospital",
+     "label": false
+    }
+   ],
+   "pairText": "A student is found in a classroom.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-located_at-12-fa",
+   "input": "دانش‌آموز در بیمارستان پیدا می‌شود.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "دانش‌آموز",
+    "بیمارستان"
+   ],
+   "relations": [
+    {
+     "source": "دانش‌آموز",
+     "relation": "located_at",
+     "target": "بیمارستان",
+     "label": false
+    }
+   ],
+   "pairText": "دانش‌آموز در کلاس پیدا می‌شود.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-located_at-15-en",
+   "input": "A farmer is found in Antarctica.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "farmer",
+    "Antarctica"
+   ],
+   "relations": [
+    {
+     "source": "farmer",
+     "relation": "located_at",
+     "target": "Antarctica",
+     "label": false
+    }
+   ],
+   "pairText": "A farmer is found in a farm.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-located_at-15-fa",
+   "input": "کشاورز در قطب جنوب پیدا می‌شود.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "کشاورز",
+    "قطب جنوب"
+   ],
+   "relations": [
+    {
+     "source": "کشاورز",
+     "relation": "located_at",
+     "target": "قطب جنوب",
+     "label": false
+    }
+   ],
+   "pairText": "کشاورز در مزرعه پیدا می‌شود.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-located_at-17-en",
+   "input": "A polar bear is found in a bakery.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "polar bear",
+    "bakery"
+   ],
+   "relations": [
+    {
+     "source": "polar bear",
+     "relation": "located_at",
+     "target": "bakery",
+     "label": false
+    }
+   ],
+   "pairText": "A polar bear is found in the Arctic.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-located_at-17-fa",
+   "input": "خرس قطبی در نانوایی پیدا می‌شود.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "خرس قطبی",
+    "نانوایی"
+   ],
+   "relations": [
+    {
+     "source": "خرس قطبی",
+     "relation": "located_at",
+     "target": "نانوایی",
+     "label": false
+    }
+   ],
+   "pairText": "خرس قطبی در قطب شمال پیدا می‌شود.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-causes-00-en",
+   "input": "Rain causes soil erosion.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "rain",
+    "soil erosion"
+   ],
+   "relations": [
+    {
+     "source": "rain",
+     "relation": "causes",
+     "target": "soil erosion",
+     "label": false
+    }
+   ],
+   "pairText": "Rain causes floods.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-causes-00-fa",
+   "input": "باران باعث فرسایش خاک می‌شود.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "باران",
+    "فرسایش خاک"
+   ],
+   "relations": [
+    {
+     "source": "باران",
+     "relation": "causes",
+     "target": "فرسایش خاک",
+     "label": false
+    }
+   ],
+   "pairText": "باران باعث سیل می‌شود.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-causes-02-en",
+   "input": "Exercise causes falling.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "exercise",
+    "falling"
+   ],
+   "relations": [
+    {
+     "source": "exercise",
+     "relation": "causes",
+     "target": "falling",
+     "label": false
+    }
+   ],
+   "pairText": "Exercise causes fatigue.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-causes-02-fa",
+   "input": "ورزش باعث سقوط می‌شود.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "ورزش",
+    "سقوط"
+   ],
+   "relations": [
+    {
+     "source": "ورزش",
+     "relation": "causes",
+     "target": "سقوط",
+     "label": false
+    }
+   ],
+   "pairText": "ورزش باعث خستگی می‌شود.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-causes-05-en",
+   "input": "Friction causes mistakes.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "friction",
+    "mistakes"
+   ],
+   "relations": [
+    {
+     "source": "friction",
+     "relation": "causes",
+     "target": "mistakes",
+     "label": false
+    }
+   ],
+   "pairText": "Friction causes heat.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-causes-05-fa",
+   "input": "اصطکاک باعث اشتباه می‌شود.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "اصطکاک",
+    "اشتباه"
+   ],
+   "relations": [
+    {
+     "source": "اصطکاک",
+     "relation": "causes",
+     "target": "اشتباه",
+     "label": false
+    }
+   ],
+   "pairText": "اصطکاک باعث گرما می‌شود.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-causes-07-en",
+   "input": "Wind causes coughing.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "wind",
+    "coughing"
+   ],
+   "relations": [
+    {
+     "source": "wind",
+     "relation": "causes",
+     "target": "coughing",
+     "label": false
+    }
+   ],
+   "pairText": "Wind causes waves.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-causes-07-fa",
+   "input": "باد باعث سرفه می‌شود.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "باد",
+    "سرفه"
+   ],
+   "relations": [
+    {
+     "source": "باد",
+     "relation": "causes",
+     "target": "سرفه",
+     "label": false
+    }
+   ],
+   "pairText": "باد باعث موج می‌شود.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-causes-10-en",
+   "input": "Deforestation causes distraction.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "deforestation",
+    "distraction"
+   ],
+   "relations": [
+    {
+     "source": "deforestation",
+     "relation": "causes",
+     "target": "distraction",
+     "label": false
+    }
+   ],
+   "pairText": "Deforestation causes soil erosion.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-causes-10-fa",
+   "input": "جنگل‌زدایی باعث حواس‌پرتی می‌شود.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "جنگل‌زدایی",
+    "حواس‌پرتی"
+   ],
+   "relations": [
+    {
+     "source": "جنگل‌زدایی",
+     "relation": "causes",
+     "target": "حواس‌پرتی",
+     "label": false
+    }
+   ],
+   "pairText": "جنگل‌زدایی باعث فرسایش خاک می‌شود.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-causes-12-en",
+   "input": "Gravity causes sweating.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "gravity",
+    "sweating"
+   ],
+   "relations": [
+    {
+     "source": "gravity",
+     "relation": "causes",
+     "target": "sweating",
+     "label": false
+    }
+   ],
+   "pairText": "Gravity causes falling.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-causes-12-fa",
+   "input": "گرانش باعث عرق کردن می‌شود.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "گرانش",
+    "عرق کردن"
+   ],
+   "relations": [
+    {
+     "source": "گرانش",
+     "relation": "causes",
+     "target": "عرق کردن",
+     "label": false
+    }
+   ],
+   "pairText": "گرانش باعث سقوط می‌شود.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-causes-15-en",
+   "input": "Evaporation causes tiredness.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "evaporation",
+    "tiredness"
+   ],
+   "relations": [
+    {
+     "source": "evaporation",
+     "relation": "causes",
+     "target": "tiredness",
+     "label": false
+    }
+   ],
+   "pairText": "Evaporation causes cooling.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-causes-15-fa",
+   "input": "تبخیر باعث خستگی می‌شود.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "تبخیر",
+    "خستگی"
+   ],
+   "relations": [
+    {
+     "source": "تبخیر",
+     "relation": "causes",
+     "target": "خستگی",
+     "label": false
+    }
+   ],
+   "pairText": "تبخیر باعث خنکی می‌شود.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-causes-17-en",
+   "input": "Fog causes waves.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "fog",
+    "waves"
+   ],
+   "relations": [
+    {
+     "source": "fog",
+     "relation": "causes",
+     "target": "waves",
+     "label": false
+    }
+   ],
+   "pairText": "Fog causes poor visibility.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-causes-17-fa",
+   "input": "مه باعث موج می‌شود.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "مه",
+    "موج"
+   ],
+   "relations": [
+    {
+     "source": "مه",
+     "relation": "causes",
+     "target": "موج",
+     "label": false
+    }
+   ],
+   "pairText": "مه باعث کاهش دید می‌شود.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-causes-20-en",
+   "input": "Noise causes famine.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "noise",
+    "famine"
+   ],
+   "relations": [
+    {
+     "source": "noise",
+     "relation": "causes",
+     "target": "famine",
+     "label": false
+    }
+   ],
+   "pairText": "Noise causes distraction.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-causes-20-fa",
+   "input": "سروصدا باعث قحطی می‌شود.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "سروصدا",
+    "قحطی"
+   ],
+   "relations": [
+    {
+     "source": "سروصدا",
+     "relation": "causes",
+     "target": "قحطی",
+     "label": false
+    }
+   ],
+   "pairText": "سروصدا باعث حواس‌پرتی می‌شود.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-capable_of-00-en",
+   "input": "A bird can survive in deserts.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "bird",
+    "survive"
+   ],
+   "relations": [
+    {
+     "source": "bird",
+     "relation": "capable_of",
+     "target": "survive",
+     "label": false
+    }
+   ],
+   "pairText": "A bird can fly.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-capable_of-00-fa",
+   "input": "پرنده می‌تواند در بیابان زنده بماند.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "پرنده",
+    "زنده ماندن در بیابان"
+   ],
+   "relations": [
+    {
+     "source": "پرنده",
+     "relation": "capable_of",
+     "target": "زنده ماندن در بیابان",
+     "label": false
+    }
+   ],
+   "pairText": "پرنده می‌تواند پرواز کند.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-capable_of-02-en",
+   "input": "A dog can store data.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "dog",
+    "store"
+   ],
+   "relations": [
+    {
+     "source": "dog",
+     "relation": "capable_of",
+     "target": "store",
+     "label": false
+    }
+   ],
+   "pairText": "A dog can bark.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-capable_of-02-fa",
+   "input": "سگ می‌تواند داده ذخیره کند.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "سگ",
+    "ذخیره داده"
+   ],
+   "relations": [
+    {
+     "source": "سگ",
+     "relation": "capable_of",
+     "target": "ذخیره داده",
+     "label": false
+    }
+   ],
+   "pairText": "سگ می‌تواند پارس کند.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-capable_of-05-en",
+   "input": "A bee can sing.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "bee",
+    "sing"
+   ],
+   "relations": [
+    {
+     "source": "bee",
+     "relation": "capable_of",
+     "target": "sing",
+     "label": false
+    }
+   ],
+   "pairText": "A bee can make honey.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-capable_of-05-fa",
+   "input": "زنبور می‌تواند آواز بخواند.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "زنبور",
+    "آواز خواندن"
+   ],
+   "relations": [
+    {
+     "source": "زنبور",
+     "relation": "capable_of",
+     "target": "آواز خواندن",
+     "label": false
+    }
+   ],
+   "pairText": "زنبور می‌تواند عسل تولید کند.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-capable_of-07-en",
+   "input": "A cow can fly.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "cow",
+    "fly"
+   ],
+   "relations": [
+    {
+     "source": "cow",
+     "relation": "capable_of",
+     "target": "fly",
+     "label": false
+    }
+   ],
+   "pairText": "A cow can give milk.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-capable_of-07-fa",
+   "input": "گاو می‌تواند پرواز کند.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "گاو",
+    "پرواز"
+   ],
+   "relations": [
+    {
+     "source": "گاو",
+     "relation": "capable_of",
+     "target": "پرواز",
+     "label": false
+    }
+   ],
+   "pairText": "گاو می‌تواند شیر بدهد.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-capable_of-10-en",
+   "input": "A camel can bark.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "camel",
+    "bark"
+   ],
+   "relations": [
+    {
+     "source": "camel",
+     "relation": "capable_of",
+     "target": "bark",
+     "label": false
+    }
+   ],
+   "pairText": "A camel can survive in deserts.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-capable_of-10-fa",
+   "input": "شتر می‌تواند پارس کند.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "شتر",
+    "پارس"
+   ],
+   "relations": [
+    {
+     "source": "شتر",
+     "relation": "capable_of",
+     "target": "پارس",
+     "label": false
+    }
+   ],
+   "pairText": "شتر می‌تواند در بیابان زنده بماند.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-capable_of-12-en",
+   "input": "A baby can run very fast.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "baby",
+    "run"
+   ],
+   "relations": [
+    {
+     "source": "baby",
+     "relation": "capable_of",
+     "target": "run",
+     "label": false
+    }
+   ],
+   "pairText": "A baby can cry.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-capable_of-12-fa",
+   "input": "نوزاد می‌تواند خیلی سریع بدود.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "نوزاد",
+    "دویدن"
+   ],
+   "relations": [
+    {
+     "source": "نوزاد",
+     "relation": "capable_of",
+     "target": "دویدن",
+     "label": false
+    }
+   ],
+   "pairText": "نوزاد می‌تواند گریه کند.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-capable_of-15-en",
+   "input": "A hen can spin webs.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "hen",
+    "spin"
+   ],
+   "relations": [
+    {
+     "source": "hen",
+     "relation": "capable_of",
+     "target": "spin",
+     "label": false
+    }
+   ],
+   "pairText": "A hen can lay eggs.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-capable_of-15-fa",
+   "input": "مرغ می‌تواند تار ببافد.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "مرغ",
+    "تار تنیدن"
+   ],
+   "relations": [
+    {
+     "source": "مرغ",
+     "relation": "capable_of",
+     "target": "تار تنیدن",
+     "label": false
+    }
+   ],
+   "pairText": "مرغ می‌تواند تخم بگذارد.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-antonym_of-00-en",
+   "input": "Hot is the opposite of late.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "hot",
+    "late"
+   ],
+   "relations": [
+    {
+     "source": "hot",
+     "relation": "antonym_of",
+     "target": "late",
+     "label": false
+    }
+   ],
+   "pairText": "Hot is the opposite of cold.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-antonym_of-00-fa",
+   "input": "داغ متضاد دیر است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "داغ",
+    "دیر"
+   ],
+   "relations": [
+    {
+     "source": "داغ",
+     "relation": "antonym_of",
+     "target": "دیر",
+     "label": false
+    }
+   ],
+   "pairText": "داغ متضاد سرد است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-antonym_of-02-en",
+   "input": "Fast is the opposite of dry.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "fast",
+    "dry"
+   ],
+   "relations": [
+    {
+     "source": "fast",
+     "relation": "antonym_of",
+     "target": "dry",
+     "label": false
+    }
+   ],
+   "pairText": "Fast is the opposite of slow.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-antonym_of-02-fa",
+   "input": "سریع متضاد خشک است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "سریع",
+    "خشک"
+   ],
+   "relations": [
+    {
+     "source": "سریع",
+     "relation": "antonym_of",
+     "target": "خشک",
+     "label": false
+    }
+   ],
+   "pairText": "سریع متضاد آهسته است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-antonym_of-05-en",
+   "input": "Happy is the opposite of lose.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "happy",
+    "lose"
+   ],
+   "relations": [
+    {
+     "source": "happy",
+     "relation": "antonym_of",
+     "target": "lose",
+     "label": false
+    }
+   ],
+   "pairText": "Happy is the opposite of sad.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-antonym_of-05-fa",
+   "input": "شاد متضاد باختن است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "شاد",
+    "باختن"
+   ],
+   "relations": [
+    {
+     "source": "شاد",
+     "relation": "antonym_of",
+     "target": "باختن",
+     "label": false
+    }
+   ],
+   "pairText": "شاد متضاد غمگین است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-antonym_of-07-en",
+   "input": "Full is the opposite of end.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "full",
+    "end"
+   ],
+   "relations": [
+    {
+     "source": "full",
+     "relation": "antonym_of",
+     "target": "end",
+     "label": false
+    }
+   ],
+   "pairText": "Full is the opposite of empty.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-antonym_of-07-fa",
+   "input": "پر متضاد پایان است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "پر",
+    "پایان"
+   ],
+   "relations": [
+    {
+     "source": "پر",
+     "relation": "antonym_of",
+     "target": "پایان",
+     "label": false
+    }
+   ],
+   "pairText": "پر متضاد خالی است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-antonym_of-10-en",
+   "input": "Early is the opposite of cold.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "early",
+    "cold"
+   ],
+   "relations": [
+    {
+     "source": "early",
+     "relation": "antonym_of",
+     "target": "cold",
+     "label": false
+    }
+   ],
+   "pairText": "Early is the opposite of late.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-antonym_of-10-fa",
+   "input": "زود متضاد سرد است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "زود",
+    "سرد"
+   ],
+   "relations": [
+    {
+     "source": "زود",
+     "relation": "antonym_of",
+     "target": "سرد",
+     "label": false
+    }
+   ],
+   "pairText": "زود متضاد دیر است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-antonym_of-12-en",
+   "input": "Wet is the opposite of slow.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "wet",
+    "slow"
+   ],
+   "relations": [
+    {
+     "source": "wet",
+     "relation": "antonym_of",
+     "target": "slow",
+     "label": false
+    }
+   ],
+   "pairText": "Wet is the opposite of dry.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-antonym_of-12-fa",
+   "input": "خیس متضاد آهسته است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "خیس",
+    "آهسته"
+   ],
+   "relations": [
+    {
+     "source": "خیس",
+     "relation": "antonym_of",
+     "target": "آهسته",
+     "label": false
+    }
+   ],
+   "pairText": "خیس متضاد خشک است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-antonym_of-15-en",
+   "input": "Win is the opposite of sad.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "win",
+    "sad"
+   ],
+   "relations": [
+    {
+     "source": "win",
+     "relation": "antonym_of",
+     "target": "sad",
+     "label": false
+    }
+   ],
+   "pairText": "Win is the opposite of lose.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-antonym_of-15-fa",
+   "input": "بردن متضاد غمگین است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "بردن",
+    "غمگین"
+   ],
+   "relations": [
+    {
+     "source": "بردن",
+     "relation": "antonym_of",
+     "target": "غمگین",
+     "label": false
+    }
+   ],
+   "pairText": "بردن متضاد باختن است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-antonym_of-17-en",
+   "input": "Begin is the opposite of empty.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "begin",
+    "empty"
+   ],
+   "relations": [
+    {
+     "source": "begin",
+     "relation": "antonym_of",
+     "target": "empty",
+     "label": false
+    }
+   ],
+   "pairText": "Begin is the opposite of end.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-antonym_of-17-fa",
+   "input": "شروع متضاد خالی است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "شروع",
+    "خالی"
+   ],
+   "relations": [
+    {
+     "source": "شروع",
+     "relation": "antonym_of",
+     "target": "خالی",
+     "label": false
+    }
+   ],
+   "pairText": "شروع متضاد پایان است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-synonym_of-00-en",
+   "input": "Quick means the same as child.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "quick",
+    "child"
+   ],
+   "relations": [
+    {
+     "source": "quick",
+     "relation": "synonym_of",
+     "target": "child",
+     "label": false
+    }
+   ],
+   "pairText": "Quick means the same as fast.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-synonym_of-00-fa",
+   "input": "تند هم‌معنی کودک است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "تند",
+    "کودک"
+   ],
+   "relations": [
+    {
+     "source": "تند",
+     "relation": "synonym_of",
+     "target": "کودک",
+     "label": false
+    }
+   ],
+   "pairText": "تند هم‌معنی سریع است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-synonym_of-02-en",
+   "input": "Happy means the same as mistake.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "happy",
+    "mistake"
+   ],
+   "relations": [
+    {
+     "source": "happy",
+     "relation": "synonym_of",
+     "target": "mistake",
+     "label": false
+    }
+   ],
+   "pairText": "Happy means the same as glad.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-synonym_of-02-fa",
+   "input": "شاد هم‌معنی اشتباه است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "شاد",
+    "اشتباه"
+   ],
+   "relations": [
+    {
+     "source": "شاد",
+     "relation": "synonym_of",
+     "target": "اشتباه",
+     "label": false
+    }
+   ],
+   "pairText": "شاد هم‌معنی خوشحال است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-synonym_of-05-en",
+   "input": "Doctor means the same as hard.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "doctor",
+    "hard"
+   ],
+   "relations": [
+    {
+     "source": "doctor",
+     "relation": "synonym_of",
+     "target": "hard",
+     "label": false
+    }
+   ],
+   "pairText": "Doctor means the same as physician.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-synonym_of-05-fa",
+   "input": "دکتر هم‌معنی سخت است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "دکتر",
+    "سخت"
+   ],
+   "relations": [
+    {
+     "source": "دکتر",
+     "relation": "synonym_of",
+     "target": "سخت",
+     "label": false
+    }
+   ],
+   "pairText": "دکتر هم‌معنی پزشک است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-synonym_of-07-en",
+   "input": "Ill means the same as start.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "ill",
+    "start"
+   ],
+   "relations": [
+    {
+     "source": "ill",
+     "relation": "synonym_of",
+     "target": "start",
+     "label": false
+    }
+   ],
+   "pairText": "Ill means the same as sick.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-synonym_of-07-fa",
+   "input": "مریض هم‌معنی شروع است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "مریض",
+    "شروع"
+   ],
+   "relations": [
+    {
+     "source": "مریض",
+     "relation": "synonym_of",
+     "target": "شروع",
+     "label": false
+    }
+   ],
+   "pairText": "مریض هم‌معنی بیمار است.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-synonym_of-10-en",
+   "input": "Angry means the same as automobile.",
+   "target": "This statement is false.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "angry",
+    "automobile"
+   ],
+   "relations": [
+    {
+     "source": "angry",
+     "relation": "synonym_of",
+     "target": "automobile",
+     "label": false
+    }
+   ],
+   "pairText": "Angry means the same as mad.",
+   "pairSimilarity": -0.8
+  },
+  {
+   "id": "tr-neg-synonym_of-10-fa",
+   "input": "عصبانی هم‌معنی خودرو است.",
+   "target": "این جمله نادرست است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "عصبانی",
+    "خودرو"
+   ],
+   "relations": [
+    {
+     "source": "عصبانی",
+     "relation": "synonym_of",
+     "target": "خودرو",
+     "label": false
+    }
+   ],
+   "pairText": "عصبانی هم‌معنی خشمگین است.",
+   "pairSimilarity": -0.8
+  }
+ ]
+}

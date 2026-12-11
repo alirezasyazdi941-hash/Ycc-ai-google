@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "ycca-nlc-manifest/v1",
+  "name": "YCCA NLC Persian-First Collection (200,000 records)",
+  "version": "5.5.0",
+  "author": "Alireza Pourhossein Yazdi",
+  "disclaimer": "Initial supervised and task-learning milestone. Not a claim of sufficient general-purpose language pretraining.",
+  "rawPretrainingSeparated": true,
+  "targetCounts": {
+    "raw_lm_pretraining": 80000,
+    "semantic_learning": 30000,
+    "relation_extraction": 20000,
+    "reasoning": 20000,
+    "contextual_qa": 20000,
+    "uncertainty": 10000,
+    "instruction_following": 10000,
+    "bilingual_parallel": 10000
+  },
+  "actualDocumentCounts": {
+    "raw_lm_pretraining": 80000,
+    "semantic_learning": 30000,
+    "relation_extraction": 20000,
+    "reasoning": 20000,
+    "contextual_qa": 20000,
+    "uncertainty": 10000,
+    "instruction_following": 10000,
+    "bilingual_parallel": 10000
+  },
+  "actualTokenCounts": {
+    "raw_lm_pretraining": 7685896,
+    "semantic_learning": 1570400,
+    "relation_extraction": 1223523,
+    "reasoning": 642311,
+    "contextual_qa": 2559946,
+    "uncertainty": 734894,
+    "instruction_following": 1277223,
+    "bilingual_parallel": 590894
+  },
+  "rawPretrainingDocuments": 80000,
+  "rawPretrainingTokens": 7685896,
+  "labeledTaskDocuments": 120000,
+  "labeledTaskTokens": 8599191,
+  "totalDocuments": 200000,
+  "totalTokens": 16285087,
+  "labeledSplitCounts": {
+    "train": 101907,
+    "validation": 9133,
+    "test": 8960
+  },
+  "leakageCheck": {
+    "passed": true,
+    "crossSplitOverlaps": 0
+  },
+  "fingerprintSha256": "c267757c6709570e79f834d22cb8db822a276538d25e394c384ef8388e19c274",
+  "shardFiles": {
+    "raw_lm_pretraining": [
+      "raw_lm_pretraining.part00.jsonl",
+      "raw_lm_pretraining.part01.jsonl",
+      "raw_lm_pretraining.part02.jsonl",
+      "raw_lm_pretraining.part03.jsonl"
+    ],
+    "semantic_learning": [
+      "semantic_learning.jsonl",
+      "semantic_learning.part01.jsonl"
+    ],
+    "relation_extraction": [
+      "relation_extraction.jsonl",
+      "relation_extraction.part01.jsonl"
+    ],
+    "reasoning": [
+      "reasoning.jsonl"
+    ],
+    "contextual_qa": [
+      "contextual_qa.jsonl",
+      "contextual_qa.part01.jsonl",
+      "contextual_qa.part02.jsonl"
+    ],
+    "uncertainty": [
+      "uncertainty.jsonl"
+    ],
+    "instruction_following": [
+      "instruction_following.jsonl",
+      "instruction_following.part01.jsonl"
+    ],
+    "bilingual_parallel": [
+      "bilingual_parallel.jsonl"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Self-Test Suite · Yazdi-YCCA-APCA-Lab</title>
+    <meta name="author" content="Alireza Pourhossein Yazdi" />
+    <meta
+      name="description"
+      content="Standalone browser verification and scientific self-test suite for Yazdi-YCCA-APCA-Lab by Alireza Pourhossein Yazdi."
+    />
+    <meta name="theme-color" content="#080b10" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <script>
+      (function () {
+        var splitManifest = {"ort-wasm-simd-threaded.asyncify-CxOG5pUO.wasm":["ort-wasm-simd-threaded.asyncify-CxOG5pUO.wasm.part00","ort-wasm-simd-threaded.asyncify-CxOG5pUO.wasm.part01"]};
+        window.__YAZDI_SPLIT_ASSETS__ = splitManifest;
+        var origFetch = window.fetch.bind(window);
+        function resolveUrl(input) {
+          if (typeof input === 'string') return input;
+          if (input && typeof input.url === 'string') return input.url;
+          return '';
+        }
+        function basename(rawUrl) {
+          try {
+            var u = new URL(rawUrl, document.baseURI);
+            var seg = u.pathname.split('/');
+            return seg[seg.length - 1] || '';
+          } catch (e) {
+            return '';
+          }
+        }
+        window.fetch = function (input, init) {
+          var raw = resolveUrl(input);
+          var file = basename(raw);
+          var parts = file && splitManifest[file];
+          if (!Array.isArray(parts) || parts.length === 0) {
+            return origFetch(input, init);
+          }
+          return Promise.all(
+            parts.map(function (partName) {
+              return origFetch(new URL('./' + partName, document.baseURI).toString(), init).then(function (r) {
+                if (!r.ok) throw new Error('Chunk load failed: ' + partName);
+                return r.arrayBuffer();
+              });
+            })
+          ).then(function (buffers) {
+            var total = buffers.reduce(function (s, b) { return s + b.byteLength; }, 0);
+            var merged = new Uint8Array(total);
+            var offset = 0;
+            for (var i = 0; i < buffers.length; i++) {
+              merged.set(new Uint8Array(buffers[i]), offset);
+              offset += buffers[i].byteLength;
+            }
+            return new Response(merged, {
+              status: 200,
+              headers: {
+                'Content-Type': file.endsWith('.wasm') ? 'application/wasm' : 'application/octet-stream',
+                'Content-Length': String(total),
+              },
+            });
+          });
+        };
+      })();
+    </script>
+    <script type="module" crossorigin src="./tests-BLPnlJs6.js"></script>
+    <link rel="modulepreload" crossorigin href="./benchmarkSuite-DVqSX4Ys.js">
+    <link rel="stylesheet" crossorigin href="./benchmarkSuite-BiYSu74e.css">
+  </head>
+  <body class="bg-[#080b10] text-slate-100 antialiased min-h-screen">
+    <div id="tests-root" class="max-w-[1100px] mx-auto px-4 sm:px-6 py-6"></div>
+  </body>
+</html>

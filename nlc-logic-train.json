@@ -1,0 +1,959 @@
+{
+ "schema_version": "1.0",
+ "name": "YCCA logic starter (train)",
+ "language": "bilingual",
+ "task": "semantic_learning",
+ "split": "train",
+ "examples": [
+  {
+   "id": "tr-en-01",
+   "input": "If it rains, the ground becomes wet.",
+   "target": "Rain causes wet ground.",
+   "language": "en",
+   "category": "science_physics",
+   "concepts": [
+    "rain",
+    "wet ground"
+   ],
+   "relations": [
+    {
+     "source": "rain",
+     "relation": "causes",
+     "target": "wet ground",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-fa-01",
+   "input": "اگر باران ببارد، زمین خیس می‌شود.",
+   "target": "باران باعث خیس شدن زمین می‌شود.",
+   "language": "fa",
+   "category": "science_physics",
+   "concepts": [
+    "باران",
+    "زمین خیس"
+   ],
+   "relations": [
+    {
+     "source": "باران",
+     "relation": "causes",
+     "target": "زمین خیس",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-en-02",
+   "input": "Heat makes ice melt.",
+   "target": "Heat causes melting.",
+   "language": "en",
+   "category": "science_physics",
+   "concepts": [
+    "heat",
+    "melting"
+   ],
+   "relations": [
+    {
+     "source": "heat",
+     "relation": "causes",
+     "target": "melting",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-fa-02",
+   "input": "گرما یخ را ذوب می‌کند.",
+   "target": "گرما باعث ذوب شدن می‌شود.",
+   "language": "fa",
+   "category": "science_physics",
+   "concepts": [
+    "گرما",
+    "ذوب شدن"
+   ],
+   "relations": [
+    {
+     "source": "گرما",
+     "relation": "causes",
+     "target": "ذوب شدن",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-en-03",
+   "input": "A dog is an animal.",
+   "target": "A dog belongs to the animals.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "dog",
+    "animal"
+   ],
+   "relations": [
+    {
+     "source": "dog",
+     "relation": "is_a",
+     "target": "animal",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-fa-03",
+   "input": "سگ یک حیوان است.",
+   "target": "سگ جزو حیوانات است.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "سگ",
+    "حیوان"
+   ],
+   "relations": [
+    {
+     "source": "سگ",
+     "relation": "is_a",
+     "target": "حیوان",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-en-04",
+   "input": "A sparrow can fly.",
+   "target": "Sparrows are able to fly.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "sparrow",
+    "fly"
+   ],
+   "relations": [
+    {
+     "source": "sparrow",
+     "relation": "capable_of",
+     "target": "fly",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-fa-04",
+   "input": "گنجشک می‌تواند پرواز کند.",
+   "target": "گنجشک توانایی پرواز دارد.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "گنجشک",
+    "پرواز"
+   ],
+   "relations": [
+    {
+     "source": "گنجشک",
+     "relation": "capable_of",
+     "target": "پرواز",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-en-05",
+   "input": "A wheel is part of a car.",
+   "target": "A car has wheels.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "wheel",
+    "car"
+   ],
+   "relations": [
+    {
+     "source": "wheel",
+     "relation": "part_of",
+     "target": "car",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-fa-05",
+   "input": "چرخ بخشی از ماشین است.",
+   "target": "ماشین چرخ دارد.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "چرخ",
+    "ماشین"
+   ],
+   "relations": [
+    {
+     "source": "چرخ",
+     "relation": "part_of",
+     "target": "ماشین",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-en-06",
+   "input": "A key is used to open a door.",
+   "target": "Keys open doors.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "key",
+    "opening a door"
+   ],
+   "relations": [
+    {
+     "source": "key",
+     "relation": "used_for",
+     "target": "opening a door",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-fa-06",
+   "input": "کلید برای باز کردن در استفاده می‌شود.",
+   "target": "کلید در را باز می‌کند.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "کلید",
+    "باز کردن در"
+   ],
+   "relations": [
+    {
+     "source": "کلید",
+     "relation": "used_for",
+     "target": "باز کردن در",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-en-07",
+   "input": "Hot is the opposite of cold.",
+   "target": "Hot and cold are antonyms.",
+   "language": "en",
+   "category": "time_logic",
+   "concepts": [
+    "hot",
+    "cold"
+   ],
+   "relations": [
+    {
+     "source": "hot",
+     "relation": "antonym_of",
+     "target": "cold",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-fa-07",
+   "input": "گرم متضاد سرد است.",
+   "target": "گرم و سرد متضاد هستند.",
+   "language": "fa",
+   "category": "time_logic",
+   "concepts": [
+    "گرم",
+    "سرد"
+   ],
+   "relations": [
+    {
+     "source": "گرم",
+     "relation": "antonym_of",
+     "target": "سرد",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-en-08",
+   "input": "Big and large mean the same thing.",
+   "target": "Big is a synonym of large.",
+   "language": "en",
+   "category": "general_concept",
+   "concepts": [
+    "big",
+    "large"
+   ],
+   "relations": [
+    {
+     "source": "big",
+     "relation": "synonym_of",
+     "target": "large",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-fa-08",
+   "input": "بزرگ و عظیم یک معنی دارند.",
+   "target": "بزرگ مترادف عظیم است.",
+   "language": "fa",
+   "category": "general_concept",
+   "concepts": [
+    "بزرگ",
+    "عظیم"
+   ],
+   "relations": [
+    {
+     "source": "بزرگ",
+     "relation": "synonym_of",
+     "target": "عظیم",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-en-09",
+   "input": "Tehran is located in Iran.",
+   "target": "Iran contains the city of Tehran.",
+   "language": "en",
+   "category": "general_concept",
+   "concepts": [
+    "Tehran",
+    "Iran"
+   ],
+   "relations": [
+    {
+     "source": "Tehran",
+     "relation": "located_at",
+     "target": "Iran",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-fa-09",
+   "input": "تهران در ایران قرار دارد.",
+   "target": "شهر تهران در کشور ایران است.",
+   "language": "fa",
+   "category": "general_concept",
+   "concepts": [
+    "تهران",
+    "ایران"
+   ],
+   "relations": [
+    {
+     "source": "تهران",
+     "relation": "located_at",
+     "target": "ایران",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-en-10",
+   "input": "A fish lives in water.",
+   "target": "Fish are found in water.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "fish",
+    "water"
+   ],
+   "relations": [
+    {
+     "source": "fish",
+     "relation": "located_at",
+     "target": "water",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-fa-10",
+   "input": "ماهی در آب زندگی می‌کند.",
+   "target": "ماهی در آب یافت می‌شود.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "ماهی",
+    "آب"
+   ],
+   "relations": [
+    {
+     "source": "ماهی",
+     "relation": "located_at",
+     "target": "آب",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-en-11",
+   "input": "A bank keeps people's money safe.",
+   "target": "Banks are used for saving money.",
+   "language": "en",
+   "category": "finance_institution",
+   "concepts": [
+    "bank",
+    "saving money"
+   ],
+   "relations": [
+    {
+     "source": "bank",
+     "relation": "used_for",
+     "target": "saving money",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-fa-11",
+   "input": "بانک پول مردم را نگه می‌دارد.",
+   "target": "بانک برای نگهداری پول استفاده می‌شود.",
+   "language": "fa",
+   "category": "finance_institution",
+   "concepts": [
+    "بانک",
+    "نگهداری پول"
+   ],
+   "relations": [
+    {
+     "source": "بانک",
+     "relation": "used_for",
+     "target": "نگهداری پول",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-en-12",
+   "input": "A computer runs programs.",
+   "target": "Computers are able to execute programs.",
+   "language": "en",
+   "category": "computing_ai",
+   "concepts": [
+    "computer",
+    "run programs"
+   ],
+   "relations": [
+    {
+     "source": "computer",
+     "relation": "capable_of",
+     "target": "run programs",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-fa-12",
+   "input": "کامپیوتر برنامه‌ها را اجرا می‌کند.",
+   "target": "کامپیوتر می‌تواند برنامه اجرا کند.",
+   "language": "fa",
+   "category": "computing_ai",
+   "concepts": [
+    "کامپیوتر",
+    "اجرای برنامه"
+   ],
+   "relations": [
+    {
+     "source": "کامپیوتر",
+     "relation": "capable_of",
+     "target": "اجرای برنامه",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-en-13",
+   "input": "A neuron is part of the brain.",
+   "target": "The brain contains neurons.",
+   "language": "en",
+   "category": "emotion_cognition",
+   "concepts": [
+    "neuron",
+    "brain"
+   ],
+   "relations": [
+    {
+     "source": "neuron",
+     "relation": "part_of",
+     "target": "brain",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-fa-13",
+   "input": "نورون بخشی از مغز است.",
+   "target": "مغز از نورون‌ها ساخته شده است.",
+   "language": "fa",
+   "category": "emotion_cognition",
+   "concepts": [
+    "نورون",
+    "مغز"
+   ],
+   "relations": [
+    {
+     "source": "نورون",
+     "relation": "part_of",
+     "target": "مغز",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-en-14",
+   "input": "Lack of sleep causes tiredness.",
+   "target": "Not sleeping makes people tired.",
+   "language": "en",
+   "category": "emotion_cognition",
+   "concepts": [
+    "lack of sleep",
+    "tiredness"
+   ],
+   "relations": [
+    {
+     "source": "lack of sleep",
+     "relation": "causes",
+     "target": "tiredness",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-fa-14",
+   "input": "کم‌خوابی باعث خستگی می‌شود.",
+   "target": "نخوابیدن آدم را خسته می‌کند.",
+   "language": "fa",
+   "category": "emotion_cognition",
+   "concepts": [
+    "کم‌خوابی",
+    "خستگی"
+   ],
+   "relations": [
+    {
+     "source": "کم‌خوابی",
+     "relation": "causes",
+     "target": "خستگی",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-en-15",
+   "input": "A knife is used for cutting bread.",
+   "target": "Knives cut bread.",
+   "language": "en",
+   "category": "food_material",
+   "concepts": [
+    "knife",
+    "cutting bread"
+   ],
+   "relations": [
+    {
+     "source": "knife",
+     "relation": "used_for",
+     "target": "cutting bread",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-fa-15",
+   "input": "چاقو برای بریدن نان استفاده می‌شود.",
+   "target": "چاقو نان را می‌برد.",
+   "language": "fa",
+   "category": "food_material",
+   "concepts": [
+    "چاقو",
+    "بریدن نان"
+   ],
+   "relations": [
+    {
+     "source": "چاقو",
+     "relation": "used_for",
+     "target": "بریدن نان",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-en-16",
+   "input": "Fast is the opposite of slow.",
+   "target": "Fast and slow are antonyms.",
+   "language": "en",
+   "category": "time_logic",
+   "concepts": [
+    "fast",
+    "slow"
+   ],
+   "relations": [
+    {
+     "source": "fast",
+     "relation": "antonym_of",
+     "target": "slow",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-fa-16",
+   "input": "سریع متضاد کند است.",
+   "target": "سریع و کند متضاد هستند.",
+   "language": "fa",
+   "category": "time_logic",
+   "concepts": [
+    "سریع",
+    "کند"
+   ],
+   "relations": [
+    {
+     "source": "سریع",
+     "relation": "antonym_of",
+     "target": "کند",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-en-17",
+   "input": "All birds have wings and a sparrow is a bird, so a sparrow has wings.",
+   "target": "A sparrow has wings because it is a bird.",
+   "language": "en",
+   "category": "time_logic",
+   "concepts": [
+    "sparrow",
+    "bird"
+   ],
+   "relations": [
+    {
+     "source": "sparrow",
+     "relation": "is_a",
+     "target": "bird",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-fa-17",
+   "input": "همه پرندگان بال دارند و گنجشک پرنده است، پس گنجشک بال دارد.",
+   "target": "گنجشک چون پرنده است بال دارد.",
+   "language": "fa",
+   "category": "time_logic",
+   "concepts": [
+    "گنجشک",
+    "پرنده"
+   ],
+   "relations": [
+    {
+     "source": "گنجشک",
+     "relation": "is_a",
+     "target": "پرنده",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-en-18",
+   "input": "A cat is a mammal and mammals are animals, so a cat is an animal.",
+   "target": "A cat is an animal.",
+   "language": "en",
+   "category": "time_logic",
+   "concepts": [
+    "cat",
+    "mammal"
+   ],
+   "relations": [
+    {
+     "source": "cat",
+     "relation": "is_a",
+     "target": "mammal",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-fa-18",
+   "input": "گربه پستاندار است و پستانداران حیوان‌اند، پس گربه حیوان است.",
+   "target": "گربه یک حیوان است.",
+   "language": "fa",
+   "category": "time_logic",
+   "concepts": [
+    "گربه",
+    "پستاندار"
+   ],
+   "relations": [
+    {
+     "source": "گربه",
+     "relation": "is_a",
+     "target": "پستاندار",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-en-19",
+   "input": "A fish can fly in the sky.",
+   "target": "This statement is false: fish cannot fly.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "fish",
+    "fly"
+   ],
+   "relations": [
+    {
+     "source": "fish",
+     "relation": "capable_of",
+     "target": "fly",
+     "label": false
+    }
+   ]
+  },
+  {
+   "id": "tr-fa-19",
+   "input": "ماهی می‌تواند در آسمان پرواز کند.",
+   "target": "این جمله نادرست است: ماهی پرواز نمی‌کند.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "ماهی",
+    "پرواز"
+   ],
+   "relations": [
+    {
+     "source": "ماهی",
+     "relation": "capable_of",
+     "target": "پرواز",
+     "label": false
+    }
+   ]
+  },
+  {
+   "id": "tr-en-20",
+   "input": "A stone is a living animal.",
+   "target": "This statement is false: a stone is not alive.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "stone",
+    "animal"
+   ],
+   "relations": [
+    {
+     "source": "stone",
+     "relation": "is_a",
+     "target": "animal",
+     "label": false
+    }
+   ]
+  },
+  {
+   "id": "tr-fa-20",
+   "input": "سنگ یک حیوان زنده است.",
+   "target": "این جمله نادرست است: سنگ زنده نیست.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "سنگ",
+    "حیوان"
+   ],
+   "relations": [
+    {
+     "source": "سنگ",
+     "relation": "is_a",
+     "target": "حیوان",
+     "label": false
+    }
+   ]
+  },
+  {
+   "id": "tr-en-21",
+   "input": "Ice is very hot.",
+   "target": "This statement is false: ice is cold.",
+   "language": "en",
+   "category": "negative_contradiction",
+   "concepts": [
+    "ice",
+    "hot"
+   ],
+   "relations": [
+    {
+     "source": "ice",
+     "relation": "synonym_of",
+     "target": "hot",
+     "label": false
+    }
+   ]
+  },
+  {
+   "id": "tr-fa-21",
+   "input": "یخ بسیار داغ است.",
+   "target": "این جمله نادرست است: یخ سرد است.",
+   "language": "fa",
+   "category": "negative_contradiction",
+   "concepts": [
+    "یخ",
+    "داغ"
+   ],
+   "relations": [
+    {
+     "source": "یخ",
+     "relation": "synonym_of",
+     "target": "داغ",
+     "label": false
+    }
+   ]
+  },
+  {
+   "id": "tr-en-22",
+   "input": "The English word book means the Persian word ketab.",
+   "target": "Book is the translation of ketab.",
+   "language": "en",
+   "category": "translation_pair",
+   "concepts": [
+    "book",
+    "کتاب"
+   ],
+   "relations": [
+    {
+     "source": "book",
+     "relation": "translation_of",
+     "target": "کتاب",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-fa-22",
+   "input": "کلمه انگلیسی book یعنی کتاب.",
+   "target": "book ترجمه کتاب است.",
+   "language": "fa",
+   "category": "translation_pair",
+   "concepts": [
+    "book",
+    "کتاب"
+   ],
+   "relations": [
+    {
+     "source": "book",
+     "relation": "translation_of",
+     "target": "کتاب",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-en-23",
+   "input": "The English word water means the Persian word ab.",
+   "target": "Water is the translation of ab.",
+   "language": "en",
+   "category": "translation_pair",
+   "concepts": [
+    "water",
+    "آب"
+   ],
+   "relations": [
+    {
+     "source": "water",
+     "relation": "translation_of",
+     "target": "آب",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-fa-23",
+   "input": "کلمه انگلیسی water یعنی آب.",
+   "target": "water ترجمه آب است.",
+   "language": "fa",
+   "category": "translation_pair",
+   "concepts": [
+    "water",
+    "آب"
+   ],
+   "relations": [
+    {
+     "source": "water",
+     "relation": "translation_of",
+     "target": "آب",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-en-24",
+   "input": "Smoke is caused by fire.",
+   "target": "Fire causes smoke.",
+   "language": "en",
+   "category": "science_physics",
+   "concepts": [
+    "fire",
+    "smoke"
+   ],
+   "relations": [
+    {
+     "source": "fire",
+     "relation": "causes",
+     "target": "smoke",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-fa-24",
+   "input": "دود از آتش به وجود می‌آید.",
+   "target": "آتش باعث دود می‌شود.",
+   "language": "fa",
+   "category": "science_physics",
+   "concepts": [
+    "آتش",
+    "دود"
+   ],
+   "relations": [
+    {
+     "source": "آتش",
+     "relation": "causes",
+     "target": "دود",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-en-25",
+   "input": "A teacher works at a school.",
+   "target": "Schools are where teachers work.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "teacher",
+    "school"
+   ],
+   "relations": [
+    {
+     "source": "teacher",
+     "relation": "located_at",
+     "target": "school",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "tr-fa-25",
+   "input": "معلم در مدرسه کار می‌کند.",
+   "target": "مدرسه جای کار معلم است.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "معلم",
+    "مدرسه"
+   ],
+   "relations": [
+    {
+     "source": "معلم",
+     "relation": "located_at",
+     "target": "مدرسه",
+     "label": true
+    }
+   ]
+  }
+ ]
+}

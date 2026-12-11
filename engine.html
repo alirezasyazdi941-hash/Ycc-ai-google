@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Yazdi YCCA Engine</title>
+    <link rel="icon" type="image/png" href="./icon.png" />
+    <script>
+      (function () {
+        var splitManifest = {"ort-wasm-simd-threaded.asyncify-CxOG5pUO.wasm":["ort-wasm-simd-threaded.asyncify-CxOG5pUO.wasm.part00","ort-wasm-simd-threaded.asyncify-CxOG5pUO.wasm.part01"]};
+        window.__YAZDI_SPLIT_ASSETS__ = splitManifest;
+        var origFetch = window.fetch.bind(window);
+        function resolveUrl(input) {
+          if (typeof input === 'string') return input;
+          if (input && typeof input.url === 'string') return input.url;
+          return '';
+        }
+        function basename(rawUrl) {
+          try {
+            var u = new URL(rawUrl, document.baseURI);
+            var seg = u.pathname.split('/');
+            return seg[seg.length - 1] || '';
+          } catch (e) {
+            return '';
+          }
+        }
+        window.fetch = function (input, init) {
+          var raw = resolveUrl(input);
+          var file = basename(raw);
+          var parts = file && splitManifest[file];
+          if (!Array.isArray(parts) || parts.length === 0) {
+            return origFetch(input, init);
+          }
+          return Promise.all(
+            parts.map(function (partName) {
+              var partUrl = new URL('./' + partName, document.baseURI).toString();
+              return origFetch(partUrl, init).then(function (resp) {
+                if (!resp.ok) {
+                  throw new Error('Failed loading split asset chunk ' + partName + ': ' + resp.status);
+                }
+                return resp.arrayBuffer();
+              });
+            })
+          ).then(function (buffers) {
+            var total = 0;
+            for (var i = 0; i < buffers.length; i++) total += buffers[i].byteLength;
+            var merged = new Uint8Array(total);
+            var offset = 0;
+            for (var j = 0; j < buffers.length; j++) {
+              var view = new Uint8Array(buffers[j]);
+              merged.set(view, offset);
+              offset += view.byteLength;
+            }
+            var contentType = file.endsWith('.wasm')
+              ? 'application/wasm'
+              : 'application/octet-stream';
+            return new Response(merged, {
+              status: 200,
+              statusText: 'OK',
+              headers: {
+                'Content-Type': contentType,
+                'Content-Length': String(total),
+              },
+            });
+          });
+        };
+        if ('serviceWorker' in navigator) {
+          window.addEventListener('load', function () {
+            navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(function () {});
+          });
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="./benchmarkSuite-DVqSX4Ys.js"></script>
+    <script type="module" crossorigin src="./src-Bu3iPJYJ.js"></script>
+    <link rel="stylesheet" crossorigin href="./benchmarkSuite-BiYSu74e.css">
+  </head>
+  <body class="bg-[#080b10] text-slate-100">
+    <!-- Headless engine used by widget.js (hidden iframe). No UI is shown to visitors. -->
+    <div id="root"></div>
+    <script src="./bridge.js"></script>
+  </body>
+</html>

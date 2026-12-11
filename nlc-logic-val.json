@@ -1,0 +1,237 @@
+{
+ "schema_version": "1.0",
+ "name": "YCCA logic starter (val)",
+ "language": "bilingual",
+ "task": "semantic_learning",
+ "split": "val",
+ "examples": [
+  {
+   "id": "va-en-01",
+   "input": "Snow melts when the temperature rises.",
+   "target": "Rising temperature causes snow to melt.",
+   "language": "en",
+   "category": "science_physics",
+   "concepts": [
+    "rising temperature",
+    "melting snow"
+   ],
+   "relations": [
+    {
+     "source": "rising temperature",
+     "relation": "causes",
+     "target": "melting snow",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "va-fa-01",
+   "input": "وقتی دما بالا برود برف آب می‌شود.",
+   "target": "بالا رفتن دما باعث آب شدن برف می‌شود.",
+   "language": "fa",
+   "category": "science_physics",
+   "concepts": [
+    "بالا رفتن دما",
+    "آب شدن برف"
+   ],
+   "relations": [
+    {
+     "source": "بالا رفتن دما",
+     "relation": "causes",
+     "target": "آب شدن برف",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "va-en-02",
+   "input": "A cat is an animal.",
+   "target": "Cats belong to the animals.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "cat",
+    "animal"
+   ],
+   "relations": [
+    {
+     "source": "cat",
+     "relation": "is_a",
+     "target": "animal",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "va-fa-02",
+   "input": "گربه یک حیوان است.",
+   "target": "گربه جزو حیوانات است.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "گربه",
+    "حیوان"
+   ],
+   "relations": [
+    {
+     "source": "گربه",
+     "relation": "is_a",
+     "target": "حیوان",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "va-en-03",
+   "input": "A wing is part of a bird.",
+   "target": "Birds have wings.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "wing",
+    "bird"
+   ],
+   "relations": [
+    {
+     "source": "wing",
+     "relation": "part_of",
+     "target": "bird",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "va-fa-03",
+   "input": "بال بخشی از پرنده است.",
+   "target": "پرنده بال دارد.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "بال",
+    "پرنده"
+   ],
+   "relations": [
+    {
+     "source": "بال",
+     "relation": "part_of",
+     "target": "پرنده",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "va-en-04",
+   "input": "Day is the opposite of night.",
+   "target": "Day and night are antonyms.",
+   "language": "en",
+   "category": "time_logic",
+   "concepts": [
+    "day",
+    "night"
+   ],
+   "relations": [
+    {
+     "source": "day",
+     "relation": "antonym_of",
+     "target": "night",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "va-fa-04",
+   "input": "روز متضاد شب است.",
+   "target": "روز و شب متضاد هستند.",
+   "language": "fa",
+   "category": "time_logic",
+   "concepts": [
+    "روز",
+    "شب"
+   ],
+   "relations": [
+    {
+     "source": "روز",
+     "relation": "antonym_of",
+     "target": "شب",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "va-en-05",
+   "input": "A pencil is used for writing.",
+   "target": "Pencils write.",
+   "language": "en",
+   "category": "daily_life",
+   "concepts": [
+    "pencil",
+    "writing"
+   ],
+   "relations": [
+    {
+     "source": "pencil",
+     "relation": "used_for",
+     "target": "writing",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "va-fa-05",
+   "input": "مداد برای نوشتن استفاده می‌شود.",
+   "target": "مداد می‌نویسد.",
+   "language": "fa",
+   "category": "daily_life",
+   "concepts": [
+    "مداد",
+    "نوشتن"
+   ],
+   "relations": [
+    {
+     "source": "مداد",
+     "relation": "used_for",
+     "target": "نوشتن",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "va-en-06",
+   "input": "A horse can run.",
+   "target": "Horses are able to run fast.",
+   "language": "en",
+   "category": "nature_animals",
+   "concepts": [
+    "horse",
+    "run"
+   ],
+   "relations": [
+    {
+     "source": "horse",
+     "relation": "capable_of",
+     "target": "run",
+     "label": true
+    }
+   ]
+  },
+  {
+   "id": "va-fa-06",
+   "input": "اسب می‌تواند بدود.",
+   "target": "اسب توانایی دویدن دارد.",
+   "language": "fa",
+   "category": "nature_animals",
+   "concepts": [
+    "اسب",
+    "دویدن"
+   ],
+   "relations": [
+    {
+     "source": "اسب",
+     "relation": "capable_of",
+     "target": "دویدن",
+     "label": true
+    }
+   ]
+  }
+ ]
+}

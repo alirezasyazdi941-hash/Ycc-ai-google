@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NLC Hybrid-Plus v5.5 · Neural Language Core | Yazdi-YCCA-APCA-Lab</title>
+    <meta name="author" content="Alireza Pourhossein Yazdi" />
+    <meta
+      name="description"
+      content="Independently trainable Persian-first bilingual NLC Hybrid-Plus neural language & reasoning architecture with Dataset Manager, Continual Learning, ONNX Export, and Benchmark Lab."
+    />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Vazirmatn:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./nlc/styles.css" />
+  </head>
+  <body>
+    <a class="back-lab-link" href="./">← YCCA-APCA Lab</a>
+
+    <main id="app-shell">
+      <header class="top-header">
+        <div>
+          <h1 class="brand-title">YCCA NLC Hybrid-Plus · Neural Language Core (v5.5)</h1>
+          <p class="brand-sub">
+            Alireza Pourhossein Yazdi — Persian-first bilingual multi-task neural model, causal decoder, continual experience adapter &amp; ONNX export
+          </p>
+        </div>
+        <div class="status-pills">
+          <span id="pill-backend" class="pill">Backend: probing…</span>
+          <span id="pill-model" class="pill">NLC: small</span>
+          <span id="pill-dataset" class="pill">Dataset: 0 recs</span>
+          <span id="pill-mem" class="pill">Heap: —</span>
+        </div>
+      </header>
+
+      <nav class="tabs-nav" aria-label="NLC Hybrid-Plus Sections">
+        <button class="tab-btn active" data-tab="arch">1. Architecture</button>
+        <button class="tab-btn" data-tab="dataset">2. Dataset Manager</button>
+        <button class="tab-btn" data-tab="train">3. Training Engine</button>
+        <button class="tab-btn" data-tab="infer">4. Inference &amp; Causal Gen</button>
+        <button class="tab-btn" data-tab="continual">5. Continual &amp; EWC</button>
+        <button class="tab-btn" data-tab="bench">6. Benchmark Lab &amp; Export</button>
+        <button class="tab-btn" data-tab="tests">7. Regression Tests</button>
+      </nav>
+
+      <!-- TAB 1: ARCHITECTURE -->
+      <section id="tab-arch" class="tab-panel active">
+        <div class="card">
+          <h2>Model Initialization &amp; IndexedDB Checkpoints (<code>ycca-neural-db</code>)</h2>
+          <div class="form-row">
+            <label>Architecture Preset
+              <select id="preset-select"></select>
+            </label>
+            <label>Checkpoint Name
+              <input id="ckpt-name" type="text" placeholder="e.g., persian-hybrid-v1" />
+            </label>
+          </div>
+          <div class="btn-row">
+            <button id="btn-init-model" class="btn primary">Initialize Preset</button>
+            <button id="btn-save-ckpt" class="btn success">Save Checkpoint to IndexedDB</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>10-Subsystem Modular Architecture Breakdown</h2>
+          <p id="arch-total" class="mono muted"></p>
+          <table>
+            <thead>
+              <tr><th>Subsystem</th><th>Size / State</th><th>Role</th></tr>
+            </thead>
+            <tbody id="arch-tbody"></tbody>
+          </table>
+        </div>
+
+        <div class="card">
+          <h2>Saved Checkpoints (Compatible with <code>widget.js</code> / <code>bridge.js</code>)</h2>
+          <table>
+            <thead>
+              <tr><th>Name</th><th>Preset</th><th>Epochs</th><th>Val Loss</th><th>Saved At</th><th>Actions</th></tr>
+            </thead>
+            <tbody id="ckpt-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- TAB 2: DATASET MANAGER -->
+      <section id="tab-dataset" class="tab-panel">
+        <div class="card">
+          <h2>Import Datasets (JSON, JSONL, CSV, TXT)</h2>
+          <p class="muted">
+            Raw language-model text is kept strictly separate from labeled task splits. Zero silent fallback and zero test leakage permitted.
+          </p>
+          <div class="form-row">
+            <label>Upload File (.json, .jsonl, .csv, .txt)
+              <input id="ds-file" type="file" accept=".json,.jsonl,.csv,.txt" />
+            </label>
+            <label>Paste Format
+              <select id="ds-paste-format">
+                <option value="jsonl">JSONL</option>
+                <option value="json">JSON</option>
+                <option value="csv">CSV</option>
+                <option value="txt">TXT (Raw LM Pretraining)</option>
+              </select>
+            </label>
+          </div>
+          <label>Paste Dataset Content
+            <textarea id="ds-paste" placeholder='{"id":"1","input":"پرنده در آسمان پرواز می‌کند.","task":"semantic_learning","category":"nature_animals","split":"train"}'></textarea>
+          </label>
+          <div class="btn-row">
+            <label style="flex-direction:row;align-items:center;gap:6px;">
+              <input id="ds-replace" type="checkbox" checked style="width:auto;" /> Replace active dataset
+            </label>
+          </div>
+          <div class="btn-row">
+            <button id="btn-ingest-paste" class="btn primary">Inspect &amp; Ingest Paste</button>
+            <button id="btn-load-starter" class="btn success">Load Persian-First Starter (630 recs · 8 tasks)</button>
+            <button id="btn-load-reason" class="btn">Load Formal Reasoning Core (Train+Val)</button>
+            <button id="btn-load-200k-manifest" class="btn">Inspect 200K Collection Manifest</button>
+            <button id="btn-resplit" class="btn warn">Re-split Stratified (80/10/10)</button>
+            <button id="btn-export-manifest" class="btn">Export Versioned Manifest JSON</button>
+          </div>
+          <pre id="dataset-summary" class="log-box"></pre>
+        </div>
+      </section>
+
+      <!-- TAB 3: TRAINING ENGINE -->
+      <section id="tab-train" class="tab-panel">
+        <div class="card">
+          <h2>Multi-Objective Training Configuration</h2>
+          <div class="form-row">
+            <label>Training Objective
+              <select id="objective-select"></select>
+            </label>
+            <label>Epochs <input id="cfg-epochs" type="number" min="1" max="50" value="3" /></label>
+            <label>Batch Size <input id="cfg-batch" type="number" min="1" max="64" value="8" /></label>
+            <label>Grad Accum Steps <input id="cfg-accum" type="number" min="1" max="32" value="2" /></label>
+            <label>Learning Rate <input id="cfg-lr" type="number" step="0.0001" value="0.0015" /></label>
+            <label>Grad Clip Norm <input id="cfg-clip" type="number" step="0.1" value="1.0" /></label>
+            <label>Early Stop Patience <input id="cfg-patience" type="number" min="1" max="20" value="3" /></label>
+            <label>Seed <input id="cfg-seed" type="number" value="202605" /></label>
+          </div>
+          <div class="btn-row">
+            <label style="flex-direction:row;align-items:center;gap:6px;">
+              <input id="cfg-ewc" type="checkbox" checked style="width:auto;" /> Enable EWC Penalty (when Fisher consolidated)
+            </label>
+          </div>
+          <div class="btn-row">
+            <button id="btn-train-start" class="btn primary">Start Training</button>
+            <button id="btn-train-pause" class="btn warn" disabled>Pause</button>
+            <button id="btn-train-resume" class="btn success" disabled>Resume</button>
+            <button id="btn-train-stop" class="btn danger" disabled>Stop</button>
+          </div>
+          <p id="train-status" class="mono muted">Status: idle</p>
+        </div>
+
+        <div class="card">
+          <h2>Training &amp; Validation Loss Curve (Cyan: Train · Green: Val)</h2>
+          <svg id="loss-svg" class="loss-chart" viewBox="0 0 680 190" preserveAspectRatio="none"></svg>
+          <table>
+            <thead>
+              <tr><th>Epoch</th><th>Opt Step</th><th>Train Loss</th><th>Val Loss</th><th>LR</th><th>Heap</th><th>Duration</th></tr>
+            </thead>
+            <tbody id="train-log-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- TAB 4: INFERENCE & CAUSAL GENERATION -->
+      <section id="tab-infer" class="tab-panel">
+        <div class="card">
+          <h2>Multi-Task Inference + Independent Causal Language Generation</h2>
+          <div class="form-row">
+            <label>Input Text (Persian / English / Mixed)
+              <input id="infer-input" class="rtl" type="text" value="پرنده در آسمان آبی پرواز می‌کند و نور خورشید دشت را گرم می‌کند." />
+            </label>
+            <label>Max New Tokens (Causal Decoder)
+              <input id="infer-gen-len" type="number" min="1" max="64" value="16" />
+            </label>
+          </div>
+          <div class="btn-row">
+            <label style="flex-direction:row;align-items:center;gap:6px;">
+              <input id="infer-gen-toggle" type="checkbox" checked style="width:auto;" /> Run Independent Causal Decoder Generation
+            </label>
+          </div>
+          <div class="btn-row">
+            <button id="btn-infer" class="btn primary">Run Hybrid-Plus Inference</button>
+          </div>
+          <pre id="infer-output" class="log-box"></pre>
+        </div>
+      </section>
+
+      <!-- TAB 5: CONTINUAL LEARNING & EXPERIENCE -->
+      <section id="tab-continual" class="tab-panel">
+        <div class="card">
+          <h2>Verified Experience Submission &amp; Leakage Guard</h2>
+          <p class="muted">
+            Unverified model outputs and validation/test/OOD split examples are strictly rejected from experience replay.
+          </p>
+          <div class="form-row">
+            <label>Source <input id="exp-source" type="text" value="human_annotator" /></label>
+            <label>Task
+              <select id="exp-task">
+                <option value="semantic_learning">semantic_learning</option>
+                <option value="reasoning">reasoning</option>
+                <option value="relation_extraction">relation_extraction</option>
+                <option value="contextual_qa">contextual_qa</option>
+                <option value="uncertainty">uncertainty</option>
+              </select>
+            </label>
+            <label>Evaluation Status
+              <select id="exp-status">
+                <option value="verified">verified</option>
+                <option value="unverified">unverified (must be rejected)</option>
+              </select>
+            </label>
+            <label>Split Origin
+              <select id="exp-split">
+                <option value="production_verified">production_verified</option>
+                <option value="train">train</option>
+                <option value="test">test (must be rejected)</option>
+                <option value="validation">validation (must be rejected)</option>
+              </select>
+            </label>
+          </div>
+          <div class="form-row">
+            <label>Input <input id="exp-input" class="rtl" type="text" value="عقاب یک پرنده شکاری سریع است." /></label>
+            <label>Category <input id="exp-category" type="text" value="nature_animals" /></label>
+            <label>Evidence <input id="exp-evidence" type="text" value="verified_lexicon_match" /></label>
+            <label>Outcome <input id="exp-outcome" type="text" value="nature_animals" /></label>
+            <label>Confidence <input id="exp-conf" type="number" step="0.05" min="0" max="1" value="0.95" /></label>
+          </div>
+          <div class="btn-row">
+            <button id="btn-exp-add" class="btn primary">Submit Experience</button>
+            <button id="btn-ewc-consolidate" class="btn">Consolidate EWC Fisher</button>
+            <button id="btn-save-snap" class="btn success">Save Snapshot</button>
+            <button id="btn-rollback" class="btn danger">Rollback Latest Snapshot</button>
+          </div>
+          <p id="exp-action-msg" class="mono muted"></p>
+          <pre id="continual-summary" class="log-box"></pre>
+        </div>
+      </section>
+
+      <!-- TAB 6: BENCHMARK LAB & EXPORT -->
+      <section id="tab-bench" class="tab-panel">
+        <div class="card">
+          <h2>10-Dimension Multi-Seed Benchmark Lab (Conditions A–D + E–H Hooks)</h2>
+          <div class="form-row">
+            <label>Benchmark Model Preset
+              <select id="bench-preset"></select>
+            </label>
+            <label>Seeds (comma-separated)
+              <input id="bench-seeds" type="text" value="101, 202, 303" />
+            </label>
+            <label>Epochs per Condition
+              <input id="bench-epochs" type="number" min="1" max="10" value="1" />
+            </label>
+          </div>
+          <div class="btn-row">
+            <button id="btn-run-bench" class="btn primary">Run Controlled Benchmark Suite</button>
+            <button id="btn-dl-bench-md" class="btn">Download Markdown Report</button>
+            <button id="btn-dl-bench-json" class="btn">Download JSON Report</button>
+          </div>
+          <p id="bench-status" class="mono muted"></p>
+          <pre id="bench-output" class="log-box"></pre>
+        </div>
+
+        <div class="card">
+          <h2>ONNX Export, Structural Validation &amp; Numerical Consistency</h2>
+          <div class="btn-row">
+            <button id="btn-verify-onnx" class="btn primary">Verify ONNX Export &amp; Consistency</button>
+            <button id="btn-export-onnx" class="btn success">Download .onnx ModelProto</button>
+            <button id="btn-export-ckpt-file" class="btn">Download .ycca-ckpt.json</button>
+          </div>
+          <pre id="export-status" class="log-box"></pre>
+        </div>
+      </section>
+
+      <!-- TAB 7: REGRESSION TESTS -->
+      <section id="tab-tests" class="tab-panel">
+        <div class="card">
+          <h2>Automated Browser Regression Suite</h2>
+          <div class="btn-row">
+            <button id="btn-run-tests" class="btn primary">Run All NLC Hybrid-Plus Tests</button>
+          </div>
+          <pre id="test-output" class="log-box"></pre>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./nlc/app.js"></script>
+  </body>
+</html>

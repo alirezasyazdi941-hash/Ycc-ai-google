@@ -1,0 +1,23 @@
+{
+  "preset": "small",
+  "dModel": 256,
+  "nHeads": 4,
+  "nLayers": 2,
+  "dFF": 768,
+  "vocabCapacity": 2048,
+  "maxSeqLen": 128,
+  "memSlots": 512,
+  "reasoningMaxSteps": 3,
+  "adapterRank": 16,
+  "numCategories": 12,
+  "numRelations": 9,
+  "numReasoningClasses": 3,
+  "dropout": 0.1,
+  "learningRate": 0.0005,
+  "batchSize": 16,
+  "gradAccumSteps": 2,
+  "warmupSteps": 50,
+  "maxGradNorm": 1.0,
+  "ewcLambda": 0.4,
+  "seed": 202605
+}

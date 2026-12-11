@@ -1,0 +1,23 @@
+{
+  "preset": "xl",
+  "dModel": 640,
+  "nHeads": 8,
+  "nLayers": 8,
+  "dFF": 2304,
+  "vocabCapacity": 8192,
+  "maxSeqLen": 128,
+  "memSlots": 2048,
+  "reasoningMaxSteps": 4,
+  "adapterRank": 32,
+  "numCategories": 12,
+  "numRelations": 9,
+  "numReasoningClasses": 3,
+  "dropout": 0.1,
+  "learningRate": 0.0002,
+  "batchSize": 8,
+  "gradAccumSteps": 8,
+  "warmupSteps": 200,
+  "maxGradNorm": 1.0,
+  "ewcLambda": 0.4,
+  "seed": 202605
+}

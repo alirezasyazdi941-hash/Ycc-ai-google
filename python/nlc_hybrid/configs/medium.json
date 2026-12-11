@@ -1,0 +1,23 @@
+{
+  "preset": "medium",
+  "dModel": 512,
+  "nHeads": 8,
+  "nLayers": 4,
+  "dFF": 1536,
+  "vocabCapacity": 4096,
+  "maxSeqLen": 128,
+  "memSlots": 1024,
+  "reasoningMaxSteps": 4,
+  "adapterRank": 32,
+  "numCategories": 12,
+  "numRelations": 9,
+  "numReasoningClasses": 3,
+  "dropout": 0.1,
+  "learningRate": 0.0003,
+  "batchSize": 16,
+  "gradAccumSteps": 4,
+  "warmupSteps": 100,
+  "maxGradNorm": 1.0,
+  "ewcLambda": 0.4,
+  "seed": 202605
+}

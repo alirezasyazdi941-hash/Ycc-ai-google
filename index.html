@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yazdi-YCCA-APCA-Lab · Alireza Pourhossein Yazdi</title>
+    <meta name="author" content="Alireza Pourhossein Yazdi" />
+    <meta
+      name="description"
+      content="Yazdi-YCCA-APCA-Lab by Alireza Pourhossein Yazdi — reproducible, browser-only cognitive architecture research lab, custom JSON dataset training, experience adaptation, and offline WebGPU/WASM AI."
+    />
+    <meta property="og:title" content="Yazdi-YCCA-APCA-Lab · Alireza Pourhossein Yazdi" />
+    <meta
+      property="og:description"
+      content="Reproducible, 100% browser-only cognitive architecture research laboratory with custom JSON dataset training, 4-condition controlled studies, and scientific report export."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#080b10" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="YCCA-APCA" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        var splitManifest = {"ort-wasm-simd-threaded.asyncify-CxOG5pUO.wasm":["ort-wasm-simd-threaded.asyncify-CxOG5pUO.wasm.part00","ort-wasm-simd-threaded.asyncify-CxOG5pUO.wasm.part01"]};
+        window.__YAZDI_SPLIT_ASSETS__ = splitManifest;
+        var origFetch = window.fetch.bind(window);
+        function resolveUrl(input) {
+          if (typeof input === 'string') return input;
+          if (input && typeof input.url === 'string') return input.url;
+          return '';
+        }
+        function basename(rawUrl) {
+          try {
+            var u = new URL(rawUrl, document.baseURI);
+            var seg = u.pathname.split('/');
+            return seg[seg.length - 1] || '';
+          } catch (e) {
+            return '';
+          }
+        }
+        window.fetch = function (input, init) {
+          var raw = resolveUrl(input);
+          var file = basename(raw);
+          var parts = file && splitManifest[file];
+          if (!Array.isArray(parts) || parts.length === 0) {
+            return origFetch(input, init);
+          }
+          return Promise.all(
+            parts.map(function (partName) {
+              var partUrl = new URL('./' + partName, document.baseURI).toString();
+              return origFetch(partUrl, init).then(function (resp) {
+                if (!resp.ok) {
+                  throw new Error('Failed loading split asset chunk ' + partName + ': ' + resp.status);
+                }
+                return resp.arrayBuffer();
+              });
+            })
+          ).then(function (buffers) {
+            var total = 0;
+            for (var i = 0; i < buffers.length; i++) total += buffers[i].byteLength;
+            var merged = new Uint8Array(total);
+            var offset = 0;
+            for (var j = 0; j < buffers.length; j++) {
+              var view = new Uint8Array(buffers[j]);
+              merged.set(view, offset);
+              offset += view.byteLength;
+            }
+            var contentType = file.endsWith('.wasm')
+              ? 'application/wasm'
+              : 'application/octet-stream';
+            return new Response(merged, {
+              status: 200,
+              statusText: 'OK',
+              headers: {
+                'Content-Type': contentType,
+                'Content-Length': String(total),
+              },
+            });
+          });
+        };
+        if ('serviceWorker' in navigator) {
+          window.addEventListener('load', function () {
+            navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(function () {});
+          });
+        }
+      })();
+    </script>
+      <link rel="icon" type="image/png" href="./icon.png" />
+    <link rel="apple-touch-icon" href="./icon-512.png" />
+    <script type="module" crossorigin src="./benchmarkSuite-DVqSX4Ys.js"></script>
+    <script type="module" crossorigin src="./src-Bu3iPJYJ.js"></script>
+    <link rel="stylesheet" crossorigin href="./benchmarkSuite-BiYSu74e.css">
+  </head>
+  <body class="bg-[#080b10] text-slate-100 antialiased selection:bg-cyan-500/30 selection:text-cyan-100">
+    <div id="app-bg" class="fixed inset-0 z-0 pointer-events-none" aria-hidden="true"></div>
+    <div id="root" class="relative z-10 min-h-screen"></div>
+      <a href="./nlc.html" id="nlc-link" style="position:fixed;z-index:50;left:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));padding:6px 12px;border-radius:999px;background:#0d121b;color:#67e8f9;border:1px solid #1e293b;font:12px system-ui,sans-serif;text-decoration:none">🧠 NLC · Neural Language Core</a>
+  </body>
+</html>

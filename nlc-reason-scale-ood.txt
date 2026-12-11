@@ -1,0 +1,500 @@
+All y are r. No g is f. All s are p. All p are y. All t are g. All r are t. No s is f? yes
+If m then p. If v then y. If p then v. If u then m. u. y? yes
+k > x. u > a. p > k. a > p. u > x؟ بله
+not i. v or i. not p. p or v. v? yes
+All c are t. No w is j. All t are d. All m are w. All a are c. All d are m. Some j are a? no
+If n then c. If m then x. If q then m. q. If x then n. not c? no
+x > d. e > h. h > x. d > a. a > e؟ خیر
+not y. z or e. y or z. not e. not z? no
+All a are g. All g are f. All f are m. All j are a. All t are j. All m are t? unknown
+g. If x then w. If m then c. If c then x. If w then g. If j then m. j? unknown
+e > j. m > f. v > e. f > v. h > j. m > h? unknown
+not w. m or q. w or m. q? unknown
+Some q are h. All x are m. All m are i. All h are y. All y are x. All i are n. Some q are n? yes
+If g then y. If y then a. If i then g. not c. If a then c. not i? yes
+p > k. c > l. e > p. l > e. c > k؟ بله
+نه x. نه b. j یا b. x یا j. j؟ بله
+هر l یک b است. هر p یک s است. هر c یک p است. هیچ b یک e نیست. هر s یک l است. بعضی e ها c هستند؟ خیر
+اگر q آنگاه t. اگر t آنگاه z. اگر z آنگاه u. نه m. اگر a آنگاه q. اگر u آنگاه m. a؟ خیر
+k > m. t > p. m > t. y > k. p > v. v > y? no
+not h. h or x. x or d. not d. not x? no
+All r are f. All w are p. All f are k. All k are w. All p are r? unknown
+اگر g آنگاه m. اگر h آنگاه t. اگر t آنگاه k. k. اگر m آنگاه h. g؟ نامشخص
+i > f. d > p. z > q. p > q. f > d. i > z؟ نامشخص
+c یا b. k یا c. نه k. b؟ نامشخص
+بعضی m ها j هستند. هر a یک y است. هر y یک e است. هر t یک a است. هر j یک v است. هر v یک t است. بعضی m ها e هستند؟ بله
+If p then d. If v then s. If s then l. p. If d then v. l? yes
+b > f. s > x. f > h. x > b. h > i. s > i? yes
+not g. not e. p or g. e or p. p? yes
+No g is h. All v are z. All y are v. All d are y. All z are g. Some h are d? no
+اگر l آنگاه r. اگر c آنگاه b. اگر r آنگاه c. اگر b آنگاه p. نه p. l؟ خیر
+f > s. b > f. n > b. s > k. k > n؟ خیر
+h یا p. z یا h. نه p. نه z. نه h؟ خیر
+بعضی j ها w هستند. هر w یک e است. هر j یک e است؟ نامشخص
+If a then u. If r then a. If u then m. If m then s. s. r? unknown
+n > m. p > n. s > p. h > i. m > i. s > h? unknown
+نه r. r یا k. k یا d. d؟ نامشخص
+All b are g. All h are a. Some j are b. All g are e. All e are h. Some j are a? yes
+نه g. اگر u آنگاه i. اگر i آنگاه x. اگر x آنگاه g. اگر r آنگاه u. نه r؟ بله
+z > g. g > r. v > s. s > z. v > r؟ بله
+not d. not g. g or z. z or d. z? yes
+هر g یک m است. هر s یک x است. هیچ a یک d نیست. هر e یک g است. هر m یک a است. هر x یک e است. بعضی d ها s هستند؟ خیر
+If w then g. If g then c. r. If c then q. If q then d. If r then w. not d? no
+w > d. d > t. j > w. t > b. b > j? no
+g یا u. نه u. نه n. n یا g. نه g؟ خیر
+هر z یک m است. هر m یک g است. هر y یک z است. هر l یک y است. هر g یک u است. هر u یک l است؟ نامشخص
+نه t. اگر z آنگاه k. اگر r آنگاه z. اگر u آنگاه g. اگر t آنگاه u. اگر g آنگاه r. k؟ نامشخص
+n > f. g > x. z > n. m > g. c > x. f > m. z > c؟ نامشخص
+نه h. h یا i. i یا w. w؟ نامشخص
+هر r یک q است. هر q یک v است. هر v یک g است. هر m یک r است. بعضی d ها m هستند. بعضی d ها g هستند؟ بله
+اگر r آنگاه b. اگر v آنگاه m. اگر b آنگاه g. اگر m آنگاه a. r. اگر g آنگاه v. a؟ بله
+z > c. c > s. p > z. v > p. v > s? yes
+s یا u. نه s. u یا b. نه b. u؟ بله
+هر j یک q است. هر i یک s است. هر v یک i است. هر r یک j است. هر q یک v است. هیچ s یک y نیست. بعضی y ها r هستند؟ خیر
+z. اگر w آنگاه m. اگر b آنگاه k. اگر z آنگاه w. اگر m آنگاه b. اگر k آنگاه x. نه x؟ خیر
+d > p. r > d. p > e. b > r. e > b? no
+نه e. l یا r. r یا e. نه l. نه r؟ خیر
+هر w یک n است. هر v یک t است. هر n یک l است. هر l یک r است. هر t یک w است. هر e یک r است. هر v یک e است؟ نامشخص
+اگر w آنگاه t. اگر t آنگاه v. اگر i آنگاه z. اگر z آنگاه u. اگر u آنگاه w. v. i؟ نامشخص
+b > v. i > a. w > b. y > a. v > y. w > i? unknown
+c یا w. z یا c. نه z. w؟ نامشخص
+هر l یک g است. هر k یک x است. هر q یک e است. هر g یک k است. هر x یک q است. هر l یک e است؟ بله
+اگر l آنگاه e. اگر v آنگاه u. اگر u آنگاه k. اگر e آنگاه v. نه k. نه l؟ بله
+s > z. t > v. c > s. z > n. n > t. c > v? yes
+not q. x or j. j or q. not x. j? yes
+All l are d. No u is i. All d are k. All k are p. All t are u. All p are t. Some i are l? no
+اگر w آنگاه m. اگر c آنگاه l. نه m. اگر a آنگاه w. اگر l آنگاه a. c؟ خیر
+p > j. a > h. j > a. c > p. h > c؟ خیر
+not c. not s. t or s. c or t. not t? no
+هر c یک a است. هر e یک d است. هر v یک x است. هر x یک e است. هر a یک v است. هر d یک c است؟ نامشخص
+اگر q آنگاه y. اگر e آنگاه q. اگر w آنگاه e. اگر k آنگاه w. اگر y آنگاه s. s. k؟ نامشخص
+a > r. v > a. s > v. l > r. p > s. p > l؟ نامشخص
+not v. v or m. m or w. w? unknown
+هر x یک e است. هر q یک j است. هر j یک d است. هر b یک q است. هر d یک x است. هر b یک e است؟ بله
+اگر l آنگاه t. اگر g آنگاه f. اگر t آنگاه h. اگر f آنگاه l. نه h. نه g؟ بله
+i > w. q > i. s > y. v > s. y > q. v > w? yes
+r یا z. نه z. نه m. m یا r. r؟ بله
+هر u یک f است. هر p یک h است. هر n یک u است. هیچ f یک w نیست. هر x یک n است. هر h یک x است. بعضی w ها p هستند؟ خیر
+If b then e. If e then t. If r then s. If t then f. r. If s then b. not f? no
+x > p. c > t. q > x. p > c. t > q? no
+p or g. g or b. not p. not b. not g? no
+All j are p. Some k are j. All k are p? unknown
+not w. If m then p. If p then y. If y then d. If w then m. d? unknown
+u > e. z > a. a > g. m > j. g > u. e > j. z > m? unknown
+k or j. not k. j or i. i? unknown
+هر d یک z است. هر e یک u است. هر z یک v است. هر u یک d است. هر e یک v است؟ بله
+اگر f آنگاه n. نه n. اگر h آنگاه b. اگر b آنگاه f. اگر d آنگاه h. نه d؟ بله
+u > a. n > u. a > m. q > k. k > n. q > m? yes
+نه m. d یا s. s یا m. نه d. s؟ بله
+هر u یک r است. هر s یک h است. هر l یک u است. هیچ v یک e نیست. هر h یک l است. هر r یک v است. بعضی e ها s هستند؟ خیر
+If t then n. not n. If h then q. If e then h. If q then t. e? no
+x > w. t > s. h > t. s > x. w > h؟ خیر
+w یا l. نه l. j یا w. نه j. نه w؟ خیر
+All m are y. Some b are m. All b are y? unknown
+not e. If e then r. If d then t. If m then d. If r then m. t? unknown
+q > m. z > w. v > z. w > e. b > v. e > m. b > q؟ نامشخص
+z یا j. j یا q. نه z. q؟ نامشخص
+هر x یک n است. هر k یک z است. هر r یک k است. هر z یک x است. هر r یک n است؟ بله
+اگر j آنگاه t. اگر c آنگاه h. اگر u آنگاه k. u. اگر k آنگاه j. اگر t آنگاه c. h؟ بله
+s > j. j > w. m > h. w > m. s > h؟ بله
+not t. not c. t or d. d or c. d? yes
+All p are v. All a are k. No v is r. All f are c. All k are f. All c are p. Some r are a? no
+اگر x آنگاه g. j. اگر e آنگاه x. اگر k آنگاه q. اگر j آنگاه k. اگر q آنگاه e. نه g؟ خیر
+s > v. v > h. g > b. h > g. b > s؟ خیر
+not x. x or e. e or k. not k. not e? no
+بعضی x ها z هستند. هر z یک h است. هر x یک h است؟ نامشخص
+If j then f. If t then r. f. If r then h. If h then j. t? unknown
+u > t. r > b. b > a. a > u. j > t. r > j? unknown
+f or i. h or f. not h. i? unknown
+All t are m. All m are a. All u are p. All p are t. All u are a? yes
+If v then w. If w then y. If r then j. If j then v. r. y? yes
+h > i. x > y. y > h. i > q. q > s. x > s? yes
+نه f. t یا p. نه t. p یا f. p؟ بله
+All c are d. All y are i. All a are c. All i are a. All d are f. No f is t. Some t are y? no
+If u then y. If r then i. If i then t. If y then r. If t then q. u. not q? no
+l > g. b > k. n > p. p > l. k > n. g > b? no
+نه a. نه n. a یا h. h یا n. نه h؟ خیر
+All j are h. All x are u. All u are h. All w are x. All b are w. All b are j? unknown
+اگر k آنگاه u. اگر f آنگاه m. اگر b آنگاه f. اگر u آنگاه g. اگر g آنگاه b. m. k؟ نامشخص
+n > l. b > g. h > f. s > f. l > h. g > n. b > s؟ نامشخص
+not p. q or v. p or q. v? unknown
+هر b یک x است. هر l یک y است. هر i یک l است. هر x یک i است. هر b یک y است؟ بله
+If b then e. If i then d. If l then b. not e. If d then l. not i? yes
+c > m. p > c. i > r. k > i. m > k. p > r? yes
+نه b. b یا g. g یا j. نه j. g؟ بله
+هر w یک m است. هر p یک w است. هر y یک p است. هیچ g یک i نیست. هر m یک e است. هر e یک g است. بعضی i ها y هستند؟ خیر
+اگر l آنگاه u. j. اگر u آنگاه g. اگر g آنگاه e. اگر j آنگاه l. نه e؟ خیر
+w > z. g > s. s > l. z > c. c > g. l > w? no
+q or b. not m. b or m. not q. not b? no
+All w are h. All q are f. All f are l. All l are w. All h are q? unknown
+If l then c. not x. If a then m. If d then l. If x then a. If m then d. c? unknown
+c > a. l > k. k > w. a > b. t > w. b > l. c > t? unknown
+t یا x. نه a. a یا t. x؟ نامشخص
+All c are i. All p are w. All w are m. All z are p. All i are z. All c are m? yes
+If h then w. u. If i then h. If u then g. If g then i. w? yes
+x > k. s > x. k > i. u > s. u > i؟ بله
+w or f. f or g. not w. not g. f? yes
+هر k یک f است. هر z یک l است. هر l یک k است. هر h یک v است. هر v یک z است. هیچ f یک r نیست. بعضی r ها h هستند؟ خیر
+اگر f آنگاه u. نه u. اگر w آنگاه q. اگر q آنگاه b. اگر r آنگاه w. اگر b آنگاه f. r؟ خیر
+z > l. i > x. l > k. x > v. v > z. k > i؟ خیر
+نه u. نه i. u یا y. y یا i. نه y؟ خیر
+All v are i. All a are q. All q are t. All e are i. All t are e. All a are v? unknown
+y. If g then j. If b then g. If j then l. If l then y. b? unknown
+v > j. e > n. h > m. j > h. m > u. u > n. v > e؟ نامشخص
+not d. d or s. s or i. i? unknown
+هر e یک i است. بعضی w ها t هستند. هر v یک m است. هر i یک v است. هر t یک z است. هر z یک e است. بعضی w ها m هستند؟ بله
+c. If z then j. If j then w. If a then z. If c then a. w? yes
+s > m. l > s. n > l. b > n. q > b. q > m? yes
+نه y. نه p. p یا t. t یا y. t؟ بله
+هر s یک j است. هر j یک c است. هر c یک r است. هیچ r یک p نیست. هر a یک s است. هر l یک a است. بعضی p ها l هستند؟ خیر
+If y then q. If q then m. If m then j. y. If j then s. not s? no
+a > t. t > e. h > k. e > h. k > a؟ خیر
+j or i. l or j. not i. not l. not j? no
+All b are e. All s are j. All g are b. All e are s. All j are g? unknown
+If r then b. x. If a then z. If z then m. If b then x. If m then r. a? unknown
+n > q. t > k. w > h. k > n. q > h. t > w؟ نامشخص
+z یا l. نه f. f یا z. l؟ نامشخص
+All y are l. All u are y. All l are p. All g are u. No p is n. No g is n? yes
+r. اگر m آنگاه u. اگر h آنگاه m. اگر u آنگاه s. اگر r آنگاه h. اگر s آنگاه t. t؟ بله
+e > s. i > u. p > k. k > i. s > p. e > u? yes
+نه f. نه d. d یا h. h یا f. h؟ بله
+هر b یک x است. هیچ i یک r نیست. هر f یک b است. هر k یک i است. هر x یک k است. بعضی r ها f هستند؟ خیر
+نه p. اگر c آنگاه d. اگر s آنگاه p. اگر d آنگاه s. اگر v آنگاه h. اگر h آنگاه c. v؟ خیر
+k > b. d > k. l > h. b > l. f > d. h > f? no
+c یا v. q یا c. نه v. نه q. نه c؟ خیر
+All k are g. Some a are k. All a are g? unknown
+اگر x آنگاه l. نه b. اگر d آنگاه x. اگر b آنگاه e. اگر e آنگاه i. اگر i آنگاه d. l؟ نامشخص
+z > n. y > i. n > g. e > c. c > i. g > e. z > y? unknown
+نه l. r یا x. l یا r. x؟ نامشخص
+All v are p. All c are w. All h are q. All w are v. All p are h. All c are q? yes
+If a then u. If i then j. w. If j then z. If z then a. If w then i. u? yes
+d > s. s > x. z > t. t > d. z > x? yes
+not a. w or v. a or w. not v. w? yes
+هر h یک a است. هر u یک b است. هیچ a یک m نیست. هر w یک v است. هر v یک u است. هر b یک h است. بعضی m ها w هستند؟ خیر
+If t then g. If g then q. If r then t. If q then l. r. not l? no
+d > n. n > p. y > q. q > d. w > y. p > w? no
+d or j. not z. not j. z or d. not d? no
+All t are n. All h are x. All j are l. All x are t. All l are h. All n are j? unknown
+اگر e آنگاه t. اگر t آنگاه f. n. اگر r آنگاه e. اگر f آنگاه n. r؟ نامشخص
+d > m. a > m. j > r. f > j. r > u. u > a. f > d? unknown
+n یا k. نه w. w یا n. k؟ نامشخص
+هر i یک u است. هر v یک j است. هر m یک v است. هر j یک i است. هر m یک u است؟ بله
+If k then p. k. If d then b. If b then j. If j then r. If p then d. r? yes
+x > l. k > y. b > k. l > b. x > y؟ بله
+a یا x. نه a. نه t. x یا t. x؟ بله
+هر q یک d است. هر f یک q است. هر d یک r است. هیچ r یک l نیست. هر k یک f است. بعضی l ها k هستند؟ خیر
+v. If m then c. If j then t. If l then m. If c then j. If v then l. not t? no
+v > z. j > v. z > b. b > q. q > j؟ خیر
+not z. w or z. not u. u or w. not w? no
+هر m یک e است. هر p یک w است. هر c یک p است. هر f یک c است. هر w یک e است. هر f یک m است؟ نامشخص
+اگر w آنگاه s. اگر l آنگاه w. d. اگر s آنگاه x. اگر x آنگاه d. l؟ نامشخص
+e > d. x > i. s > e. q > i. k > s. d > x. k > q؟ نامشخص
+نه n. n یا x. x یا m. m؟ نامشخص
+All g are a. All a are l. All l are f. No x is m. All f are v. All v are x. No g is m? yes
+نه h. اگر q آنگاه h. اگر m آنگاه k. اگر x آنگاه m. اگر c آنگاه q. اگر k آنگاه c. نه x؟ بله
+x > g. n > u. u > c. g > n. x > c? yes
+u or d. z or u. not d. not z. u? yes
+هر q یک k است. هر y یک e است. هر s یک q است. هیچ e یک p نیست. هر k یک y است. بعضی p ها s هستند؟ خیر
+If s then y. If u then l. If l then d. s. If y then u. not d? no
+u > y. h > l. d > h. i > d. y > i. l > u? no
+نه i. q یا c. c یا i. نه q. نه c؟ خیر
+Some u are c. All c are t. All u are t? unknown
+اگر v آنگاه s. اگر p آنگاه l. اگر q آنگاه p. اگر h آنگاه q. اگر s آنگاه h. نه v. l؟ نامشخص
+c > j. w > c. j > a. t > w. d > a. t > d? unknown
+نه w. w یا c. c یا e. e؟ نامشخص
+All r are w. No c is y. All n are r. All f are c. All w are f. No n is y? yes
+اگر s آنگاه c. اگر x آنگاه q. اگر q آنگاه a. x. اگر a آنگاه s. c؟ بله
+a > u. q > t. n > a. u > q. n > t؟ بله
+j یا a. نه d. نه a. d یا j. j؟ بله
+No m is h. All a are l. All l are c. All c are g. All g are m. Some h are a? no
+اگر l آنگاه r. اگر i آنگاه b. اگر b آنگاه t. اگر t آنگاه l. نه r. i؟ خیر
+g > i. p > q. e > g. i > p. q > e؟ خیر
+نه t. نه f. t یا a. a یا f. نه a؟ خیر
+All b are v. Some w are b. All w are v? unknown
+اگر m آنگاه e. نه l. اگر l آنگاه w. اگر c آنگاه m. اگر w آنگاه c. e؟ نامشخص
+a > b. b > z. m > x. z > x. q > a. q > m? unknown
+not h. h or k. k or e. e? unknown
+هر p یک l است. بعضی d ها y هستند. هر l یک z است. هر y یک w است. هر w یک p است. بعضی d ها z هستند؟ بله
+If t then d. not v. If i then r. If f then t. If d then i. If r then v. not f? yes
+f > k. k > v. v > t. t > d. f > d? yes
+b or g. p or b. not p. not g. b? yes
+هر b یک y است. هر f یک b است. هر y یک m است. هیچ m یک g نیست. هر j یک f است. بعضی g ها j هستند؟ خیر
+اگر p آنگاه a. اگر a آنگاه f. اگر k آنگاه j. p. اگر f آنگاه k. نه j؟ خیر
+f > l. e > t. l > e. w > u. t > w. u > f؟ خیر
+p or r. not s. not p. r or s. not r? no
+هر a یک d است. هر j یک v است. هر k یک j است. هر x یک k است. هر v یک d است. هر x یک a است؟ نامشخص
+p. If q then t. If x then p. If v then x. If t then v. If i then q. i? unknown
+z > c. b > c. p > b. s > p. i > s. i > z؟ نامشخص
+نه n. l یا s. n یا l. s؟ نامشخص
+هر w یک r است. هر k یک g است. هر y یک k است. هر g یک v است. هر r یک y است. بعضی p ها w هستند. بعضی p ها v هستند؟ بله
+d. اگر x آنگاه h. اگر q آنگاه j. اگر j آنگاه x. اگر d آنگاه q. h؟ بله
+i > j. w > f. f > d. d > i. w > j؟ بله
+نه v. نه x. u یا v. x یا u. u؟ بله
+هر i یک q است. هیچ x یک h نیست. هر t یک i است. هر q یک v است. هر v یک x است. بعضی h ها t هستند؟ خیر
+If h then v. If u then z. If v then u. If z then d. h. not d? no
+x > b. w > d. d > k. k > x. b > a. a > w? no
+not c. not d. b or d. c or b. not b? no
+هر b یک x است. هر n یک k است. هر h یک n است. هر m یک c است. هر c یک x است. هر k یک m است. هر h یک b است؟ نامشخص
+If n then q. If q then w. If d then n. If w then z. not d. z? unknown
+e > f. u > e. s > i. t > i. f > s. u > t؟ نامشخص
+q or g. not d. d or q. g? unknown
+All n are q. All q are t. No m is v. All e are n. All t are h. All h are m. No e is v? yes
+اگر a آنگاه m. اگر p آنگاه u. اگر c آنگاه y. اگر y آنگاه p. a. اگر m آنگاه c. u؟ بله
+t > n. r > t. j > a. h > r. a > h. j > n؟ بله
+نه w. w یا n. n یا g. نه g. n؟ بله
+هر c یک p است. هر u یک c است. هر p یک q است. هر v یک s است. هر q یک v است. هیچ s یک x نیست. بعضی x ها u هستند؟ خیر
+If n then g. If g then v. If j then h. If v then j. n. If h then u. not u? no
+u > m. h > w. i > c. m > h. c > u. w > i؟ خیر
+c یا t. t یا x. نه x. نه c. نه t؟ خیر
+All s are f. All f are a. All e are t. All t are k. All a are e. All k are s? unknown
+اگر q آنگاه j. اگر w آنگاه q. اگر j آنگاه n. اگر e آنگاه d. d. اگر n آنگاه e. w؟ نامشخص
+c > a. l > f. j > s. s > f. a > j. c > l? unknown
+نه s. s یا l. l یا m. m؟ نامشخص
+All d are c. No c is x. All g are f. All a are d. All f are a. No g is x? yes
+k. اگر z آنگاه v. اگر g آنگاه u. اگر k آنگاه g. اگر u آنگاه l. اگر l آنگاه z. v؟ بله
+s > h. x > k. h > u. u > x. s > k? yes
+نه u. l یا u. q یا l. نه q. l؟ بله
+هر q یک w است. هر w یک z است. هر h یک q است. هیچ c یک s نیست. هر b یک h است. هر z یک c است. بعضی s ها b هستند؟ خیر
+If u then s. If c then d. If m then c. If s then m. If d then n. u. not n? no
+s > a. h > s. b > p. j > h. p > j. a > b؟ خیر
+not a. a or l. not j. l or j. not l? no
+All r are p. Some w are r. All w are p? unknown
+اگر t آنگاه s. نه p. اگر z آنگاه r. اگر s آنگاه h. اگر r آنگاه t. اگر p آنگاه z. h؟ نامشخص
+g > l. s > p. r > g. j > r. l > s. w > p. j > w؟ نامشخص
+c یا d. نه c. d یا h. h؟ نامشخص
+هر d یک a است. هر l یک c است. هر c یک s است. هر s یک d است. هر r یک l است. بعضی e ها r هستند. بعضی e ها a هستند؟ بله
+اگر t آنگاه x. اگر f آنگاه c. t. اگر x آنگاه f. اگر c آنگاه p. p؟ بله
+a > h. w > g. g > u. h > w. a > u? yes
+not i. not v. v or f. f or i. f? yes
+هیچ q یک k نیست. هر g یک v است. هر f یک q است. هر v یک a است. هر a یک f است. بعضی k ها g هستند؟ خیر
+If m then w. If t then j. not i. If w then i. If j then m. t? no
+y > i. w > c. c > y. i > f. f > w؟ خیر
+نه q. نه x. k یا q. x یا k. نه k؟ خیر
+All s are w. All a are l. All b are d. All u are w. All d are a. All l are u. All b are s? unknown
+If g then q. If q then y. If y then b. If p then g. b. p? unknown
+l > b. u > m. b > w. c > w. f > l. m > f. u > c؟ نامشخص
+نه e. c یا x. e یا c. x؟ نامشخص
+هر d یک h است. هر h یک j است. بعضی g ها t هستند. هر j یک f است. هر t یک d است. بعضی g ها f هستند؟ بله
+s. If n then e. If m then n. If s then m. If e then t. t? yes
+a > n. k > a. t > m. n > t. k > m? yes
+x or d. not v. d or v. not x. d? yes
+هر y یک v است. هر f یک z است. هر x یک y است. هیچ z یک m نیست. هر v یک f است. بعضی m ها x هستند؟ خیر
+If t then u. If x then i. t. If u then w. If w then z. If z then x. not i? no
+t > i. v > t. n > v. i > g. g > n? no
+i or f. not l. not i. f or l. not f? no
+هر d یک z است. هر z یک w است. هر a یک d است. هر i یک k است. هر y یک a است. هر w یک k است. هر y یک i است؟ نامشخص
+نه q. اگر q آنگاه w. اگر k آنگاه s. اگر i آنگاه k. اگر n آنگاه i. اگر w آنگاه n. s؟ نامشخص
+n > b. e > u. y > f. u > y. f > b. e > n؟ نامشخص
+l یا d. نه l. d یا b. b؟ نامشخص
+هر x یک a است. هر v یک x است. هر a یک q است. هر b یک v است. هر d یک b است. هر d یک q است؟ بله
+d. اگر v آنگاه y. اگر l آنگاه w. اگر w آنگاه v. اگر y آنگاه n. اگر d آنگاه l. n؟ بله
+i > w. q > i. g > a. p > q. a > p. g > w? yes
+y یا j. نه y. j یا c. نه c. j؟ بله
+هر l یک c است. هیچ b یک m نیست. هر c یک d است. هر q یک l است. هر w یک q است. هر d یک b است. بعضی m ها w هستند؟ خیر
+If e then p. not j. If z then e. If v then j. If p then v. z? no
+z > d. d > c. e > f. f > z. c > e? no
+not j. j or b. not k. b or k. not b? no
+All m are g. All u are f. All q are m. All b are u. All z are f. All g are b. All q are z? unknown
+w. اگر b آنگاه n. اگر u آنگاه f. اگر k آنگاه b. اگر n آنگاه w. اگر f آنگاه k. u؟ نامشخص
+n > k. i > h. u > y. h > k. y > i. u > n؟ نامشخص
+not n. q or v. n or q. v? unknown
+هر x یک r است. هر e یک c است. هر c یک x است. هر r یک u است. هیچ u یک w نیست. هیچ e یک w نیست؟ بله
+اگر l آنگاه d. نه p. اگر i آنگاه z. اگر d آنگاه v. اگر v آنگاه i. اگر z آنگاه p. نه l؟ بله
+f > j. j > y. d > f. t > d. k > t. k > y؟ بله
+نه h. d یا c. h یا d. نه c. d؟ بله
+All a are g. All v are t. No t is k. All y are q. All q are a. All g are v. Some k are y? no
+not k. If u then q. If p then u. If q then k. If h then p. h? no
+k > v. c > f. v > c. e > k. f > e? no
+t or j. k or t. not k. not j. not t? no
+Some f are r. All r are u. All f are u? unknown
+اگر f آنگاه z. p. اگر j آنگاه d. اگر z آنگاه j. اگر d آنگاه p. f؟ نامشخص
+a > q. q > s. m > s. n > a. k > n. k > m? unknown
+not n. k or r. n or k. r? unknown
+هر e یک u است. هر s یک e است. هیچ t یک y نیست. هر d یک s است. هر u یک g است. هر g یک t است. هیچ d یک y نیست؟ بله
+If g then d. If q then t. If f then x. not d. If t then g. If x then q. not f? yes
+s > l. j > v. h > j. c > h. v > s. c > l؟ بله
+t یا x. x یا e. نه t. نه e. x؟ بله
+هر h یک l است. هر a یک c است. هر c یک k است. هیچ k یک y نیست. هر w یک h است. هر l یک a است. بعضی y ها w هستند؟ خیر
+If z then a. If y then d. If d then z. If k then f. not a. If f then y. k? no
+b > p. p > q. j > b. y > j. q > y؟ خیر
+not j. u or k. not k. j or u. not u? no
+All z are c. All c are t. All j are z. All p are j. All t are p? unknown
+If z then x. If n then m. not n. If c then u. If u then z. If m then c. x? unknown
+m > t. j > m. i > s. n > i. x > t. s > j. n > x? unknown
+نه c. i یا u. c یا i. u؟ نامشخص
+All q are u. All a are q. All u are z. All z are w. All a are w? yes
+اگر l آنگاه m. اگر d آنگاه l. اگر r آنگاه x. اگر i آنگاه r. اگر m آنگاه i. d. x؟ بله
+u > q. m > a. e > m. q > e. u > a? yes
+not d. y or v. d or y. not v. y? yes
+All x are p. All b are t. All n are x. All p are b. No t is r. All c are n. Some r are c? no
+اگر p آنگاه d. اگر i آنگاه s. p. اگر e آنگاه i. اگر z آنگاه e. اگر d آنگاه z. نه s؟ خیر
+a > y. y > r. w > g. r > h. h > w. g > a? no
+not b. not g. g or y. y or b. not y? no
+بعضی s ها d هستند. هر d یک e است. هر s یک e است؟ نامشخص
+اگر k آنگاه v. e. اگر r آنگاه u. اگر v آنگاه e. اگر u آنگاه w. اگر w آنگاه k. r؟ نامشخص
+t > w. k > t. c > b. u > b. v > k. w > c. v > u؟ نامشخص
+n یا l. x یا n. نه x. l؟ نامشخص
+All g are e. All e are z. All w are s. All z are w. All p are g. All p are s? yes
+If x then u. If w then a. If u then f. If a then x. not f. not w? yes
+b > z. s > b. w > s. z > p. w > p? yes
+u یا l. l یا b. نه b. نه u. l؟ بله
+هر p یک v است. هیچ v یک m نیست. هر u یک g است. هر g یک p است. هر z یک u است. بعضی m ها z هستند؟ خیر
+If d then t. c. If x then d. If t then j. If j then m. If c then x. not m? no
+t > r. h > k. r > j. j > h. k > t? no
+x یا s. نه x. s یا l. نه l. نه s؟ خیر
+هر y یک m است. هر b یک l است. هر m یک b است. هر j یک y است. هر l یک j است؟ نامشخص
+If p then e. If e then m. not u. If k then r. If m then k. If u then p. r? unknown
+i > g. k > s. u > n. s > g. p > u. n > k. p > i؟ نامشخص
+y or r. not x. x or y. r? unknown
+هر a یک z است. هر i یک b است. هر q یک a است. هر p یک q است. هر z یک i است. هر p یک b است؟ بله
+If j then x. not x. If r then i. If n then r. If i then j. not n? yes
+b > x. t > q. q > b. c > t. c > x؟ بله
+not c. not i. i or h. h or c. h? yes
+All k are j. All z are n. No n is d. All j are g. All s are k. All g are z. Some d are s? no
+اگر g آنگاه h. اگر j آنگاه e. نه e. اگر h آنگاه j. اگر y آنگاه g. اگر w آنگاه y. w؟ خیر
+w > b. a > l. j > w. b > a. l > j؟ خیر
+not d. l or s. not s. d or l. not l? no
+بعضی d ها h هستند. هر h یک s است. هر d یک s است؟ نامشخص
+اگر g آنگاه d. اگر x آنگاه q. نه x. اگر q آنگاه h. اگر h آنگاه g. d؟ نامشخص
+b > v. v > p. r > d. m > p. d > b. r > m؟ نامشخص
+h or e. not h. e or q. q? unknown
+All e are j. All a are u. All z are a. All j are z. No u is i. No e is i? yes
+If f then w. If q then y. If v then f. v. If w then q. y? yes
+j > i. n > y. y > g. e > j. i > n. e > g؟ بله
+c یا z. نه p. p یا c. نه z. c؟ بله
+هر u یک n است. هر t یک u است. هر n یک e است. هر d یک t است. هر b یک d است. هیچ e یک p نیست. بعضی p ها b هستند؟ خیر
+If u then p. c. If s then w. If c then u. If p then s. not w? no
+f > b. t > c. c > i. i > f. b > t? no
+not m. not a. c or m. a or c. not c? no
+هر u یک v است. بعضی y ها u هستند. هر y یک v است؟ نامشخص
+If j then y. If b then j. y. If v then b. If i then v. i? unknown
+g > l. z > p. i > g. a > l. p > i. z > a؟ نامشخص
+u یا t. t یا j. نه u. j؟ نامشخص
+هر a یک h است. هر w یک a است. هر l یک d است. هر h یک l است. هر w یک d است؟ بله
+اگر t آنگاه p. اگر j آنگاه d. اگر d آنگاه t. اگر p آنگاه a. نه a. نه j؟ بله
+a > x. w > i. g > a. i > g. w > x؟ بله
+u or e. q or u. not q. not e. u? yes
+هر s یک g است. هر u یک i است. هر j یک v است. هر i یک s است. هیچ v یک l نیست. هر g یک j است. بعضی l ها u هستند؟ خیر
+اگر u آنگاه f. u. اگر p آنگاه c. اگر f آنگاه m. اگر c آنگاه d. اگر m آنگاه p. نه d؟ خیر
+s > i. w > s. i > c. y > b. c > y. b > w? no
+نه e. نه f. f یا a. a یا e. نه a؟ خیر
+هر c یک w است. هر s یک g است. هر a یک s است. هر f یک w است. هر p یک c است. هر g یک p است. هر a یک f است؟ نامشخص
+If k then g. If u then w. If i then z. If w then i. If g then u. z. k? unknown
+h > n. p > h. n > l. i > u. l > u. p > i? unknown
+l یا i. نه l. i یا n. n؟ نامشخص
+No t is e. All z are x. All m are p. All p are z. All x are n. All n are t. No m is e? yes
+If b then i. If i then a. not f. If a then f. If r then b. not r? yes
+q > y. u > v. y > u. v > h. k > q. k > h? yes
+n or q. not n. not h. q or h. q? yes
+هر h یک b است. هر b یک f است. هیچ k یک r نیست. هر u یک h است. هر f یک k است. بعضی r ها u هستند؟ خیر
+اگر h آنگاه q. اگر p آنگاه g. k. اگر k آنگاه h. اگر q آنگاه p. نه g؟ خیر
+i > t. a > g. s > a. g > i. t > s؟ خیر
+x or s. p or x. not p. not s. not x? no
+هر f یک u است. هر s یک u است. هر r یک h است. هر c یک r است. هر h یک f است. هر c یک s است؟ نامشخص
+اگر z آنگاه d. اگر i آنگاه a. اگر a آنگاه q. اگر m آنگاه z. اگر q آنگاه m. نه i. d؟ نامشخص
+e > r. h > l. l > a. a > q. j > r. q > j. h > e? unknown
+x یا w. w یا s. نه x. s؟ نامشخص
+هیچ q یک c نیست. هر n یک z است. هر z یک q است. هر u یک i است. هر i یک j است. هر j یک n است. هیچ u یک c نیست؟ بله
+If y then a. not a. If l then y. If s then j. If j then l. not s? yes
+t > u. a > t. p > r. r > a. p > u؟ بله
+p یا n. نه p. n یا v. نه v. n؟ بله
+All r are h. All x are s. All s are r. No h is t. All c are x. Some t are c? no
+If u then l. If f then j. u. If h then f. If n then h. If l then n. not j? no
+n > p. z > s. s > t. t > n. p > z؟ خیر
+i or a. l or i. not l. not a. not i? no
+هر v یک e است. هر w یک i است. هر c یک e است. هر i یک a است. هر a یک v است. هر w یک c است؟ نامشخص
+نه y. اگر w آنگاه x. اگر j آنگاه w. اگر x آنگاه e. اگر e آنگاه p. اگر y آنگاه j. p؟ نامشخص
+l > u. s > c. j > s. r > j. c > u. r > l? unknown
+not u. u or s. s or i. i? unknown
+هر i یک g است. هر y یک i است. هر e یک y است. هیچ m یک a نیست. هر g یک d است. هر d یک m است. هیچ e یک a نیست؟ بله
+If n then m. If h then g. If g then n. If x then h. y. If y then x. m? yes
+h > f. l > h. x > m. m > c. f > x. l > c? yes
+نه x. x یا q. q یا i. نه i. q؟ بله
+هر m یک u است. هر l یک a است. هر k یک m است. هیچ a یک q نیست. هر u یک l است. هر t یک k است. بعضی q ها t هستند؟ خیر
+If h then w. If e then n. not t. If n then t. If u then e. If w then u. h? no
+v > q. w > c. q > w. k > v. c > k? no
+x یا d. نه d. نه j. j یا x. نه x؟ خیر
+All c are s. All w are q. All s are e. All e are w. All j are f. All q are f. All c are j? unknown
+اگر r آنگاه s. اگر v آنگاه n. اگر d آنگاه v. اگر n آنگاه r. اگر g آنگاه d. s. g؟ نامشخص
+f > v. d > f. v > p. q > d. w > p. q > w؟ نامشخص
+q or k. not q. k or j. j? unknown
+All j are s. All x are z. All z are m. All m are j. All b are x. No s is y. No b is y? yes
+اگر q آنگاه y. v. اگر g آنگاه q. اگر w آنگاه g. اگر v آنگاه w. اگر y آنگاه n. n؟ بله
+z > m. r > z. w > v. m > w. y > r. y > v؟ بله
+r یا u. نه c. c یا r. نه u. r؟ بله
+هیچ k یک g نیست. هر r یک b است. هر b یک n است. هر j یک r است. هر f یک k است. هر n یک f است. بعضی g ها j هستند؟ خیر
+اگر p آنگاه g. اگر f آنگاه r. اگر g آنگاه i. نه i. اگر r آنگاه p. f؟ خیر
+n > p. y > w. w > n. i > y. p > i؟ خیر
+j یا y. نه c. نه y. c یا j. نه j؟ خیر
+All c are l. All b are d. All l are t. All v are c. All t are d. All v are b? unknown
+اگر a آنگاه f. نه x. اگر m آنگاه q. اگر q آنگاه a. اگر g آنگاه m. اگر x آنگاه g. f؟ نامشخص
+p > c. c > i. i > d. d > t. y > t. p > y؟ نامشخص
+not f. f or v. v or k. k? unknown
+هر z یک a است. هر u یک p است. هر j یک u است. هیچ w یک s نیست. هر a یک j است. هر p یک w است. هیچ z یک s نیست؟ بله
+If k then b. If j then s. y. If c then k. If s then c. If y then j. b? yes
+b > g. n > b. p > n. l > p. l > g؟ بله
+s یا e. نه t. e یا t. نه s. e؟ بله
+All g are u. All l are z. All u are n. All n are i. All i are l. No z is r. Some r are g? no
+If e then f. If d then w. If f then d. If w then v. not v. e? no
+t > a. m > k. k > j. j > t. a > m? no
+not b. q or b. j or q. not j. not q? no
+هر c یک p است. هر f یک v است. هر r یک v است. هر p یک f است. هر y یک c است. هر y یک r است؟ نامشخص
+If e then t. If u then e. not u. If t then c. If c then m. m? unknown
+n > h. d > q. h > w. q > n. u > w. d > u? unknown
+u or q. not a. a or u. q? unknown
+All a are r. All g are m. All e are a. All m are p. All p are e. All g are r? yes
+If p then e. If b then q. x. If x then b. If q then u. If u then p. e? yes
+v > p. u > x. f > u. p > f. v > x؟ بله
+u یا g. نه g. نه a. a یا u. u؟ بله
+No x is r. All j are w. All s are x. All w are u. All u are s. Some r are j? no
+t. If c then v. If p then c. If t then p. If e then i. If v then e. not i? no
+a > x. h > q. q > a. x > p. p > h؟ خیر
+not l. p or l. q or p. not q. not p? no
+هر z یک d است. هر i یک a است. هر d یک j است. هر n یک z است. هر j یک a است. هر n یک i است؟ نامشخص
+If x then q. If q then u. If w then s. If u then w. not x. s? unknown
+h > x. l > v. q > a. v > q. k > a. x > l. h > k? unknown
+نه k. k یا c. c یا s. s؟ نامشخص
+بعضی h ها i هستند. هر q یک c است. هر i یک w است. هر c یک g است. هر w یک q است. هر g یک b است. بعضی h ها b هستند؟ بله
+If c then b. If b then j. c. If j then e. If e then u. u? yes
+j > i. r > d. d > v. v > j. r > i؟ بله
+l یا e. e یا b. نه l. نه b. e؟ بله
+هر s یک x است. هر l یک c است. هر i یک l است. هر c یک s است. هیچ x یک a نیست. بعضی a ها i هستند؟ خیر
+v. اگر v آنگاه e. اگر g آنگاه p. اگر s آنگاه g. اگر e آنگاه s. نه p؟ خیر
+x > c. y > x. b > k. c > z. z > b. k > y؟ خیر
+u یا e. نه e. v یا u. نه v. نه u؟ خیر
+هر s یک h است. هر h یک a است. هر v یک l است. هر g یک c است. هر c یک s است. هر a یک l است. هر g یک v است؟ نامشخص
+r. اگر c آنگاه r. اگر m آنگاه e. اگر e آنگاه c. اگر u آنگاه m. u؟ نامشخص
+h > y. r > g. g > h. b > y. z > l. l > r. z > b? unknown
+q یا g. نه q. g یا t. t؟ نامشخص
+All i are d. All a are k. All g are i. All j are a. All d are j. All g are k? yes
+z. اگر e آنگاه w. اگر a آنگاه b. اگر w آنگاه a. اگر z آنگاه e. b؟ بله
+k > f. b > z. a > b. z > k. a > f? yes
+not b. k or b. n or k. not n. k? yes
+All k are l. All d are e. All x are k. All e are x. No l is c. Some c are d? no
+اگر b آنگاه a. f. اگر h آنگاه b. اگر r آنگاه h. اگر v آنگاه r. اگر f آنگاه v. نه a؟ خیر
+y > s. w > c. s > q. q > w. z > y. c > z? no
+نه m. b یا m. نه y. y یا b. نه b؟ خیر
+هر j یک t است. بعضی i ها j هستند. هر i یک t است؟ نامشخص
+not y. If y then n. If i then r. If p then i. If n then p. If r then c. c? unknown
+m > k. x > m. l > k. q > p. p > t. t > x. q > l؟ نامشخص
+c یا j. j یا z. نه c. z؟ نامشخص
+All y are n. All n are m. No p is k. All m are p. All d are y. No d is k? yes
+اگر y آنگاه g. اگر k آنگاه m. اگر t آنگاه y. اگر x آنگاه t. اگر g آنگاه k. x. m؟ بله
+c > b. s > g. h > c. b > s. h > g? yes
+x or k. not c. c or x. not k. x? yes
+All h are p. All x are h. No w is c. All p are k. All k are w. Some c are x? no
+اگر w آنگاه y. اگر l آنگاه u. اگر u آنگاه r. w. اگر h آنگاه l. اگر y آنگاه h. نه r؟ خیر
+g > y. i > g. m > s. s > i. y > m? no
+z or j. j or t. not t. not z. not j? no
+بعضی v ها k هستند. هر k یک l است. هر v یک l است؟ نامشخص
+If l then z. not r. If r then d. If f then l. If d then f. z? unknown
+b > r. m > r. x > l. a > x. l > b. a > m? unknown
+نه h. h یا x. x یا k. k؟ نامشخص
+All g are r. All r are b. All m are g. No b is a. All y are m. No y is a? yes
+If a then d. If g then s. If c then a. g. If s then c. d? yes
+v > m. r > k. p > v. m > r. p > k? yes
+t or b. b or a. not t. not a. b? yes
+All x are a. All a are p. All p are c. No c is n. All z are x. Some n are z? no
+اگر v آنگاه w. اگر w آنگاه e. v. اگر b آنگاه x. اگر e آنگاه b. نه x؟ خیر
+w > c. x > w. c > k. r > x. y > r. k > y؟ خیر
+not y. y or e. not w. e or w. not e? no
